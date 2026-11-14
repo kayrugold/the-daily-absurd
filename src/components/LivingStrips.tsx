@@ -7,6 +7,7 @@ import {
   SketchId,
 } from '../data/sketches';
 import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
+import { ResilientImage, ResilientVideo } from './ResilientMedia';
 import { ShareButton } from './ShareButton';
 
 interface LivingStripsProps {
@@ -19,25 +20,25 @@ function StripIllustration({ id }: { id: SketchId }) {
 
   if (script?.videoUrl) {
     return (
-      <video
-        src={script.videoUrl}
-        poster={script.imageUrl}
+      <ResilientVideo
+        source={script.videoUrl}
+        posterSource={script.imageUrl}
+        alt={script.title}
         autoPlay
         loop
         muted
         playsInline
         className="w-full h-full object-cover"
-        aria-label={script.title}
+        posterClassName="w-full h-full object-cover"
       />
     );
   }
 
   if (script?.imageUrl) {
     return (
-      <img
-        src={script.imageUrl}
+      <ResilientImage
+        source={script.imageUrl}
         alt={script.title}
-        referrerPolicy="no-referrer"
         className="w-full h-full object-cover"
       />
     );

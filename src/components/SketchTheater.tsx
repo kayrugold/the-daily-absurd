@@ -25,6 +25,7 @@ import {
   formatArticlePlainText,
 } from '../data/sketches';
 import { playComicSfx } from '../utils/comicSfx';
+import { ResilientImage, ResilientVideo } from './ResilientMedia';
 import { ShareButton } from './ShareButton';
 
 interface SketchTheaterProps {
@@ -634,11 +635,10 @@ export function SketchTheater({
 
             {script.imageUrl && (
               <figure className="mb-6">
-                <img
-                  src={script.imageUrl}
+                <ResilientImage
+                  source={script.imageUrl}
                   alt={script.title}
-                  referrerPolicy="no-referrer"
-                  className="w-full max-h-[380px] object-cover border-[3px] border-[#251a20] shadow-[4px_5px_0_#24131c]"
+                  className="w-full h-auto border-[3px] border-[#251a20] shadow-[4px_5px_0_#24131c]"
                 />
                 <figcaption className="font-sans text-xs italic text-[#5c4a40] mt-2">
                   {script.article.cartoonCaption}
@@ -698,13 +698,17 @@ export function SketchTheater({
         ) : isVideoSketch && script.videoUrl ? (
           <div>
             <div className="bg-[#1d171a] border-b-4 border-[#f5cf79] aspect-video w-full overflow-hidden">
-              <video
-                src={script.videoUrl}
-                poster={script.imageUrl}
+              <ResilientVideo
+                source={script.videoUrl}
+                posterSource={script.imageUrl}
+                alt={script.title}
                 controls
                 autoPlay
+                loop={false}
+                muted={false}
                 playsInline
-                className="w-full h-full object-cover block"
+                className="w-full h-full object-contain block"
+                posterClassName="w-full h-full object-contain"
               />
             </div>
 

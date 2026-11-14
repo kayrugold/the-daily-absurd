@@ -7,10 +7,12 @@ import { useState } from 'react';
 import { Masthead } from './components/Masthead';
 import { Ticker } from './components/Ticker';
 import { CoverFeature } from './components/CoverFeature';
+import { EmergencyCanceledSpread } from './components/EmergencyCanceledSpread';
 import { LivingStrips } from './components/LivingStrips';
 import { SimpleComicStrip } from './components/SimpleComicStrip';
 import { DailyLaughter } from './components/DailyLaughter';
 import { HoroscopeSection } from './components/HoroscopeSection';
+import { GitHubVaultSection } from './components/GitHubVaultSection';
 import { Manifesto } from './components/Manifesto';
 import { SketchTheater } from './components/SketchTheater';
 import { ISSUES, IssueId, SKETCH_SCRIPTS, SketchId } from './data/sketches';
@@ -80,10 +82,17 @@ export default function App() {
           onSelectIssue={setActiveIssueId}
           onOpenSketch={handleOpenSketch}
         />
+        {activeIssueId === 'issue-002' && (
+          <EmergencyCanceledSpread
+            isModalOpen={activeSketchId !== null}
+            onOpenSketch={handleOpenSketch}
+          />
+        )}
         <LivingStrips activeIssueId={activeIssueId} onOpenSketch={handleOpenSketch} />
         <SimpleComicStrip />
         <DailyLaughter />
         <HoroscopeSection />
+        <GitHubVaultSection />
         <Manifesto
           coverSketchId={activeIssue.coverSketchId}
           onOpenSketch={(id) => handleOpenSketch(id, 'theater')}

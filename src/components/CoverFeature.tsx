@@ -1,7 +1,9 @@
 import { BookOpen, Maximize2, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { ISSUES, IssueConfig, IssueId, SketchId } from '../data/sketches';
+import { MEDIA_FILES } from '../utils/githubMedia';
 import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
+import { ResilientVideo } from './ResilientMedia';
 import { ShareButton } from './ShareButton';
 
 interface CoverFeatureProps {
@@ -49,18 +51,19 @@ function WidescreenCartoonCover({
     <div id="cover">
       {/* Full-bleed 16:9 widescreen cartoon showcase — zero letterbox bars */}
       <article className="bg-[#251a20] border-[5px] border-[#251a20] shadow-[8px_9px_0_#24131c] overflow-hidden">
-        <div className="relative aspect-video w-full bg-[#1d171a] overflow-hidden group">
-          <video
-            ref={videoRef}
-            src="/assets/aistudio/gemini_generated_video_cd422f4e_62bfb5e0.mp4"
-            poster="/assets/aistudio/Gemini_Generated_Image_o6oe4uo6oe4uo6oe_d135ab0a.jpeg"
+        <div className="relative aspect-video w-full bg-[#f4ebd9] overflow-hidden group">
+          <ResilientVideo
+            videoRef={videoRef}
+            source={MEDIA_FILES.complianceVideo}
+            posterSource={MEDIA_FILES.compliancePoster}
             autoPlay
             loop
             muted={isMuted}
             playsInline
             onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
             className="w-full h-full object-cover cursor-pointer"
-            aria-label="Animated ink-and-crosshatch cartoon: Compliance For Sale"
+            posterClassName="w-full h-full object-cover"
+            alt="Animated ink-and-crosshatch cartoon: Compliance For Sale"
           />
 
           <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#fff1d6] px-3 py-1 -rotate-2 border-2 border-[#251a20] font-sans text-[10px] sm:text-[11px] font-black tracking-[0.08em] text-[#251a20] shadow-[2px_2px_0_#24131c]">

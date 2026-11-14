@@ -4,6 +4,7 @@ export type IssueId = 'issue-002' | 'issue-001';
 
 export type SketchId =
   | 'faa-compliance'
+  | 'emergency-canceled'
   | 'faa-glitch'
   | 'tsa-panic'
   | 'flightaware'
@@ -44,7 +45,7 @@ export interface ArticleContent {
 }
 
 export interface SketchLine {
-  speaker: 'MINISTER GRIM' | 'DIRECTOR BEAM' | 'TYCOON' | 'FAA CHIEF';
+  speaker: string;
   text: string;
   grimMood?: CharacterMood;
   beamMood?: CharacterMood;
@@ -134,6 +135,55 @@ export const SKETCH_SCRIPTS: Record<SketchId, SketchScript> = {
         text: 'Right away, boss! It is all approved. Case closed, cash rules the law!',
         sfx: 'STAMP!',
         sfxTone: 'ding',
+      },
+    ],
+  },
+  'emergency-canceled': {
+    id: 'emergency-canceled',
+    issueId: 'issue-002',
+    title: 'National Emergency Canceled!',
+    stageBanner: 'BAGGAGE CLAIM · GATES A–F',
+    propType: 'suitcase',
+    videoUrl: '/assets/aistudio/gemini_generated_video_46f73a7c_6f50d145.mp4',
+    imageUrl: '/assets/aistudio/file_0000000016cc81f5b87746fabd26441d_7a669ea4.png',
+    article: {
+      deck: 'Moments after travelers braced for a 2001-scale historical epic, the FAA lifted the ground stop—leaving cable news anchors mourning a wasted week of crisis graphics.',
+      byline: 'By Barnaby P. Quirk, Baggage Carousel Correspondent',
+      dateline: 'BAGGAGE CLAIM 4 —',
+      category: 'Aviation & Media',
+      paragraphs: [
+        'Chaos swiftly gave way to deeply anticlimactic confusion across Concourse C today when an airline gate agent happily announced over the PA that the nationwide communication ground stop had ended—right as passengers were halfway through building camp around the baggage claim carousel.',
+        'Within seconds, one commuter frantically dialed a non-refundable airport Marriott to cancel his emergency room reservation, families woke up from tactical floor naps atop their emergency snack rations, and a traveler waist-deep in suitcases demanded to know whether luggage could simply be hurled back onto the plane.',
+        'Hardest hit were major television studios, where somber anchors stared glumly at freshly rendered "NATIONWIDE AVIATION CRISIS — HISTORIC PARALLELS DRAWN!" chyrons and sighed over an entire week of dramatic crisis coverage canceled before lunch.',
+      ],
+      pullQuote: '“Yes, hi... I need to cancel the hotel—the crisis is over... already!”',
+      cartoonCaption: 'Double-Spread Cartoon — Full uncropped ink edition paired with voiced video cut.',
+    },
+    lines: [
+      {
+        speaker: 'AIRLINE AGENT',
+        text: 'Attention passengers, good news! The FAA has lifted the ground stop. Flights are resuming!',
+        sfx: 'BING-BONG!',
+        sfxTone: 'ding',
+      },
+      {
+        speaker: 'HOTEL CALLER',
+        text: 'Yes, hi... I need to cancel the hotel. The crisis is over already!',
+        sfx: 'PANIC!',
+        sfxTone: 'boing',
+      },
+      {
+        speaker: 'NEWS ANCHOR',
+        text: 'Well... there goes a perfect week of crisis coverage.',
+        sfx: 'SIGH...',
+        sfxTone: 'sigh',
+      },
+      {
+        speaker: 'CAROUSEL PASSENGER',
+        text: 'Can we put our bags BACK on the plane?!',
+        sfx: 'CRASH!',
+        sfxTone: 'clunk',
+        shake: true,
       },
     ],
   },
