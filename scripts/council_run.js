@@ -113,8 +113,32 @@ function determineIssueId(requestedId) {
   return `issue-${String(maxNum + 1).padStart(3, '0')}`;
 }
 
+async function discoverModels() {
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${API_KEY}`);
+    if (!res.ok) return [];
+    const data = await res.json();
+    return Array.isArray(data.models) ? data.models : [];
+  } catch {
+    return [];
+  }
+}
+
 async function geminiJson(prompt) {
-  const models = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+  const preferred = ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash'];
+  const discovered = await discoverModels();
+  const dynamicFlash = discovered
+    .filter(
+      (m) =>
+        Array.isArray(m.supportedGenerationMethods) &&
+        m.supportedGenerationMethods.includes('generateContent') &&
+        /gemini/i.test(m.name) &&
+        !/image|tts|audio|embedding|veo/i.test(m.name),
+    )
+    .map((m) => m.name.replace(/^models\//, ''))
+    .filter((name) => !preferred.includes(name));
+
+  const models = [...preferred, ...dynamicFlash.slice(0, 4)];
   let lastError = null;
 
   for (const model of models) {
@@ -144,6 +168,7 @@ async function geminiJson(prompt) {
       continue;
     }
 
+    console.log(`✅ Generated issue JSON via ${model}`);
     const cleaned = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
     return JSON.parse(cleaned);
   }
@@ -152,7 +177,17 @@ async function geminiJson(prompt) {
 }
 
 async function geminiCartoonImage(prompt, outPath) {
-  const models = ['gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'];
+  const discovered = await discoverModels();
+  const dynamicImage = discovered
+    .filter(
+      (m) =>
+        Array.isArray(m.supportedGenerationMethods) &&
+        m.supportedGenerationMethods.includes('generateContent') &&
+        /image/i.test(m.name),
+    )
+    .map((m) => m.name.replace(/^models\//, ''));
+
+  const models = [...new Set([...dynamicImage, 'gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'])];
 
   for (const model of models) {
     try {
