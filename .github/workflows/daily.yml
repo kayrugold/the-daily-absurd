@@ -1,43 +1,99 @@
 name: Daily Council - The Daily Absurd
+
 on:
   schedule:
-    - cron: '0 15 * * *'  # 7am PT = 15:00 UTC
+    # 5:00 AM PST (13:00 UTC) / 6:00 AM PDT daily
+    - cron: '0 13 * * *'
   workflow_dispatch:
     inputs:
       topic:
-        description: 'Optional topic override'
+        description: 'Optional topic override for today’s front page'
+        required: false
+        default: ''
+      issue_id:
+        description: 'Optional existing issue ID to revise (e.g. issue-003)'
+        required: false
+        default: ''
+      edit_notes:
+        description: 'Optional editorial revision notes for AI'
         required: false
         default: ''
 
 jobs:
-  council:
+  draft-issue:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
-          node-version: '20'
-      - run: npm install
-      - run: npm install googleapis
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Run Royal Council - generate 5 articles + 3 cartoons
-        run: node scripts/council_run.js --topic "${{ inputs.topic }}"
-        env:
-          AI_API_KEY: ${{ secrets.AI_API_KEY }}
-      - name: Upload videos to YouTube
-        run: node scripts/upload-to-youtube.js
-        env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-      - name: Build Vite site
-        run: npm run build
-      - name: Commit new issue
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Install ffmpeg for animated cover cut
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Load existing draft if revising an issue
+        if: ${{ inputs.issue_id != '' }}
         run: |
+          BRANCH="draft/${{ inputs.issue_id }}"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$BRANCH"
+            git checkout "origin/$BRANCH" -- "src/data/issues/${{ inputs.issue_id }}.json" || true
+          fi
+
+      - name: Generate daily allegorical satire issue
+        id: generate
+        run: >
+          node scripts/council_run.js
+          --topic "${{ inputs.topic }}"
+          --issue "${{ inputs.issue_id }}"
+          --edit-notes "${{ inputs.edit_notes }}"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+
+      - name: Verify Vite production build
+        run: npm run build
+
+      - name: Push draft branch & open Draft PR for approval
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_ID: ${{ steps.generate.outputs.issue_id }}
+          COVER_TITLE: ${{ steps.generate.outputs.cover_title }}
+        run: |
+          BRANCH="draft/${ISSUE_ID}"
+          SUMMARY_FILE="src/data/issues/.pr-summary.md"
+          PR_BODY="$(cat "$SUMMARY_FILE")"
+          rm -f "$SUMMARY_FILE"
+
           git config user.name "Royal Council Bot"
           git config user.email "council@thedailyabsurd.pages.dev"
-          git add .
-          git commit -m "Daily Issue - Council auto-publish" || echo "nothing to commit"
-          git push
+
+          git checkout -B "$BRANCH"
+          git add "src/data/issues/${ISSUE_ID}.json" "public/assets/aistudio/${ISSUE_ID}"
+          git commit -m "draft(${ISSUE_ID}): ${COVER_TITLE}" || echo "No new changes to commit"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "🗞️ Draft ${ISSUE_ID}: ${COVER_TITLE}" --body "$PR_BODY"
+            echo "Updated existing Draft PR #${EXISTING_PR}"
+          else
+            gh pr create \
+              --draft \
+              --base main \
+              --head "$BRANCH" \
+              --title "🗞️ Draft ${ISSUE_ID}: ${COVER_TITLE}" \
+              --body "$PR_BODY"
+          fi

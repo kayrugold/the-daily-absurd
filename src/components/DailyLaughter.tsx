@@ -26,7 +26,7 @@ function formatLaughterPlainText(item: DailyLaughterItem): string {
   ].join('\n');
 }
 
-export function DailyLaughter() {
+export function DailyLaughter({ items = DAILY_LAUGHTER_SCRIPTS }: { items?: DailyLaughterItem[] }) {
   const [category, setCategory] = useState<LaughterCategory>('all');
   const [showAllNine, setShowAllNine] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
@@ -34,9 +34,9 @@ export function DailyLaughter() {
   const visibleScripts =
     category === 'all'
       ? showAllNine
-        ? DAILY_LAUGHTER_SCRIPTS
-        : DAILY_LAUGHTER_SCRIPTS.slice(0, 6)
-      : DAILY_LAUGHTER_SCRIPTS.filter((item) => item.category === category);
+        ? items
+        : items.slice(0, 6)
+      : items.filter((item) => item.category === category);
 
   const handleCopy = async (item: DailyLaughterItem) => {
     await navigator.clipboard.writeText(formatLaughterPlainText(item));

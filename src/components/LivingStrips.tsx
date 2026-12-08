@@ -1,11 +1,6 @@
 import { BookOpen, Play } from 'lucide-react';
-import {
-  ISSUES,
-  IssueId,
-  LivingStripItem,
-  SKETCH_SCRIPTS,
-  SketchId,
-} from '../data/sketches';
+import { ALL_ISSUES, ALL_SKETCH_SCRIPTS } from '../data/issueRegistry';
+import { IssueId, LivingStripItem, SketchId } from '../data/sketches';
 import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
 import { ResilientImage, ResilientVideo } from './ResilientMedia';
 import { ShareButton } from './ShareButton';
@@ -16,7 +11,7 @@ interface LivingStripsProps {
 }
 
 function StripIllustration({ id }: { id: SketchId }) {
-  const script = SKETCH_SCRIPTS[id];
+  const script = ALL_SKETCH_SCRIPTS[id];
 
   if (script?.videoUrl) {
     return (
@@ -44,7 +39,7 @@ function StripIllustration({ id }: { id: SketchId }) {
     );
   }
 
-  if (id === 'holding-pattern') {
+  if (id === 'holding-pattern' || script?.propType === 'airplane') {
     return (
       <svg
         viewBox="0 0 180 140"
@@ -78,7 +73,7 @@ function StripIllustration({ id }: { id: SketchId }) {
     );
   }
 
-  if (id === 'post-it-backup') {
+  if (id === 'post-it-backup' || script?.propType === 'postit') {
     return (
       <svg
         viewBox="0 0 180 140"
@@ -105,7 +100,7 @@ function StripIllustration({ id }: { id: SketchId }) {
     );
   }
 
-  if (id === 'cable-news') {
+  if (id === 'cable-news' || script?.propType === 'tv-globe') {
     return (
       <svg
         viewBox="0 0 180 140"
@@ -129,7 +124,7 @@ function StripIllustration({ id }: { id: SketchId }) {
     );
   }
 
-  if (id === 'ballot') {
+  if (id === 'ballot' || script?.propType === 'ballot') {
     return (
       <svg
         viewBox="0 0 180 140"
@@ -252,8 +247,8 @@ function StripRow({
 }
 
 export function LivingStrips({ activeIssueId, onOpenSketch }: LivingStripsProps) {
-  const currentStrips = ISSUES[activeIssueId].livingStrips;
-  const originalIssue = ISSUES['issue-001'];
+  const currentStrips = ALL_ISSUES[activeIssueId]?.livingStrips ?? [];
+  const originalIssue = ALL_ISSUES['issue-001'];
 
   return (
     <section className="mt-10" id="stories" aria-labelledby="living-strips-heading">
@@ -266,7 +261,7 @@ export function LivingStrips({ activeIssueId, onOpenSketch }: LivingStripsProps)
 
       <StripRow strips={currentStrips} onOpenSketch={onOpenSketch} />
 
-      {activeIssueId === 'issue-002' && (
+      {activeIssueId !== 'issue-001' && originalIssue && (
         <div className="mt-12" id="original-cast">
           <div className="mb-4">
             <h2 className="flex items-center gap-4 font-serif text-[24px] sm:text-[28px] font-black tracking-[-0.035em] uppercase mb-1 after:content-[''] after:h-[3px] after:bg-[#251a20] after:flex-1">

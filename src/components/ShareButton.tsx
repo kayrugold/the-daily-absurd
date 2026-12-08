@@ -10,7 +10,8 @@ import {
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { SKETCH_SCRIPTS, SketchId } from '../data/sketches';
+import { ALL_SKETCH_SCRIPTS } from '../data/issueRegistry';
+import { SketchId } from '../data/sketches';
 
 export type ShareButtonVariant =
   | 'dark-bar'
@@ -43,7 +44,7 @@ function buildPrefilledMessage(
   mode: 'theater' | 'article',
   shareUrl: string,
 ): string {
-  const script = SKETCH_SCRIPTS[sketchId];
+  const script = ALL_SKETCH_SCRIPTS[sketchId];
   if (mode === 'article') {
     return `"${script.title}" — ${script.article.deck}\n\nRead in The Daily Absurd: ${shareUrl}`;
   }
@@ -61,7 +62,7 @@ export function ShareButton({
   const [message, setMessage] = useState('');
   const [copiedState, setCopiedState] = useState<'link' | 'message' | null>(null);
 
-  const script = SKETCH_SCRIPTS[sketchId];
+  const script = ALL_SKETCH_SCRIPTS[sketchId];
 
   const handleOpen = (e: React.MouseEvent) => {
     e.stopPropagation();

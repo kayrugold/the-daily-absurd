@@ -28,10 +28,10 @@ export function resolveMediaSources(assetPathOrFilename: string): string[] {
   const { owner, repo, mainBranch, mediaBranch, aistudioPath } = GITHUB_MEDIA_REPO;
 
   return [
+    `/assets/aistudio/${filename}`,
     `https://cdn.jsdelivr.net/gh/${owner}/${repo}@${mainBranch}/${aistudioPath}/${filename}`,
     `https://cdn.jsdelivr.net/gh/${owner}/${repo}@${mediaBranch}/${filename}`,
     `https://cdn.jsdelivr.net/gh/${owner}/${repo}@${mediaBranch}/${aistudioPath}/${filename}`,
-    `/assets/aistudio/${filename}`,
   ];
 }
 

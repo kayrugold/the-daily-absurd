@@ -14,12 +14,11 @@ import {
   VolumeX,
   X,
 } from 'lucide-react';
+import { ALL_ISSUES, ALL_SKETCH_SCRIPTS } from '../data/issueRegistry';
 import {
   CharacterMood,
-  ISSUES,
   IssueId,
   PropType,
-  SKETCH_SCRIPTS,
   SketchId,
   formatArticleMarkdown,
   formatArticlePlainText,
@@ -340,13 +339,13 @@ export function SketchTheater({
   const [copied, setCopied] = useState(false);
   const timerRef = useRef<number | null>(null);
 
-  const script = activeSketchId ? SKETCH_SCRIPTS[activeSketchId] : null;
+  const script = activeSketchId ? ALL_SKETCH_SCRIPTS[activeSketchId] : null;
   const isVideoSketch = Boolean(script?.videoUrl);
   const totalLines = script ? script.lines.length : 0;
   const currentLine = script ? script.lines[lineIndex] ?? script.lines[0] : null;
 
   const displayIssueId = script ? script.issueId : activeIssueId;
-  const relatedSketches = Object.values(SKETCH_SCRIPTS).filter(
+  const relatedSketches = Object.values(ALL_SKETCH_SCRIPTS).filter(
     (s) => s.issueId === displayIssueId,
   );
 
@@ -532,7 +531,7 @@ export function SketchTheater({
         {/* Header */}
         <div className="flex items-center justify-between gap-3 border-b-2 border-[#f7d27d] px-4 py-3 font-sans text-xs font-black tracking-[0.1em] uppercase">
           <span id="theater-sketch-title" className="truncate">
-            {ISSUES[displayIssueId].shortLabel} · {script.title}
+            {ALL_ISSUES[displayIssueId].shortLabel} · {script.title}
           </span>
           <button
             type="button"

@@ -15,7 +15,14 @@ import { HoroscopeSection } from './components/HoroscopeSection';
 import { GitHubVaultSection } from './components/GitHubVaultSection';
 import { Manifesto } from './components/Manifesto';
 import { SketchTheater } from './components/SketchTheater';
-import { ISSUES, IssueId, SKETCH_SCRIPTS, SketchId } from './data/sketches';
+import {
+  ALL_ISSUES,
+  ALL_SKETCH_SCRIPTS,
+  LATEST_ISSUE_ID,
+  getIssueDailyLaughter,
+  getIssueHoroscopes,
+} from './data/issueRegistry';
+import { IssueId, SketchId } from './data/sketches';
 
 function getInitialRouteState(): {
   issueId: IssueId;
@@ -23,21 +30,26 @@ function getInitialRouteState(): {
   tab: 'theater' | 'article';
 } {
   if (typeof window === 'undefined') {
-    return { issueId: 'issue-002', sketchId: null, tab: 'theater' };
+    return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater' };
   }
   const params = new URLSearchParams(window.location.search);
   const sketchParam = params.get('sketch') as SketchId | null;
+  const issueParam = params.get('issue') as IssueId | null;
   const tabParam = params.get('tab');
 
-  if (sketchParam && sketchParam in SKETCH_SCRIPTS) {
+  if (sketchParam && sketchParam in ALL_SKETCH_SCRIPTS) {
     return {
-      issueId: SKETCH_SCRIPTS[sketchParam].issueId,
+      issueId: ALL_SKETCH_SCRIPTS[sketchParam].issueId,
       sketchId: sketchParam,
       tab: tabParam === 'article' ? 'article' : 'theater',
     };
   }
 
-  return { issueId: 'issue-002', sketchId: null, tab: 'theater' };
+  if (issueParam && issueParam in ALL_ISSUES) {
+    return { issueId: issueParam, sketchId: null, tab: 'theater' };
+  }
+
+  return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater' };
 }
 
 export default function App() {
@@ -46,7 +58,20 @@ export default function App() {
   const [activeSketchId, setActiveSketchId] = useState<SketchId | null>(initial.sketchId);
   const [modalInitialTab, setModalInitialTab] = useState<'theater' | 'article'>(initial.tab);
 
-  const activeIssue = ISSUES[activeIssueId];
+  const activeIssue = ALL_ISSUES[activeIssueId] ?? ALL_ISSUES[LATEST_ISSUE_ID];
+
+  const handleSelectIssue = (id: IssueId) => {
+    setActiveIssueId(id);
+    if (typeof window !== 'undefined') {
+      const url = new URL(window.location.href);
+      if (id === LATEST_ISSUE_ID) {
+        url.searchParams.delete('issue');
+      } else {
+        url.searchParams.set('issue', id);
+      }
+      window.history.replaceState({}, '', url.toString());
+    }
+  };
 
   const handleOpenSketch = (id: SketchId, tab: 'theater' | 'article' = 'theater') => {
     setModalInitialTab(tab);
@@ -77,21 +102,22 @@ export default function App() {
       <main className="flex-1 w-full max-w-[1260px] mx-auto px-3 sm:px-5 pt-5 pb-16">
         <CoverFeature
           issue={activeIssue}
-          activeIssueId={activeIssueId}
+          activeIssueId={activeIssue.id}
           isModalOpen={activeSketchId !== null}
-          onSelectIssue={setActiveIssueId}
+          onSelectIssue={handleSelectIssue}
           onOpenSketch={handleOpenSketch}
         />
-        {activeIssueId === 'issue-002' && (
+        {activeIssue.spreadSketchId && ALL_SKETCH_SCRIPTS[activeIssue.spreadSketchId] && (
           <EmergencyCanceledSpread
+            sketchId={activeIssue.spreadSketchId}
             isModalOpen={activeSketchId !== null}
             onOpenSketch={handleOpenSketch}
           />
         )}
-        <LivingStrips activeIssueId={activeIssueId} onOpenSketch={handleOpenSketch} />
+        <LivingStrips activeIssueId={activeIssue.id} onOpenSketch={handleOpenSketch} />
         <SimpleComicStrip />
-        <DailyLaughter />
-        <HoroscopeSection />
+        <DailyLaughter items={getIssueDailyLaughter(activeIssue.id)} />
+        <HoroscopeSection entries={getIssueHoroscopes(activeIssue.id)} />
         <GitHubVaultSection />
         <Manifesto
           coverSketchId={activeIssue.coverSketchId}

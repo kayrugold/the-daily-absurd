@@ -1,73 +1,625 @@
 import fs from 'fs';
 import path from 'path';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 
-const API_KEY = process.env.AI_API_KEY;
-const ISSUES_DIR = 'public/assets/aistudio';
-const DATA_DIR = 'src/data/issues';
+const API_KEY = process.env.GEMINI_API_KEY || process.env.AI_API_KEY;
+const ISSUES_ASSET_DIR = path.join('public', 'assets', 'aistudio');
+const ISSUES_DATA_DIR = path.join('src', 'data', 'issues');
+const STATIC_MAX_ISSUE_NUM = 2; // issue-001 and issue-002 live in src/data/sketches.ts
 
-async function geminiText(prompt) {
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-  });
-  const data = await res.json();
-  return data.candidates?.[0]?.content?.parts?.[0]?.text || '';
+const VALID_PROPS = new Set([
+  'radar',
+  'suitcase',
+  'phone',
+  'airplane',
+  'postit',
+  'tv-globe',
+  'button',
+  'switch',
+  'clipboard',
+  'ballot',
+  'cake',
+  'committee',
+]);
+
+const VALID_MOODS = new Set(['neutral', 'panicked', 'smug', 'shocked', 'deadpan', 'relieved']);
+const VALID_SFX_TONES = new Set(['alarm', 'clunk', 'ding', 'whoosh', 'rimshot', 'gavel', 'pop']);
+const ZODIAC_IDS = [
+  ['aries', 'Aries', 'Mar 21 – Apr 19'],
+  ['taurus', 'Taurus', 'Apr 20 – May 20'],
+  ['gemini', 'Gemini', 'May 21 – Jun 20'],
+  ['cancer', 'Cancer', 'Jun 21 – Jul 22'],
+  ['leo', 'Leo', 'Jul 23 – Aug 22'],
+  ['virgo', 'Virgo', 'Aug 23 – Sep 22'],
+  ['libra', 'Libra', 'Sep 23 – Oct 22'],
+  ['scorpio', 'Scorpio', 'Oct 23 – Nov 21'],
+  ['sagittarius', 'Sagittarius', 'Nov 22 – Dec 21'],
+  ['capricorn', 'Capricorn', 'Dec 22 – Jan 19'],
+  ['aquarius', 'Aquarius', 'Jan 20 – Feb 18'],
+  ['pisces', 'Pisces', 'Feb 19 – Mar 20'],
+];
+
+const RSS_FEEDS = [
+  'https://feeds.npr.org/1001/rss.xml',
+  'https://feeds.bbci.co.uk/news/world/rss.xml',
+  'https://feeds.bbci.co.uk/news/business/rss.xml',
+];
+
+function parseArgs(argv) {
+  const args = { topic: '', editNotes: '', issueId: '', noVideo: false };
+  for (let i = 0; i < argv.length; i++) {
+    const token = argv[i];
+    if (token === '--topic' && argv[i + 1]) args.topic = argv[++i].trim();
+    else if (token === '--edit-notes' && argv[i + 1]) args.editNotes = argv[++i].trim();
+    else if (token === '--issue' && argv[i + 1]) args.issueId = argv[++i].trim();
+    else if (token === '--no-video') args.noVideo = true;
+  }
+  return args;
 }
 
-async function geminiImage(prompt, outPath) {
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-preview-image-generation:generateContent?key=${API_KEY}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'] } })
-  });
-  const data = await res.json();
-  const part = data.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
-  if (!part) { console.log('No image returned for', outPath); return false; }
-  fs.writeFileSync(outPath, Buffer.from(part.inlineData.data, 'base64'));
-  return true;
+function decodeXmlEntities(str) {
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
-function makeVideoFromImage(imgPath, videoPath) {
+async function fetchNewsHeadlines() {
+  const headlines = [];
+  for (const url of RSS_FEEDS) {
+    try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 8000);
+      const res = await fetch(url, {
+        signal: controller.signal,
+        headers: { 'User-Agent': 'TheDailyAbsurdBot/1.0' },
+      });
+      clearTimeout(timeout);
+      if (!res.ok) continue;
+      const xml = await res.text();
+      const items = [...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)];
+      for (const match of items.slice(0, 5)) {
+        const titleMatch = match[1].match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+        if (!titleMatch) continue;
+        const clean = decodeXmlEntities(titleMatch[1]);
+        if (clean && clean.length > 15 && !headlines.includes(clean)) {
+          headlines.push(clean);
+        }
+      }
+    } catch (err) {
+      console.warn(`RSS fetch skipped (${url}): ${err.message}`);
+    }
+  }
+  return headlines.slice(0, 12);
+}
+
+function determineIssueId(requestedId) {
+  if (requestedId && /^issue-\d{3,}$/.test(requestedId)) {
+    return requestedId;
+  }
+  let maxNum = STATIC_MAX_ISSUE_NUM;
+  if (fs.existsSync(ISSUES_DATA_DIR)) {
+    for (const file of fs.readdirSync(ISSUES_DATA_DIR)) {
+      const m = file.match(/^issue-(\d+)\.json$/);
+      if (m) maxNum = Math.max(maxNum, parseInt(m[1], 10));
+    }
+  }
+  return `issue-${String(maxNum + 1).padStart(3, '0')}`;
+}
+
+async function geminiJson(prompt) {
+  const models = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+  let lastError = null;
+
+  for (const model of models) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.9,
+        },
+      }),
+    });
+
+    const data = await res.json();
+    if (!res.ok) {
+      lastError = `${model} HTTP ${res.status}: ${data?.error?.message || JSON.stringify(data)}`;
+      console.warn(lastError);
+      continue;
+    }
+
+    const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!text) {
+      lastError = `${model} returned empty text`;
+      continue;
+    }
+
+    const cleaned = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
+    return JSON.parse(cleaned);
+  }
+
+  throw new Error(`All Gemini text models failed. Last error: ${lastError}`);
+}
+
+async function geminiCartoonImage(prompt, outPath) {
+  const models = ['gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'];
+
+  for (const model of models) {
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { responseModalities: ['IMAGE', 'TEXT'] },
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        console.warn(`Image model ${model} failed (${res.status}): ${data?.error?.message || 'unknown'}`);
+        continue;
+      }
+      const part = data.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data);
+      if (!part) continue;
+      fs.writeFileSync(outPath, Buffer.from(part.inlineData.data, 'base64'));
+      console.log(`Generated editorial ink cartoon via ${model}: ${outPath}`);
+      return true;
+    } catch (err) {
+      console.warn(`Image model ${model} error: ${err.message}`);
+    }
+  }
+
+  console.warn(`Could not generate image for ${outPath}; continuing with interactive SketchTheater fallback.`);
+  return false;
+}
+
+function makeWidescreenKenBurns(imgPath, videoPath) {
   try {
-    // Ken Burns slow zoom, 8 sec, 1080x1920 Short + 16:9 version via ffmpeg zoompan
-    execSync(`ffmpeg -y -loop 1 -i "${imgPath}" -filter_complex "[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='min(zoom+0.0015,1.15)':d=240:s=1080x1920:fps=30[v]" -map "[v]" -t 8 -c:v libx264 -pix_fmt yuv420p "${videoPath}"`, { stdio: 'inherit' });
-    console.log('Made video', videoPath);
-  } catch (e) { console.log('ffmpeg failed, skipping video', e.message); }
+    // 16:9 widescreen 8-second slow editorial pan/zoom (~1-2MB)
+    execFileSync(
+      'ffmpeg',
+      [
+        '-y',
+        '-loop',
+        '1',
+        '-i',
+        imgPath,
+        '-vf',
+        "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,zoompan=z='min(zoom+0.0008,1.10)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=200:s=1280x720:fps=25",
+        '-t',
+        '8',
+        '-c:v',
+        'libx264',
+        '-crf',
+        '24',
+        '-pix_fmt',
+        'yuv420p',
+        '-movflags',
+        '+faststart',
+        videoPath,
+      ],
+      { stdio: 'pipe' },
+    );
+    console.log(`Rendered widescreen animated cut: ${videoPath}`);
+    return true;
+  } catch (err) {
+    console.warn(`ffmpeg skipped (${err.message}); site will display crisp still editorial ink.`);
+    return false;
+  }
+}
+
+function sanitizeProp(prop) {
+  return VALID_PROPS.has(prop) ? prop : 'clipboard';
+}
+
+function sanitizeLines(lines) {
+  if (!Array.isArray(lines) || lines.length === 0) {
+    return [
+      {
+        speaker: 'MINISTER GRIM',
+        text: 'We have formed a subcommittee to explain why nobody read the memo.',
+        grimMood: 'panicked',
+        beamMood: 'deadpan',
+        sfx: 'STAMP!',
+        sfxTone: 'clunk',
+      },
+      {
+        speaker: 'DIRECTOR BEAM',
+        text: 'Excellent! Let us celebrate with a 40-page slide deck.',
+        grimMood: 'deadpan',
+        beamMood: 'smug',
+        sfx: 'DING!',
+        sfxTone: 'ding',
+      },
+    ];
+  }
+  return lines.slice(0, 8).map((line) => ({
+    speaker: String(line.speaker || 'MINISTER GRIM').toUpperCase(),
+    text: String(line.text || '...'),
+    grimMood: VALID_MOODS.has(line.grimMood) ? line.grimMood : 'neutral',
+    beamMood: VALID_MOODS.has(line.beamMood) ? line.beamMood : 'neutral',
+    ...(line.sfx ? { sfx: String(line.sfx) } : {}),
+    ...(VALID_SFX_TONES.has(line.sfxTone) ? { sfxTone: line.sfxTone } : {}),
+    ...(line.shake ? { shake: true } : {}),
+  }));
+}
+
+function buildEditorialPrompt({ issueId, issueNumber, displayDate, shortDate, headlines, topic, editNotes, existingJson }) {
+  return `You are the Editorial Board of "The Daily Absurd" — a beloved vintage broadsheet satire newspaper.
+
+EDITORIAL CONSTITUTION (STRICTLY MANDATORY):
+1. Poke fun at current world/civic/economic/tech events using clever allegory, puns, and absurdist bureaucracy.
+2. NEVER mention any real living person, real politician, real celebrity, or real company by name. Zero real names!
+3. Keep it witty, warm, and universally funny — poke the bear without offending anyone or punching down.
+4. Use our recurring fictional universe: Minister Grim, Director Beam, Barnaby P. Quirk, Department of Common Sense, Bureau of Perpetual Reviews, Central Biscuit Reserve, Skyway Authority, Fancy Fresh Marketplace, Budget Barn Supermarket, and the tiny mouse lawyer in a three-piece suit.
+
+TODAY'S EDITION:
+- Issue ID: ${issueId} (Issue No. ${String(issueNumber).padStart(3, '0')})
+- Display Date: ${displayDate}
+- Short Date Label: ${shortDate}
+${topic ? `- OWNER PRIORITY TOPIC OVERRIDE: ${topic}` : ''}
+${editNotes ? `- OWNER EDITORIAL REVISION NOTES (MUST FOLLOW CAREFULLY): ${editNotes}` : ''}
+${existingJson ? `- EXISTING DRAFT BEING REVISED:\n${existingJson}` : ''}
+
+TODAY'S REAL-WORLD NEWS INSPIRATION (translate into 100% fictional allegory & puns — NEVER use real names):
+${headlines.length ? headlines.map((h, i) => `${i + 1}. ${h}`).join('\n') : '1. Global trade committees debate tariffs on imaginary widgets\n2. Tech firms unveil AI assistant to schedule meetings about AI\n3. Transit agencies announce study on why delays are delayed'}
+
+Return ONLY valid JSON matching this EXACT structure:
+{
+  "shortTopicTag": "2-3 word punchy uppercase theme for issue pill (e.g. TARIFF CIRCUS)",
+  "coverEyebrow": "FEATURED ANIMATED CARTOON / <CATEGORY>",
+  "coverTag": "<Category> · Daily Ink Edition",
+  "coverCaption": "1-2 witty sentences teasing the front-page cartoon.",
+  "tickerHeadlines": [
+    "ALL CAPS PUNCHY SATIRICAL TICKER HEADLINE 1",
+    "ALL CAPS PUNCHY SATIRICAL TICKER HEADLINE 2",
+    "ALL CAPS PUNCHY SATIRICAL TICKER HEADLINE 3"
+  ],
+  "coverImagePrompt": "Detailed visual prompt for a 16:9 vintage black-ink crosshatch newspaper editorial cartoon on warm cream paper. Must depict fictional allegorical characters (like a top-hatted bureaucrat, confused judge, or tiny mouse lawyer) — NO real people, NO real logos.",
+  "spreadImagePrompt": "Detailed visual prompt for a second 3:2 vintage black-ink crosshatch Sunday editorial cartoon on warm cream paper — NO real people, NO real logos.",
+  "cover": {
+    "slug": "short-kebab-slug",
+    "title": "Punchy Front-Page Headline",
+    "stageBanner": "SHORT ALL-CAPS LOCATION BANNER",
+    "propType": "one of: radar|suitcase|phone|airplane|postit|tv-globe|button|switch|clipboard|ballot|cake|committee",
+    "article": {
+      "deck": "1-2 sentence subhead",
+      "byline": "By <Fictional Reporter Name>, <Absurd Title>",
+      "dateline": "FICTIONAL CITY —",
+      "category": "Satire Category",
+      "paragraphs": ["Paragraph 1 (~60 words)", "Paragraph 2 (~60 words)", "Paragraph 3 (~60 words)"],
+      "pullQuote": "“A memorable absurd quote from the story.”",
+      "cartoonCaption": "Editorial Cartoon — brief description."
+    },
+    "lines": [
+      { "speaker": "MINISTER GRIM", "text": "...", "grimMood": "panicked", "beamMood": "smug", "sfx": "SLAM!", "sfxTone": "clunk", "shake": true },
+      { "speaker": "DIRECTOR BEAM", "text": "...", "grimMood": "shocked", "beamMood": "deadpan", "sfx": "DING!", "sfxTone": "ding" },
+      { "speaker": "MINISTER GRIM", "text": "...", "grimMood": "deadpan", "beamMood": "relieved" },
+      { "speaker": "DIRECTOR BEAM", "text": "...", "grimMood": "panicked", "beamMood": "smug", "sfx": "STAMP!", "sfxTone": "gavel" }
+    ]
+  },
+  "spread": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4-5 lines */ ] },
+  "sidebars": [
+    {
+      "theme": "blue",
+      "stamp": "EXCLUSIVE!",
+      "eyebrow": "SHORT EYEBROW",
+      "ctaLabel": "Watch the bit",
+      "summary": "1-2 crisp sentences for the card.",
+      "sketch": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4 lines */ ] }
+    },
+    {
+      "theme": "gold",
+      "eyebrow": "SHORT EYEBROW",
+      "ctaLabel": "See the bit",
+      "summary": "1-2 crisp sentences for the card.",
+      "sketch": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4 lines */ ] }
+    }
+  ],
+  "strips": [
+    {
+      "episode": "Episode 01",
+      "category": "Category",
+      "ctaLabel": "Play strip",
+      "bgTint": "#b8d4e3",
+      "summary": "1 witty sentence.",
+      "sketch": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4 lines */ ] }
+    },
+    {
+      "episode": "Episode 02",
+      "category": "Category",
+      "ctaLabel": "Play strip",
+      "bgTint": "#f2c185",
+      "summary": "1 witty sentence.",
+      "sketch": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4 lines */ ] }
+    },
+    {
+      "episode": "Episode 03",
+      "category": "Category",
+      "ctaLabel": "Play strip",
+      "bgTint": "#d6b6d1",
+      "summary": "1 witty sentence.",
+      "sketch": { "slug": "...", "title": "...", "stageBanner": "...", "propType": "...", "article": { "deck": "...", "byline": "...", "dateline": "...", "category": "...", "paragraphs": ["...", "...", "..."], "pullQuote": "...", "cartoonCaption": "..." }, "lines": [ /* 4 lines */ ] }
+    }
+  ],
+  "dailyLaughter": [
+    {
+      "id": "unique-id-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Short Punchy Title",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        { "speaker": "CHAIR", "line": "..." },
+        { "speaker": "ANALYST", "line": "..." },
+        { "speaker": "CHAIR", "line": "...", "isPunchline": true }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    }
+    /* Provide 6 items total: 2 with category "aviation", 2 with "work", 2 with "everyday" */
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "Short witty headline.",
+      "forecast": "2 funny sentences tied to today's absurdities.",
+      "luckyItem": "Absurd lucky item",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "What to avoid today"
+    }
+    /* Provide all 12 signs: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, sagittarius, capricorn, aquarius, pisces */
+  ]
+}`;
+}
+
+function normalizeSketch(raw, issueId, prefix, fallbackIndex) {
+  const slug = String(raw?.slug || `story-${fallbackIndex}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9-]+/g, '-')
+    .replace(/^-|-$/g, '');
+  const id = `${issueId}-${prefix}-${slug || fallbackIndex}`;
+  const art = raw?.article || {};
+  return {
+    id,
+    issueId,
+    title: String(raw?.title || 'Untitled Bureaucratic Incident'),
+    stageBanner: String(raw?.stageBanner || 'DEPARTMENT OF COMMON SENSE').toUpperCase(),
+    propType: sanitizeProp(raw?.propType),
+    article: {
+      deck: String(art.deck || 'Officials remain bravely confident despite mounting evidence of nonsense.'),
+      byline: String(art.byline || 'By Barnaby P. Quirk, Senior Nonsense Correspondent'),
+      dateline: String(art.dateline || 'CAPITAL HALL —'),
+      category: String(art.category || 'Civic Satire'),
+      paragraphs:
+        Array.isArray(art.paragraphs) && art.paragraphs.length > 0
+          ? art.paragraphs.map(String)
+          : ['A special subcommittee convened at dawn to review the matter and promptly misplaced the agenda.'],
+      pullQuote: String(art.pullQuote || '“Everything is proceeding smoothly on paper.”'),
+      cartoonCaption: String(art.cartoonCaption || 'Editorial Cartoon — The Daily Absurd Ink Desk.'),
+    },
+    lines: sanitizeLines(raw?.lines),
+  };
 }
 
 async function main() {
-  const existing = fs.existsSync(ISSUES_DIR) ? fs.readdirSync(ISSUES_DIR).filter(f => f.startsWith('issue-')).sort() : [];
-  const nextNum = existing.length ? parseInt(existing[existing.length - 1].split('-')[1]) + 1 : 4;
-  const issueId = `issue-${String(nextNum).padStart(3, '0')}`;
-  const folder = path.join(ISSUES_DIR, issueId);
-  fs.mkdirSync(folder, { recursive: true });
-  fs.mkdirSync(DATA_DIR, { recursive: true });
-
-  console.log(`Council starting ${issueId}`);
-
-  // 1. CHANCELLOR + SCRIBE - 5 articles
-  const articlesPrompt = `You are The Royal Council for The Daily Absurd, fictional satire only. No real people, no real companies. Use fictional: Department of Common Sense, Fancy Fresh Marketplace, Budget Barn Supermarket, Minister Grim & Director Beam, tiny mouse lawyer.
-  Return JSON only: { "cover": { "title": "...", "article": "... 250 words" }, "living1": {...}, "living2": {...}, "laughter": {...}, "horoscope": {...} }
-  Topics: bureaucracy, groceries, airlines, DMV, tech. Be funny, clean, absurdist.`;
-  const articlesText = await geminiText(articlesPrompt);
-  const clean = articlesText.replace(/```json|```/g, '').trim();
-  let articles = {};
-  try { articles = JSON.parse(clean.slice(clean.indexOf('{'), clean.lastIndexOf('}') + 1)); } catch { articles = { raw: articlesText }; }
-  fs.writeFileSync(path.join(DATA_DIR, `${issueId}.json`), JSON.stringify({ issue: issueId, date: new Date().toISOString().slice(0, 10), articles }, null, 2));
-
-  // 2. INK MASTER - 3 cartoons
-  const cartoonPrompts = [
-    'Black ink crosshatch on cream paper, vintage newspaper satire cartoon. Portly top-hat businessman on pile of profit baskets, sweating self-checkout machine screaming ERROR, confused judge in wig holding VERDICT: PLEASE SCAN AGAIN, tiny mouse lawyer in suit pushing tiny cart of cash. No real people.',
-    'Black ink crosshatch on cream paper. Minister Grim & Director Beam staring at gigantic red button on pedestal, both holding clipboards, mouse in suit cutting the red wire. Chaos, flying papers. No real people.',
-    'Black ink crosshatch on cream paper. Airplane in holding pattern over Toledo, pilot serving Biscoff cookies, passengers in suits holding clipboards, cable news anchor with giant spinning 3D globe. No real people.'
-  ];
-  for (let i = 0; i < 3; i++) {
-    const imgPath = path.join(folder, `cartoon-${i + 1}.png`);
-    const ok = await geminiImage(cartoonPrompts[i], imgPath);
-    if (ok) makeVideoFromImage(imgPath, path.join(folder, `video-${i + 1}.mp4`));
+  if (!API_KEY) {
+    throw new Error('Missing GEMINI_API_KEY (or AI_API_KEY) environment variable.');
   }
-  console.log(`Council done ${issueId}`);
+
+  const args = parseArgs(process.argv.slice(2));
+  const issueId = determineIssueId(args.issueId);
+  const issueNumber = parseInt(issueId.replace(/\D+/g, ''), 10);
+  const now = new Date();
+  const displayDate = now.toLocaleDateString('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'America/Los_Angeles',
+  });
+  const shortDate = now.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'America/Los_Angeles',
+  });
+
+  const existingPath = path.join(ISSUES_DATA_DIR, `${issueId}.json`);
+  const existingJson = fs.existsSync(existingPath) ? fs.readFileSync(existingPath, 'utf8') : '';
+
+  console.log(`🗞️  The Daily Absurd Council starting ${issueId} (${displayDate})...`);
+  const headlines = await fetchNewsHeadlines();
+  console.log(`Fetched ${headlines.length} RSS headlines for satirical allegory.`);
+
+  const prompt = buildEditorialPrompt({
+    issueId,
+    issueNumber,
+    displayDate,
+    shortDate,
+    headlines,
+    topic: args.topic,
+    editNotes: args.editNotes,
+    existingJson,
+  });
+
+  const generated = await geminiJson(prompt);
+
+  const assetFolder = path.join(ISSUES_ASSET_DIR, issueId);
+  fs.mkdirSync(assetFolder, { recursive: true });
+  fs.mkdirSync(ISSUES_DATA_DIR, { recursive: true });
+
+  const coverSketch = normalizeSketch(generated.cover, issueId, 'cover', 1);
+  const spreadSketch = normalizeSketch(generated.spread, issueId, 'spread', 2);
+
+  // Generate Cover & Spread vintage ink cartoons
+  const styleSuffix =
+    ' Style: classic 1920s-1950s black ink crosshatch editorial newspaper cartoon on warm cream newsprint (#f4ebd9), expressive caricatures, clean bold linework, zero real people, zero real brand logos.';
+  const coverImgPath = path.join(assetFolder, 'cover.png');
+  const spreadImgPath = path.join(assetFolder, 'spread.png');
+
+  const coverOk = await geminiCartoonImage(
+    `${generated.coverImagePrompt || coverSketch.title}.${styleSuffix}`,
+    coverImgPath,
+  );
+  if (coverOk) {
+    coverSketch.imageUrl = `/assets/aistudio/${issueId}/cover.png`;
+    if (!args.noVideo) {
+      const coverVideoPath = path.join(assetFolder, 'cover.mp4');
+      if (makeWidescreenKenBurns(coverImgPath, coverVideoPath)) {
+        coverSketch.videoUrl = `/assets/aistudio/${issueId}/cover.mp4`;
+      }
+    }
+  }
+
+  const spreadOk = await geminiCartoonImage(
+    `${generated.spreadImagePrompt || spreadSketch.title}.${styleSuffix}`,
+    spreadImgPath,
+  );
+  if (spreadOk) {
+    spreadSketch.imageUrl = `/assets/aistudio/${issueId}/spread.png`;
+  }
+
+  const sketches = {
+    [coverSketch.id]: coverSketch,
+    [spreadSketch.id]: spreadSketch,
+  };
+
+  const rawSidebars = Array.isArray(generated.sidebars) ? generated.sidebars.slice(0, 2) : [];
+  const sidebarStories = [0, 1].map((idx) => {
+    const item = rawSidebars[idx] || {};
+    const sketch = normalizeSketch(item.sketch, issueId, `side${idx + 1}`, idx + 3);
+    sketches[sketch.id] = sketch;
+    return {
+      id: sketch.id,
+      theme: idx === 0 ? 'blue' : 'gold',
+      ...(idx === 0 ? { stamp: item.stamp || 'EXCLUSIVE!' } : {}),
+      eyebrow: String(item.eyebrow || (idx === 0 ? 'Inside the issue' : 'Public dispatch')),
+      title: sketch.title,
+      summary: String(item.summary || sketch.article.deck),
+      ctaLabel: String(item.ctaLabel || (idx === 0 ? 'Watch the bit' : 'See the bit')),
+    };
+  });
+
+  const defaultTints = ['#b8d4e3', '#f2c185', '#d6b6d1'];
+  const rawStrips = Array.isArray(generated.strips) ? generated.strips.slice(0, 3) : [];
+  const livingStrips = [0, 1, 2].map((idx) => {
+    const item = rawStrips[idx] || {};
+    const sketch = normalizeSketch(item.sketch, issueId, `strip${idx + 1}`, idx + 5);
+    sketches[sketch.id] = sketch;
+    return {
+      id: sketch.id,
+      episode: String(item.episode || `Episode 0${idx + 1}`),
+      category: String(item.category || sketch.article.category),
+      title: sketch.title,
+      summary: String(item.summary || sketch.article.deck),
+      ctaLabel: String(item.ctaLabel || 'Play strip'),
+      bgTint: String(item.bgTint || defaultTints[idx]),
+    };
+  });
+
+  const dailyLaughter = Array.isArray(generated.dailyLaughter)
+    ? generated.dailyLaughter.slice(0, 6).map((item, idx) => ({
+        id: `${issueId}-laugh-${idx + 1}`,
+        rubric: String(item.rubric || 'Everyday Absurd'),
+        category: ['aviation', 'work', 'everyday'].includes(item.category) ? item.category : 'everyday',
+        title: String(item.title || 'Overheard at the Desk'),
+        ...(item.setting ? { setting: String(item.setting) } : {}),
+        dialogue: Array.isArray(item.dialogue)
+          ? item.dialogue.map((d) => ({
+              speaker: String(d.speaker || 'CLERK').toUpperCase(),
+              line: String(d.line || '...'),
+              ...(d.isPunchline ? { isPunchline: true } : {}),
+            }))
+          : [],
+        contributor: String(item.contributor || '— Submitted by Anonymous Reader'),
+      }))
+    : undefined;
+
+  const rawHoroscopes = Array.isArray(generated.horoscopes) ? generated.horoscopes : [];
+  const horoscopeById = new Map(rawHoroscopes.map((h) => [String(h.id || '').toLowerCase(), h]));
+  const horoscopes =
+    rawHoroscopes.length >= 12
+      ? ZODIAC_IDS.map(([id, name, dates]) => {
+          const h = horoscopeById.get(id) || {};
+          return {
+            id,
+            name,
+            dates,
+            rulingBody: String(h.rulingBody || 'Mercury & Official Clipboards'),
+            headline: String(h.headline || 'Expect mild bureaucratic turbulence.'),
+            forecast: String(h.forecast || 'A committee will soon form to admire your progress.'),
+            luckyItem: String(h.luckyItem || 'Freshly inked rubber stamp'),
+            threatLevel: String(h.threatLevel || 'Mild (Extra Meeting)'),
+            avoid: String(h.avoid || 'Volunteering to take minutes'),
+          };
+        })
+      : undefined;
+
+  const shortTag = String(generated.shortTopicTag || shortDate).trim().slice(0, 22);
+  const bundle = {
+    schemaVersion: 1,
+    issue: {
+      id: issueId,
+      shortLabel: `Issue ${String(issueNumber).padStart(3, '0')} · ${shortTag}`,
+      issueBadge: `Issue No. ${String(issueNumber).padStart(3, '0')} · ${displayDate}`,
+      coverEyebrow: String(generated.coverEyebrow || 'Featured Editorial Cartoon / Daily Satire'),
+      coverTag: String(generated.coverTag || 'Daily Satire · Ink & Sketch Edition'),
+      coverCaption: String(generated.coverCaption || coverSketch.article.deck),
+      coverSketchId: coverSketch.id,
+      ...(spreadOk ? { spreadSketchId: spreadSketch.id } : {}),
+      tickerHeadlines:
+        Array.isArray(generated.tickerHeadlines) && generated.tickerHeadlines.length > 0
+          ? generated.tickerHeadlines.map((t) => String(t).toUpperCase())
+          : [coverSketch.title.toUpperCase()],
+      sidebarStories,
+      livingStrips,
+    },
+    sketches,
+    ...(dailyLaughter && dailyLaughter.length > 0 ? { dailyLaughter } : {}),
+    ...(horoscopes ? { horoscopes } : {}),
+  };
+
+  fs.writeFileSync(existingPath, JSON.stringify(bundle, null, 2) + '\n');
+  console.log(`✅ Wrote validated issue bundle: ${existingPath}`);
+
+  // Write PR summary metadata for GitHub Actions
+  const summaryLines = [
+    `## 🗞️ ${bundle.issue.issueBadge}`,
+    `**Cover Story:** ${coverSketch.title}`,
+    `> ${bundle.issue.coverCaption}`,
+    '',
+    '### Included Stories & Sketches',
+    `- **Front Page:** ${coverSketch.title}${coverOk ? ' *(ink cartoon generated)*' : ''}${coverSketch.videoUrl ? ' *(animated cut)*' : ''}`,
+    ...(spreadOk ? [`- **Full-Page Spread:** ${spreadSketch.title} *(ink cartoon generated)*`] : []),
+    ...sidebarStories.map((s) => `- **Dispatch:** ${s.title}`),
+    ...livingStrips.map((s) => `- **Living Strip:** ${s.title}`),
+    '',
+    '### Editorial Approval & Edits',
+    '1. Open the **Cloudflare Pages Preview URL** in the checks below to review the full broadsheet.',
+    `2. Want AI to revise anything? Re-run **Daily Council - The Daily Absurd** via **Actions → Run workflow** with \`issue_id: ${issueId}\` and your notes in \`edit_notes\`.`,
+    '3. Happy with it? Click **Ready for review → Merge pull request** to publish live and automatically keep all previous editions in the Archive!',
+  ];
+
+  const summaryPath = path.join(ISSUES_DATA_DIR, '.pr-summary.md');
+  fs.writeFileSync(summaryPath, summaryLines.join('\n') + '\n');
+
+  if (process.env.GITHUB_OUTPUT) {
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, `issue_id=${issueId}\n`);
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, `cover_title=${coverSketch.title.replace(/\r?\n/g, ' ')}\n`);
+  }
 }
-main().catch(e => { console.error(e); process.exit(1); });
+
+main().catch((err) => {
+  console.error('❌ Council run failed:', err);
+  process.exit(1);
+});
