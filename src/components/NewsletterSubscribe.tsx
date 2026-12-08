@@ -3,7 +3,7 @@ import { FormEvent, useState } from 'react';
 import { IssueConfig } from '../data/sketches';
 import { ShareButton } from './ShareButton';
 
-const BUTTONDOWN_USERNAME = (import.meta.env.VITE_BUTTONDOWN_USERNAME as string | undefined)?.trim() || '';
+const BUTTONDOWN_USERNAME = (import.meta.env.VITE_BUTTONDOWN_USERNAME as string | undefined)?.trim() || 'kayrugold';
 
 export function NewsletterSubscribe({ issue }: { issue: IssueConfig }) {
   const [email, setEmail] = useState('');
