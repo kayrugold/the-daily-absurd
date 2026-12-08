@@ -21,6 +21,7 @@ jobs:
           node-version: '20'
       - run: npm install
       - run: npm install googleapis
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Run Royal Council - generate 5 articles + 3 cartoons
         run: node scripts/council_run.js --topic "${{ inputs.topic }}"
         env:
