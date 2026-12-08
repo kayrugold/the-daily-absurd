@@ -1,22 +1,8 @@
 import { ComicSfxTone } from '../utils/comicSfx';
 
-export type IssueId = 'issue-002' | 'issue-001';
+export type IssueId = string;
 
-export type SketchId =
-  | 'faa-compliance'
-  | 'emergency-canceled'
-  | 'faa-glitch'
-  | 'tsa-panic'
-  | 'flightaware'
-  | 'holding-pattern'
-  | 'post-it-backup'
-  | 'cable-news'
-  | 'buttons'
-  | 'democracy'
-  | 'busy'
-  | 'ballot'
-  | 'market'
-  | 'ai';
+export type SketchId = string;
 
 export type CharacterMood = 'neutral' | 'panicked' | 'smug' | 'shocked' | 'deadpan' | 'relieved';
 
@@ -94,6 +80,7 @@ export interface IssueConfig {
   coverTag: string;
   coverCaption: string;
   coverSketchId: SketchId;
+  spreadSketchId?: SketchId;
   tickerHeadlines: string[];
   sidebarStories: [SidebarStory, SidebarStory];
   livingStrips: LivingStripItem[];

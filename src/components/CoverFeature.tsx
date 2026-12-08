@@ -1,9 +1,9 @@
-import { BookOpen, Maximize2, Volume2, VolumeX } from 'lucide-react';
+import { Archive, BookOpen, Maximize2, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { ISSUES, IssueConfig, IssueId, SketchId } from '../data/sketches';
-import { MEDIA_FILES } from '../utils/githubMedia';
+import { ALL_ISSUES, ALL_SKETCH_SCRIPTS, ORDERED_ISSUE_IDS } from '../data/issueRegistry';
+import { IssueConfig, IssueId, SketchId } from '../data/sketches';
 import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
-import { ResilientVideo } from './ResilientMedia';
+import { ResilientImage, ResilientVideo } from './ResilientMedia';
 import { ShareButton } from './ShareButton';
 
 interface CoverFeatureProps {
@@ -25,6 +25,9 @@ function WidescreenCartoonCover({
 }) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isMuted, setIsMuted] = useState(true);
+  const coverScript = ALL_SKETCH_SCRIPTS[issue.coverSketchId];
+  const hasVideo = Boolean(coverScript?.videoUrl);
+  const coverTitle = coverScript?.title ?? issue.shortLabel;
 
   useEffect(() => {
     const video = videoRef.current;
@@ -52,22 +55,46 @@ function WidescreenCartoonCover({
       {/* Full-bleed 16:9 widescreen cartoon showcase — zero letterbox bars */}
       <article className="bg-[#251a20] border-[5px] border-[#251a20] shadow-[8px_9px_0_#24131c] overflow-hidden">
         <div className="relative aspect-video w-full bg-[#f4ebd9] overflow-hidden group">
-          <ResilientVideo
-            videoRef={videoRef}
-            source={MEDIA_FILES.complianceVideo}
-            posterSource={MEDIA_FILES.compliancePoster}
-            autoPlay
-            loop
-            muted={isMuted}
-            playsInline
-            onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
-            className="w-full h-full object-cover cursor-pointer"
-            posterClassName="w-full h-full object-cover"
-            alt="Animated ink-and-crosshatch cartoon: Compliance For Sale"
-          />
+          {hasVideo && coverScript?.videoUrl ? (
+            <ResilientVideo
+              videoRef={videoRef}
+              source={coverScript.videoUrl}
+              posterSource={coverScript.imageUrl}
+              autoPlay
+              loop
+              muted={isMuted}
+              playsInline
+              onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
+              className="w-full h-full object-cover cursor-pointer"
+              posterClassName="w-full h-full object-cover"
+              alt={`Animated ink-and-crosshatch cartoon: ${coverTitle}`}
+            />
+          ) : coverScript?.imageUrl ? (
+            <ResilientImage
+              source={coverScript.imageUrl}
+              alt={`Editorial ink cartoon: ${coverTitle}`}
+              onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
+              className="w-full h-full object-cover cursor-pointer transition-transform duration-700 group-hover:scale-[1.03]"
+            />
+          ) : (
+            <div
+              onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
+              className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#f4ebd9] cursor-pointer"
+            >
+              <span className="font-sans text-xs font-black uppercase tracking-[0.16em] text-[#bf302e]">
+                {issue.coverTag}
+              </span>
+              <h3 className="font-serif text-3xl sm:text-5xl font-black text-[#251a20] mt-2 max-w-2xl leading-tight">
+                {coverTitle}
+              </h3>
+              <p className="font-sans text-sm text-[#5c4a40] mt-3 max-w-xl">
+                Click to launch the live Sketch Theater performance.
+              </p>
+            </div>
+          )}
 
           <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#fff1d6] px-3 py-1 -rotate-2 border-2 border-[#251a20] font-sans text-[10px] sm:text-[11px] font-black tracking-[0.08em] text-[#251a20] shadow-[2px_2px_0_#24131c]">
-            ★ FEATURED CARTOON REEL ★
+            {hasVideo ? '★ FEATURED CARTOON REEL ★' : '★ FRONT-PAGE EDITORIAL INK ★'}
           </div>
         </div>
 
@@ -78,7 +105,7 @@ function WidescreenCartoonCover({
               {issue.coverTag}
             </div>
             <h2 className="font-serif text-[clamp(22px,3vw,34px)] font-black leading-[1.04] tracking-[-0.03em] text-[#fff8e6] mt-1">
-              Compliance For Sale! (Case Closed)
+              {coverTitle}
             </h2>
             <p className="font-sans text-xs sm:text-sm leading-snug mt-1.5 text-[#e6d7bd]">
               {issue.coverCaption}
@@ -86,28 +113,30 @@ function WidescreenCartoonCover({
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-            <button
-              type="button"
-              onClick={handleToggleSound}
-              aria-pressed={!isMuted}
-              className={`inline-flex items-center justify-center gap-1.5 border-2 px-3.5 py-2.5 font-sans text-xs font-black uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffe15f] ${
-                isMuted
-                  ? 'border-[#f6e7cd]/70 bg-[#36282f] text-[#fff1d6] hover:bg-[#493740]'
-                  : 'border-[#ffe15f] bg-[#bf302e] text-white'
-              }`}
-            >
-              {isMuted ? (
-                <>
-                  <VolumeX className="w-3.5 h-3.5" aria-hidden="true" />
-                  Sound Off
-                </>
-              ) : (
-                <>
-                  <Volume2 className="w-3.5 h-3.5" aria-hidden="true" />
-                  Sound On
-                </>
-              )}
-            </button>
+            {hasVideo && (
+              <button
+                type="button"
+                onClick={handleToggleSound}
+                aria-pressed={!isMuted}
+                className={`inline-flex items-center justify-center gap-1.5 border-2 px-3.5 py-2.5 font-sans text-xs font-black uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffe15f] ${
+                  isMuted
+                    ? 'border-[#f6e7cd]/70 bg-[#36282f] text-[#fff1d6] hover:bg-[#493740]'
+                    : 'border-[#ffe15f] bg-[#bf302e] text-white'
+                }`}
+              >
+                {isMuted ? (
+                  <>
+                    <VolumeX className="w-3.5 h-3.5" aria-hidden="true" />
+                    Sound Off
+                  </>
+                ) : (
+                  <>
+                    <Volume2 className="w-3.5 h-3.5" aria-hidden="true" />
+                    Sound On
+                  </>
+                )}
+              </button>
+            )}
 
             <button
               type="button"
@@ -203,12 +232,12 @@ export function CoverFeature({
         </div>
 
         <div
-          className="flex items-center gap-1 p-1 bg-[#fff1d6] border-2 border-[#251a20] shadow-[3px_3px_0_#24131c]"
+          className="flex flex-wrap items-center gap-1 p-1 bg-[#fff1d6] border-2 border-[#251a20] shadow-[3px_3px_0_#24131c]"
           role="group"
-          aria-label="Select featured cover issue"
+          aria-label="Select featured cover issue or archive edition"
         >
-          {(Object.keys(ISSUES) as IssueId[]).map((id) => {
-            const item = ISSUES[id];
+          {ORDERED_ISSUE_IDS.slice(0, 3).map((id) => {
+            const item = ALL_ISSUES[id];
             const active = id === activeIssueId;
             return (
               <button
@@ -223,17 +252,36 @@ export function CoverFeature({
               </button>
             );
           })}
+
+          {ORDERED_ISSUE_IDS.length > 3 && (
+            <label className="inline-flex items-center gap-1.5 pl-2 pr-1.5 py-1 border-l-2 border-[#251a20]/25 font-sans text-[11px] font-black uppercase tracking-wider text-[#251a20]">
+              <Archive className="w-3.5 h-3.5 text-[#bf302e] shrink-0" aria-hidden="true" />
+              <span className="sr-only">Browse full issue archive</span>
+              <select
+                value={activeIssueId}
+                onChange={(e) => onSelectIssue(e.target.value)}
+                aria-label="Issue archive"
+                className="bg-transparent font-sans text-[11px] font-black uppercase tracking-wider text-[#251a20] focus:outline-none cursor-pointer pr-1"
+              >
+                {ORDERED_ISSUE_IDS.map((id) => (
+                  <option key={id} value={id} className="bg-[#fff1d6] text-[#251a20]">
+                    Archive: {ALL_ISSUES[id].shortLabel}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
         </div>
       </div>
 
-      {activeIssueId === 'issue-002' ? (
+      {activeIssueId === 'issue-001' ? (
+        <ClassicIssueCover issue={issue} onOpenSketch={onOpenSketch} />
+      ) : (
         <WidescreenCartoonCover
           issue={issue}
           isModalOpen={isModalOpen}
           onOpenSketch={onOpenSketch}
         />
-      ) : (
-        <ClassicIssueCover issue={issue} onOpenSketch={onOpenSketch} />
       )}
     </section>
   );

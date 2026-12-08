@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-003",
+    "shortLabel": "Issue 003 · GLACIAL REBELLION",
+    "issueBadge": "Issue No. 003 · December 8, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CLIMATIC ALLEGORIES",
+    "coverTag": "Bureaucratic Meteorology · Daily Ink Edition",
+    "coverCaption": "When the Ministry canceled the Frost Census to balance the ledger, three rogue meteorologists set sail on a soup tureen to measure the thaw anyway.",
+    "coverSketchId": "issue-003-cover-frost-report-defiance",
+    "tickerHeadlines": [
+      "MINISTRY FORMALLY FORBIDS ICEBERGS FROM MELTING OUTSIDE REGULATION HOURS",
+      "PARCEL COURIERS ORDERED TO CARRY BRASS GONGS FOR AUDIBLE VERIFICATION",
+      "SUPERCOMPUTING WAFERS DISCOVERED INSIDE HIGH-GRADE SHORTBREAD CRATES"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-003-side1-shortbread-silicon-diversion",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "CONTRABAND CONFECTIONERY",
+        "title": "Billion-Penny Calculation Wafers Smuggled as Shortbread",
+        "summary": "Customs agents seize three gross of ginger wafers secretly packed with ultra-dense copper micro-relays bound for foreign automated bakeries.",
+        "ctaLabel": "Inspect Crates"
+      },
+      {
+        "id": "issue-003-side2-knock-louder-mandate",
+        "theme": "gold",
+        "eyebrow": "DOORSTEP PROTOCOL",
+        "title": "Couriers Face Fines for ‘Whisper Drops’ and Flitting Away",
+        "summary": "New postal ordinance mandates all delivery agents strike front doors with the force of an angry blacksmith before fleeing.",
+        "ctaLabel": "Hear the Knock"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-003-strip1-mortal-entity-census",
+        "episode": "Episode 01",
+        "category": "Registry Reform",
+        "title": "Bureau Abolishes Demographic Tally; Declares All Staff Identical Gray Fog",
+        "summary": "The Bureau rescinds its historic requirement to track worker categories, ordering everyone listed simply as 'Mortal Entity.'",
+        "ctaLabel": "Audit the Ledger",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-003-strip2-attic-wool-fiasco",
+        "episode": "Episode 02",
+        "category": "Domestic Calamity",
+        "title": "Insulation Repair Timetable Stretched to Decade; Rafters Swaddled in Sponge",
+        "summary": "Repairs to botched municipal attic insulation estimated to require eleven years and forty miles of knitting yarn.",
+        "ctaLabel": "Inspect Attic",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-003-strip3-frontier-readiness-query",
+        "episode": "Episode 03",
+        "category": "Border Defense",
+        "title": "Eastern Outpost Queries Confederation: ‘Are We Ready by 2030, or Should We Duck?’",
+        "summary": "Frontier Outpost asks if the Grand Confederation will have spare shields ready before the turn of the decade.",
+        "ctaLabel": "Check the Rampart",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-003-cover-frost-report-defiance": {
+      "id": "issue-003-cover-frost-report-defiance",
+      "issueId": "issue-003",
+      "title": "Ministry Cuts Frost Budget; Rogue Ice-Watchers Publish on Napkins Anyway",
+      "stageBanner": "DEPARTMENT OF COMMON SENSE — SUB-BASEMENT FOUR",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Despite an official decree declaring winter entirely resolved, sub-zero surveyors smuggled butter thermometers into the northern drifts.",
+        "byline": "By Barnaby P. Quirk, Chief Arctic Inquisitor",
+        "dateline": "UPPER SPITZBURROW —",
+        "category": "Climate Curiosities",
+        "paragraphs": [
+          "In a decisive effort to prevent damp boots across the civil service, Minister Grim officially defunded the Northern Chill Ledger yesterday, declaring that what cannot be inventoried cannot reasonably freeze. The Treasury had expected the matter to thaw into polite oblivion.",
+          "Instead, seventy-four rogue glaciologists quietly pooled their tea allowances, fashioned calipers out of surplus salad tongs, and marched onto the Great Rime Shelf. Their comprehensive five-hundred-page report was delivered this morning, hand-inked upon five thousand laundered tea-towels.",
+          "Director Beam immediately sequestered the linen in the central dryer, warning that unauthorized readings of slush constituted an acute breach of protocol. 'An unofficial puddle,' Beam noted grimly, 'is merely malicious moisture masquerading as science.'"
+        ],
+        "pullQuote": "“If the Ministry refuses to buy thermometers, the ice will simply have to dissolve under its own recognizance.”",
+        "cartoonCaption": "Editorial Cartoon — Surveyors deploy illicit fondue forks against an unbudgeted ice drift."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I specifically canceled the Northern Frost Survey! Why are my trouser cuffs dripping with unapproved slush?!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "DRIP!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The naturalists took their own temperatures, Minister. They claim the ice cap is down three inches and two biscuits.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Seize their tea towels! Classify the cold as an administrative misunderstanding!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late, sir. The mouse counsel has already certified the puddle as an sovereign body of water.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-003-spread-thinking-engine-borrowed-time": {
+      "id": "issue-003-spread-thinking-engine-borrowed-time",
+      "issueId": "issue-003",
+      "title": "Grand Cogitation Loom Nears Panic Threshold; Scholars Prescribe Chamomile",
+      "stageBanner": "BUREAU OF PERPETUAL REVIEWS — CENTRAL CLOCKTOWER",
+      "propType": "committee",
+      "article": {
+        "deck": "The continent’s premier brass calculation engine begins calculating faster than the filing cabinets can tremble.",
+        "byline": "By Penelope Quill, Senior Mechanical Correspondent",
+        "dateline": "GREATER COGTOWN —",
+        "category": "Mechanical Marvels",
+        "paragraphs": [
+          "Citizens were urged to adjust their pocket watches backwards this morning after senior caretakers of the Imperial Cogitation Loom declared civilization to be operating on borrowed spring-tension. The Loom, which was constructed to calculate egg tariffs, has begun solving existential dilemmas unprompted.",
+          "Senior Mechanist Thaddeus Fluke warned that unless the machine is introduced to a soothing regime of herbal vapor and light polka music, its predictive gears may surpass the intellect of the municipal council by Thursday afternoon.",
+          "Meanwhile, commercial speculators have begun hoarding backup abacuses, fearing that when the Loom attains ultimate enlightenment, it will decline to process the quarterly biscuit dividends out of sheer intellectual fatigue."
+        ],
+        "pullQuote": "“We taught it to count the parish turnip yields, and now it refuses to work until we define the moral status of cabbage.”",
+        "cartoonCaption": "Editorial Cartoon — The Mechanical Loom demands an afternoon nap and a small dish of cream."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The Thinking Engine has reached step forty-two thousand. It is currently humming in B-flat minor.",
+          "grimMood": "shocked",
+          "beamMood": "panicked",
+          "sfx": "WHIRR!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Feed it a sack of unanswered complaint letters! That will jam its moral faculties for a decade!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "CLANK!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It digested the complaints in three seconds, sir. It has just awarded itself a pension and a modest seaside cottage.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Preposterous. No machine qualifies for dental until it has served forty years in a draughty corridor.",
+          "grimMood": "smug",
+          "beamMood": "deadpan",
+          "sfx": "CHIME!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-003-side1-shortbread-silicon-diversion": {
+      "id": "issue-003-side1-shortbread-silicon-diversion",
+      "issueId": "issue-003",
+      "title": "Billion-Penny Calculation Wafers Smuggled as Shortbread",
+      "stageBanner": "CUSTOMS DOCK NO. 9",
+      "propType": "suitcase",
+      "article": {
+        "deck": "Port inspectors discover high-speed computing circuits disguised beneath decorative butter sugar crusts.",
+        "byline": "By Horace Nib, Port & Pie Inspector",
+        "dateline": "PORT SNACKWELL —",
+        "category": "Trade Intrigue",
+        "paragraphs": [
+          "A routine crumb-sniffing audit at Quay 4 revealed a startling cargo: forty crates marked 'Aunt Agatha’s Traditional Tea Thins' were in fact layered calculation arrays capable of simulating the universe's butter distribution.",
+          "The merchant involved claimed the microchips were simply crunchy nonpareils intended to give the pastry a firmer snap under high pressure.",
+          "The Central Biscuit Reserve has confiscated the entire consignment to prevent an unregulated surge in computational crunchiness across rival markets."
+        ],
+        "pullQuote": "“One bite gives you sixty-four billion floating-point equations and a mild craving for marmalade.”",
+        "cartoonCaption": "Editorial Cartoon — An inspector dips a high-speed logic board into a cup of Earl Grey."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why are our export biscuits processing quantum geometry, Inspector?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They were diverted toward foreign tea-rooms to compute unapproved pastry formulas, Minister.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "BEEP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Dunk them immediately! No foreign power shall out-calculate our crumpets!",
+          "grimMood": "panicked",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The tea is at boiling point, sir. The chips are currently factoring pi in peppermint glaze.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "SPLASH!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-003-side2-knock-louder-mandate": {
+      "id": "issue-003-side2-knock-louder-mandate",
+      "issueId": "issue-003",
+      "title": "Couriers Face Fines for ‘Whisper Drops’ and Flitting Away",
+      "stageBanner": "THE ROYAL VESTIBULE",
+      "propType": "button",
+      "article": {
+        "deck": "Residents complain delivery men merely glance at porches, think about tapping, and bolt down the lane.",
+        "byline": "By Tabitha Stride, Porch Sentinel",
+        "dateline": "LOWER HINGHAM —",
+        "category": "Civic Duties",
+        "paragraphs": [
+          "The Board of Parcel Propriety has issued an emergency white paper requiring delivery contractors to knock at a minimum volume of eighty-four decibels—roughly equivalent to a horse falling into an armory.",
+          "Under the previous soft-tap policy, couriers routinely slid calling cards under doors while suspended from quiet kites, claiming recipients were not at home before the bell had finished vibrating.",
+          "Couriers have responded by requesting iron gauntlets and personal cymbals, insisting that timid residents mistake their thunderous raps for thunderstorm warnings."
+        ],
+        "pullQuote": "“If the knocker does not cause the parlor sconces to rattle, the parcel has not legally arrived.”",
+        "cartoonCaption": "Editorial Cartoon — A mailman swings a sledgehammer at a fragile oak knocker."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I was seated in the hallway! The courier merely thought about my doorway and slipped away!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "RAP!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He left a slip stating your home was impenetrable, sir. Your parcel is now in a warehouse three counties away.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "WHOOSH!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Provide all postmen with cast-iron battering rams! Knock until the wallpaper curtsies!",
+          "grimMood": "shocked",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We did, sir. Half the front porches in Hingham are now woodchips, but punctuality has doubled.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "BOOM!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-003-strip1-mortal-entity-census": {
+      "id": "issue-003-strip1-mortal-entity-census",
+      "issueId": "issue-003",
+      "title": "Bureau Abolishes Demographic Tally; Declares All Staff Identical Gray Fog",
+      "stageBanner": "OFFICE OF UNIFIED PERSONNEL",
+      "propType": "ballot",
+      "article": {
+        "deck": "Sixty years of ledger columns are erased overnight to make filing cabinets feel more emotionally balanced.",
+        "byline": "By Arthur Smudge, Senior Eraser",
+        "dateline": "CLERKENWELL —",
+        "category": "Labor Logic",
+        "paragraphs": [
+          "In a sweeping modernization stroke, the personnel directorate has done away with sixty-year-old forms requiring firms to note who does what and who wears what coat.",
+          "From Monday forth, all two hundred thousand civil clerks shall be filed under the singular designation: 'Biological Biped (Desk-Adjacent).'",
+          "Critics note that while this simplifies the ink budget, payroll can no longer determine whether wages are being sent to junior clerks or office hat-stands."
+        ],
+        "pullQuote": "“If we do not know who anyone is, nobody can complain of being misfiled.”",
+        "cartoonCaption": "Editorial Cartoon — An administrator labels five distinct citizens as 'Standard Beige Unit.'"
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Who approved this census? It says our workforce consists of seven hundred shadows and a kettle!",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "SCRATCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It cuts questionnaire fatigue by ninety percent, Minister. We are all legally indistinct now.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "BLANK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then whose turn is it to stoke the coal stove?!",
+          "grimMood": "panicked",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The kettle’s, sir. According to line item four, it has seniority.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "WHISTLE!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-003-strip2-attic-wool-fiasco": {
+      "id": "issue-003-strip2-attic-wool-fiasco",
+      "issueId": "issue-003",
+      "title": "Insulation Repair Timetable Stretched to Decade; Rafters Swaddled in Sponge",
+      "stageBanner": "MUNICIPAL HOUSING LOFT",
+      "propType": "switch",
+      "article": {
+        "deck": "Efforts to remove damp horsehair from public rooftops run into unexpected structural stubbornness.",
+        "byline": "By Barnaby P. Quirk, Loft Inspector",
+        "dateline": "UPPER BRICKEND —",
+        "category": "Civic Works",
+        "paragraphs": [
+          "Householders shivering under poorly packed eaves have been informed that rectification teams will reach their street by autumn of 2037, weather permitting.",
+          "The initial contractor, who insulated seven thousand roofs using discarded crinoline skirts and wet porridge oats, has retired to the sunnier south.",
+          "In the interim, residents have been advised to wear three nightcaps and keep their toast warm by tucking it under the carpet."
+        ],
+        "pullQuote": "“A ten-year delay is barely noticeable if one remains completely motionless under an eiderdown.”",
+        "cartoonCaption": "Editorial Cartoon — Workmen slowly untangle a mountain of damp cotton wool with tea spoons."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Ten years to pull damp stuffing out of fifty ceilings?! What are the roofers using, tweezers?!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "COUGH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Tweezers would violate the union charter, sir. They are using wooden sugar tongs.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "TWANG!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The pigeons are nesting in the insulation faster than we can fish it out!",
+          "grimMood": "shocked",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then we shall reclassify the pigeons as natural roof reinforcement and close the file.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "COO!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-003-strip3-frontier-readiness-query": {
+      "id": "issue-003-strip3-frontier-readiness-query",
+      "issueId": "issue-003",
+      "title": "Eastern Outpost Queries Confederation: ‘Are We Ready by 2030, or Should We Duck?’",
+      "stageBanner": "WATCHTOWER SEVEN",
+      "propType": "radar",
+      "article": {
+        "deck": "A tiny border garrison notes that while the alliance has many polished speeches, it currently shares one helmet.",
+        "byline": "By Sergeant O. Thrum, Frontier Sentry",
+        "dateline": "MARCHLAND BORDER —",
+        "category": "Allied Defense",
+        "paragraphs": [
+          "Commanders along the eastern birch perimeter submitted an anxious memo today, asking whether confederate reinforcements scheduled for 2030 might be moved forward to, say, Tuesday afternoon.",
+          "Allied headquarters reassured the perimeter that forty-eight study panels have been convened in luxury châteaux to deliberate on standardized crossbow bolts.",
+          "The watchtower crew has taken the precaution of painting scary faces on their pumpkin reserves to deter any impulsive skirmishers from across the brook."
+        ],
+        "pullQuote": "“We have unlimited resolve, three dry blankets, and forty-two miles of very concerned undergrowth.”",
+        "cartoonCaption": "Editorial Cartoon — Two sentries take turns peering through a single brass spyglass held together by string."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The border wardens are asking if our rapid-response carriage can arrive before the next jubilee!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "GASP!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We assured them our strategic defense committee has already selected the curtain fabric for the war room.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "RATTLE!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Curtains won't deflect a catapult volley, Beam!",
+          "grimMood": "shocked",
+          "beamMood": "panicked",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They are velvet, Minister. Exceptionally thick velvet. It absorbs both dampness and unseemly noise.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "SWISH!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-003-laugh-1",
+      "rubric": "Skyway Dispatch",
+      "category": "aviation",
+      "title": "Altitude Sickness",
+      "setting": "Inside the Gondola of the Cloudship Majestic.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Navigator, why is the altimeter spinning like a roulette wheel?"
+        },
+        {
+          "speaker": "NAVIGATOR",
+          "line": "A swallow sneezed on the barometer, sir. It reads both ten thousand feet and basement cellar."
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Split the difference and lower the anchors into the soup kitchen.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Kite, Windward Reach"
+    },
+    {
+      "id": "issue-003-laugh-2",
+      "rubric": "Aviation Oddities",
+      "category": "aviation",
+      "title": "Baggage Allowance",
+      "setting": "Check-in counter at the Skyway Terminal.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "Your carpetbag is four ounces over the buoyancy ceiling."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "That's simply my lunch! A single hard-boiled egg!"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Then peel it here, sir. The yolk must fly cargo.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. T. Feather, Aerodome North"
+    },
+    {
+      "id": "issue-003-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Agenda Item Nine",
+      "setting": "Overheard in the Ministry Annex.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "We have concluded three hours of debate on whether biscuits should be classified as dry fuel."
+        },
+        {
+          "speaker": "MEMBER",
+          "line": "Did we reach a binding resolution?"
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "We did. All future ginger snaps must carry chimney flues.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Lower Inkwell"
+    },
+    {
+      "id": "issue-003-laugh-4",
+      "rubric": "The Daily Grind",
+      "category": "work",
+      "title": "Efficiency Audit",
+      "setting": "Behind the filing cabinets in Records.",
+      "dialogue": [
+        {
+          "speaker": "AUDITOR",
+          "line": "Why have you stamped this invoice seventeen times?"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "The first sixteen stamps were to authenticate the ink of the seventeenth."
+        },
+        {
+          "speaker": "AUDITOR",
+          "line": "Remarkable. Put yourself down for a commendation and two new inkpads.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Blot, Paper Mill End"
+    },
+    {
+      "id": "issue-003-laugh-5",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "Puddle Sovereignty",
+      "setting": "Outside the Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "CONSTABLE",
+          "line": "Ma'am, you cannot pitch an umbrella stand in the center of the lane."
+        },
+        {
+          "speaker": "CITIZEN",
+          "line": "This rain puddle collected on my boots, meaning it is private property."
+        },
+        {
+          "speaker": "CONSTABLE",
+          "line": "Then I must fine you five groats for unlicensed aquaculture.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Gutter, Cobbleway"
+    },
+    {
+      "id": "issue-003-laugh-6",
+      "rubric": "Domestic Inquiries",
+      "category": "everyday",
+      "title": "The Loud Knocker",
+      "setting": "Front step of No. 14 Currant Lane.",
+      "dialogue": [
+        {
+          "speaker": "HOUSEHOLDER",
+          "line": "Did you just knock down my front porch pillar?!"
+        },
+        {
+          "speaker": "COURIER",
+          "line": "I had to ensure proof of arrival, madam. Sign here before the rubble settles."
+        },
+        {
+          "speaker": "HOUSEHOLDER",
+          "line": "What was the package anyway?"
+        },
+        {
+          "speaker": "COURIER",
+          "line": "A fragile porcelain teacup. Remarkably, it survived the impact.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Miss V. Crumpet, Currant Lane"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Stamped Envelopes",
+      "headline": "A bold sprint into a revolving door.",
+      "forecast": "Your impatience with bureaucratic drift will cause you to organize a pantry rebellion. Beware of loose carpet tacks near the filing safe.",
+      "luckyItem": "Brass hole punch",
+      "threatLevel": "Mild (Sponge Shortage)",
+      "avoid": "Whispered deliveries"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Butter Ledger",
+      "headline": "Stubbornness proves remarkably lucrative.",
+      "forecast": "You will refuse to budge from a park bench until the cloud formations apologize for their tone. An unexpected biscuit will find your waistcoat.",
+      "luckyItem": "Woolen ankle-warmers",
+      "threatLevel": "Moderate (Tea Dilution)",
+      "avoid": "Rushed contracts"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Stray Carbon Paper",
+      "headline": "Two voices argue over one umbrella.",
+      "forecast": "Both sides of your mind will agree that the weather is dreadful, but disagree on whether to open the parasol. Compromise by staying indoors.",
+      "luckyItem": "Twin inkwells",
+      "threatLevel": "Low (Puddle Splatters)",
+      "avoid": "Simultaneous meetings"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Attic Moisture",
+      "headline": "A cozy eiderdown repels all external decrees.",
+      "forecast": "Home repairs may be slated for 2036, but your ability to pile pillows into a fortress remains untamed. Keep soup nearby.",
+      "luckyItem": "Ceramic hot water bottle",
+      "threatLevel": "Guarded (Drafty Sills)",
+      "avoid": "Loft inspections"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Gilded Sealing Wax",
+      "headline": "Your presence outshines the chandelier.",
+      "forecast": "Colleagues will mistake your midday yawn for a profound executive command. Run with it and declare tomorrow an official rest day.",
+      "luckyItem": "Embossed paperweight",
+      "threatLevel": "Negligible (Glitter Depletion)",
+      "avoid": "Self-effacing memos"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Chiron & Calibrated Calipers",
+      "headline": "Three decimals too precise for comfort.",
+      "forecast": "You will attempt to measure the exact melting rate of a neighbor's snowball. The results will bewilder the local constable.",
+      "luckyItem": "Foldable yardstick",
+      "threatLevel": "High (Unaligned Margins)",
+      "avoid": "Illegible handwriting"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Equal Scales",
+      "headline": "A moral quandary over ginger snaps.",
+      "forecast": "Balancing the biscuit tray will consume your entire afternoon. Peace will be restored once you eat the odd snap yourself.",
+      "luckyItem": "Porcelain saucer",
+      "threatLevel": "Mild (Crumbs in Bed)",
+      "avoid": "Three-way compromises"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Classified Folders",
+      "headline": "Secrets buried under the floorboards.",
+      "forecast": "You suspect the postal service is monitoring your tea intake via semaphore. You are probably right, but only because they envy your blend.",
+      "luckyItem": "Dark spectacles",
+      "threatLevel": "Severe (Loose Floorboards)",
+      "avoid": "Open skylights"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Frontier Map",
+      "headline": "A distant horizon calls for your boots.",
+      "forecast": "You will consider marching toward the northern ice shelf with a pocket torch. Settle for exploring the forgotten annex of the municipal library.",
+      "luckyItem": "Brass pocket compass",
+      "threatLevel": "Moderate (Wind Chills)",
+      "avoid": "Defunded expeditions"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & The Ten-Year Plan",
+      "headline": "Structure triumphs over spontaneous joy.",
+      "forecast": "While others panic about the Thinking Engine, you will have already drafted its mandatory timesheets. Order will prevail through spreadsheets.",
+      "luckyItem": "Ledger with marbling",
+      "threatLevel": "Minimal (Pencil Snaps)",
+      "avoid": "Unscheduled whimsy"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Runaway Cogs",
+      "headline": "A revolutionary way to butter toast.",
+      "forecast": "Your invention involves steam power, two springs, and an alarming squeal. The neighborhood ducks will file a formal grievance.",
+      "luckyItem": "Copper gear-sprocket",
+      "threatLevel": "Elevated (Steam Scalding)",
+      "avoid": "Over-cranked springs"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Unofficial Puddles",
+      "headline": "Drifting serenely through filing errors.",
+      "forecast": "When asked for your identification paper, you will offer an artistic water-color of a trout. Surprisingly, the bank accepts it.",
+      "luckyItem": "Waxed matchbox",
+      "threatLevel": "Low (Damp Cuffs)",
+      "avoid": "Dry arithmetic"
+    }
+  ]
+}

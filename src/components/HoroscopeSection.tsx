@@ -107,15 +107,17 @@ function ZodiacGlyph({ id, className = 'w-6 h-6' }: { id: ZodiacSignId; classNam
 }
 
 function AllSignsGrid({
+  entries,
   selectedId,
   onSelect,
 }: {
+  entries: HoroscopeEntry[];
   selectedId: ZodiacSignId;
   onSelect: (id: ZodiacSignId) => void;
 }) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-5">
-      {HOROSCOPES.map((item) => {
+      {entries.map((item) => {
         const isActive = item.id === selectedId;
         return (
           <article
@@ -163,16 +165,16 @@ function AllSignsGrid({
   );
 }
 
-export function HoroscopeSection() {
+export function HoroscopeSection({ entries = HOROSCOPES }: { entries?: HoroscopeEntry[] }) {
   const [selectedId, setSelectedId] = useState<ZodiacSignId>('aries');
   const [showAll, setShowAll] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const selected: HoroscopeEntry =
-    HOROSCOPES.find((h) => h.id === selectedId) ?? HOROSCOPES[0];
+    entries.find((h) => h.id === selectedId) ?? entries[0] ?? HOROSCOPES[0];
 
   const handleRandomSign = () => {
-    const others = HOROSCOPES.filter((h) => h.id !== selectedId);
+    const others = entries.filter((h) => h.id !== selectedId);
     const pick = others[Math.floor(Math.random() * others.length)];
     if (pick) setSelectedId(pick.id);
   };
@@ -234,7 +236,7 @@ export function HoroscopeSection() {
         role="group"
         aria-label="Choose your zodiac sign"
       >
-        {HOROSCOPES.map((sign) => {
+        {entries.map((sign) => {
           const active = sign.id === selectedId;
           return (
             <button
@@ -367,7 +369,7 @@ export function HoroscopeSection() {
         </div>
       </article>
 
-      {showAll && <AllSignsGrid selectedId={selectedId} onSelect={setSelectedId} />}
+      {showAll && <AllSignsGrid entries={entries} selectedId={selectedId} onSelect={setSelectedId} />}
     </section>
   );
 }
