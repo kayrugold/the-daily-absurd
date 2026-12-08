@@ -19,7 +19,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci
+      - run: npm install
+      - run: npm install googleapis
       - name: Run Royal Council - generate 5 articles + 3 cartoons
         run: node scripts/council_run.js --topic "${{ inputs.topic }}"
         env:
