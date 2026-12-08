@@ -69,3 +69,10 @@ jobs:
           git add "src/data/issues/${ISSUE_ID}.json" "public/assets/aistudio/${ISSUE_ID}"
           git commit -m "chore(${ISSUE_ID}): auto-publish ${COVER_TITLE}" || echo "No new changes to commit"
           git push origin main
+
+      - name: Send Morning Edition email to subscribers
+        if: ${{ inputs.edit_notes == '' }}
+        run: node scripts/send-newsletter.js
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          ISSUE_ID: ${{ steps.generate.outputs.issue_id }}

@@ -1,4 +1,5 @@
 import { IssueConfig, SketchId } from '../data/sketches';
+import { ShareButton } from './ShareButton';
 
 interface MastheadProps {
   issue: IssueConfig;
@@ -68,6 +69,19 @@ export function Masthead({ issue, onOpenSketch }: MastheadProps) {
           >
             Watch a Sketch
           </button>
+          <button
+            type="button"
+            onClick={() => scrollToSection('#subscribe')}
+            className="font-sans text-[11px] font-extrabold uppercase tracking-[0.11em] px-2.5 py-1.5 bg-[#bf302e] text-[#fff8e6] border-2 border-[#251a20] hover:bg-[#251a20] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#251a20]"
+          >
+            Morning Delivery
+          </button>
+          <ShareButton
+            sketchId={issue.coverSketchId}
+            mode="theater"
+            variant="strip-link"
+            label="Share Issue"
+          />
           <button
             type="button"
             onClick={() => scrollToSection('#about')}

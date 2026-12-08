@@ -14,6 +14,7 @@ import { DailyLaughter } from './components/DailyLaughter';
 import { HoroscopeSection } from './components/HoroscopeSection';
 import { GitHubVaultSection } from './components/GitHubVaultSection';
 import { Manifesto } from './components/Manifesto';
+import { NewsletterSubscribe } from './components/NewsletterSubscribe';
 import { SketchTheater } from './components/SketchTheater';
 import {
   ALL_ISSUES,
@@ -118,6 +119,7 @@ export default function App() {
         <SimpleComicStrip />
         <DailyLaughter items={getIssueDailyLaughter(activeIssue.id)} />
         <HoroscopeSection entries={getIssueHoroscopes(activeIssue.id)} />
+        <NewsletterSubscribe issue={activeIssue} />
         <GitHubVaultSection />
         <Manifesto
           coverSketchId={activeIssue.coverSketchId}

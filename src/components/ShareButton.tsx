@@ -257,6 +257,15 @@ export function ShareButton({
                   </div>
                   <div className="flex flex-wrap items-center gap-2">
                     <a
+                      href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 bg-[#1877f2] text-white hover:bg-[#145dbf] border-2 border-[#251a20] px-3 py-2 font-sans text-[11px] font-black uppercase tracking-wider shadow-[2px_2px_0_#24131c] transition-colors whitespace-nowrap"
+                    >
+                      <Send className="w-3 h-3" aria-hidden="true" />
+                      Facebook
+                    </a>
+                    <a
                       href={`https://twitter.com/intent/tweet?text=${encodedTextOnly}&url=${encodedUrl}`}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -273,6 +282,15 @@ export function ShareButton({
                     >
                       <Send className="w-3 h-3" aria-hidden="true" />
                       Bluesky
+                    </a>
+                    <a
+                      href={`https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedSubject}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 bg-[#bf302e] text-[#fff8e6] hover:bg-[#992422] border-2 border-[#251a20] px-3 py-2 font-sans text-[11px] font-black uppercase tracking-wider shadow-[2px_2px_0_#24131c] transition-colors whitespace-nowrap"
+                    >
+                      <Send className="w-3 h-3" aria-hidden="true" />
+                      Reddit
                     </a>
                     <a
                       href={`https://wa.me/?text=${encodedFull}`}
