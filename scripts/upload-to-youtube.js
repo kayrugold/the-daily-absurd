@@ -1,9 +1,9 @@
 // Uploads videos in public/assets/aistudio/issue-XXX/*.mp4 to YouTube
 // Uses googleapis + OAuth2 with Refresh Token from GitHub Secrets.
 // DO NOT paste secrets here - they come from process.env in Actions.
-const { google } = require('googleapis');
-const fs = require('fs');
-const path = require('path');
+import { google } from 'googleapis';
+import fs from 'fs';
+import path from 'path';
 
 async function main(){
   const oauth2 = new google.auth.OAuth2(process.env.YOUTUBE_CLIENT_ID, process.env.YOUTUBE_CLIENT_SECRET, 'https://developers.google.com/oauthplayground');
