@@ -1,0 +1,41 @@
+name: Daily Council - The Daily Absurd
+on:
+  schedule:
+    - cron: '0 15 * * *'  # 7am PT = 15:00 UTC
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Optional topic override'
+        required: false
+        default: ''
+
+jobs:
+  council:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - name: Run Royal Council - generate 5 articles + 3 cartoons
+        run: node scripts/council_run.js --topic "${{ inputs.topic }}"
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      - name: Upload videos to YouTube
+        run: node scripts/upload-to-youtube.js
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      - name: Build Vite site
+        run: npm run build
+      - name: Commit new issue
+        run: |
+          git config user.name "Royal Council Bot"
+          git config user.email "council@thedailyabsurd.pages.dev"
+          git add .
+          git commit -m "Daily Issue - Council auto-publish" || echo "nothing to commit"
+          git push
