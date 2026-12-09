@@ -128,7 +128,13 @@ export default function App() {
       </main>
 
       <footer className="py-6 px-4 text-center font-sans text-[11px] font-bold uppercase tracking-[0.1em] text-[#493d37]">
-        © 2026 The Daily Absurd · Living Satire Edition · Fictional satire, actual nonsense
+        © 2026 The Daily Absurd · Living Satire Edition ·{' '}
+        <a
+          href="https://andysdevstudio.pages.dev/"
+          className="text-[#253c5b] underline decoration-2 underline-offset-2 hover:text-[#bf302e] transition-colors"
+        >
+          Back to Andy&apos;s Dev Studio
+        </a>
       </footer>
 
       <SketchTheater

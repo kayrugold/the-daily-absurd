@@ -1,3 +1,4 @@
+import { ArrowLeft } from 'lucide-react';
 import { IssueConfig, SketchId } from '../data/sketches';
 import { ShareButton } from './ShareButton';
 
@@ -17,8 +18,17 @@ export function Masthead({ issue, onOpenSketch }: MastheadProps) {
   return (
     <header className="bg-[#fff1d6] border-b-[5px] border-[#251a20] relative z-10">
       <div className="max-w-[1260px] mx-auto px-3 sm:px-5 pt-3.5 pb-2.5">
-        <div className="flex justify-between items-center font-sans text-[11px] font-bold uppercase tracking-[0.13em] leading-snug gap-4">
-          <span className="text-[#251a20]">Independent nonsense since tomorrow</span>
+        <div className="flex justify-between items-center font-sans text-[11px] font-bold uppercase tracking-[0.13em] leading-snug gap-3 flex-wrap">
+          <div className="flex items-center gap-3 flex-wrap">
+            <a
+              href="https://andysdevstudio.pages.dev/"
+              className="inline-flex items-center gap-1 bg-[#253c5b] text-[#fff8e6] hover:bg-[#bf302e] border-2 border-[#251a20] px-2.5 py-0.5 text-[10px] font-black tracking-[0.1em] shadow-[2px_2px_0_#24131c] transition-colors whitespace-nowrap"
+            >
+              <ArrowLeft className="w-3 h-3" aria-hidden="true" />
+              Andy&apos;s Dev Studio
+            </a>
+            <span className="text-[#251a20] hidden sm:inline">Independent nonsense since tomorrow</span>
+          </div>
           <span className="text-[#bf302e] whitespace-nowrap shrink-0">{issue.issueBadge}</span>
         </div>
 
