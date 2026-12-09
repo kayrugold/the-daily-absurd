@@ -36,6 +36,11 @@ async function main() {
     '---',
     '',
     '### Also in Today’s Paper',
+    ...(issue.spreadSketchId && sketches[issue.spreadSketchId]
+      ? [
+          `- **Double Spread: ${sketches[issue.spreadSketchId].title}** — ${sketches[issue.spreadSketchId].article?.deck || ''} ([Read Spread](${SITE_URL}/?sketch=${encodeURIComponent(issue.spreadSketchId)}&tab=article))`,
+        ]
+      : []),
     ...issue.sidebarStories.map(
       (s) => `- **${s.title}** — ${s.summary} ([Open Bit](${SITE_URL}/?sketch=${encodeURIComponent(s.id)}&tab=theater))`,
     ),

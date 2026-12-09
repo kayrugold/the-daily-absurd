@@ -66,7 +66,10 @@ jobs:
           git config user.name "Royal Council Bot"
           git config user.email "council@thedailyabsurd.pages.dev"
 
-          git add "src/data/issues/${ISSUE_ID}.json" "public/assets/aistudio/${ISSUE_ID}"
+          git add "src/data/issues/${ISSUE_ID}.json" "public/feed.xml"
+          if [ -d "public/assets/aistudio/${ISSUE_ID}" ] && [ "$(ls -A "public/assets/aistudio/${ISSUE_ID}" 2>/dev/null)" ]; then
+            git add "public/assets/aistudio/${ISSUE_ID}"
+          fi
           git commit -m "chore(${ISSUE_ID}): auto-publish ${COVER_TITLE}" || echo "No new changes to commit"
           git push origin main
 

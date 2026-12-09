@@ -177,6 +177,40 @@ async function geminiJson(prompt) {
 }
 
 async function geminiCartoonImage(prompt, outPath) {
+  // 1. Try Imagen 3 endpoint (v1beta :predict)
+  const imagenModels = ['imagen-3.0-generate-002', 'imagen-3.0-generate-001'];
+  for (const model of imagenModels) {
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:predict?key=${API_KEY}`;
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          instances: [{ prompt }],
+          parameters: {
+            sampleCount: 1,
+            aspectRatio: '16:9',
+            outputOptions: { mimeType: 'image/png' },
+          },
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        console.warn(`Imagen model ${model} failed (${res.status}): ${data?.error?.message || 'unknown'}`);
+        continue;
+      }
+      const b64 = data.predictions?.[0]?.bytesBase64Encoded;
+      if (b64) {
+        fs.writeFileSync(outPath, Buffer.from(b64, 'base64'));
+        console.log(`Generated editorial ink cartoon via Imagen (${model}): ${outPath}`);
+        return true;
+      }
+    } catch (err) {
+      console.warn(`Imagen model ${model} error: ${err.message}`);
+    }
+  }
+
+  // 2. Try multimodal Gemini generateContent models with IMAGE response modality
   const discovered = await discoverModels();
   const dynamicImage = discovered
     .filter(
@@ -187,7 +221,7 @@ async function geminiCartoonImage(prompt, outPath) {
     )
     .map((m) => m.name.replace(/^models\//, ''));
 
-  const models = [...new Set([...dynamicImage, 'gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'])];
+  const models = [...new Set([...dynamicImage, 'gemini-2.0-flash-exp', 'gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'])];
 
   for (const model of models) {
     try {
@@ -627,6 +661,35 @@ async function main() {
   fs.writeFileSync(existingPath, JSON.stringify(bundle, null, 2) + '\n');
   console.log(`✅ Wrote validated issue bundle: ${existingPath}`);
 
+  // Automatically update public RSS feed
+  try {
+    const feedPath = path.join('public', 'feed.xml');
+    const siteUrl = 'https://the-daily-absurd.pages.dev';
+    const issueUrl = `${siteUrl}/?issue=${encodeURIComponent(bundle.issue.id)}`;
+    const pubDate = new Date().toUTCString();
+
+    const newItem = `    <item>
+      <title>${bundle.issue.issueBadge}: ${coverSketch.title.replace(/&/g, '&amp;')}</title>
+      <link>${issueUrl}</link>
+      <guid isPermaLink="true">${issueUrl}</guid>
+      <pubDate>${pubDate}</pubDate>
+      <description><![CDATA[${bundle.issue.coverCaption}]]></description>
+    </item>`;
+
+    if (fs.existsSync(feedPath)) {
+      const existing = fs.readFileSync(feedPath, 'utf8');
+      if (!existing.includes(`<link>${issueUrl}</link>`)) {
+        const updated = existing
+          .replace(/<lastBuildDate>.*?<\/lastBuildDate>/, `<lastBuildDate>${pubDate}</lastBuildDate>`)
+          .replace(/(<atom:link [^>]+>)/, `$1\n${newItem}`);
+        fs.writeFileSync(feedPath, updated);
+        console.log(`✅ Updated public/feed.xml with ${bundle.issue.id}`);
+      }
+    }
+  } catch (err) {
+    console.warn(`RSS update skipped: ${err.message}`);
+  }
+
   // Write PR summary metadata for GitHub Actions
   const summaryLines = [
     `## 🗞️ ${bundle.issue.issueBadge}`,
@@ -650,7 +713,8 @@ async function main() {
 
   if (process.env.GITHUB_OUTPUT) {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `issue_id=${issueId}\n`);
-    fs.appendFileSync(process.env.GITHUB_OUTPUT, `cover_title=${coverSketch.title.replace(/\r?\n/g, ' ')}\n`);
+    const cleanTitle = coverSketch.title.replace(/["'\r\n]/g, '').trim();
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, `cover_title=${cleanTitle}\n`);
   }
 }
 

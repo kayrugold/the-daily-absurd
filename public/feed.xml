@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Daily Absurd — A Living Satire Magazine</title>
+    <link>https://the-daily-absurd.pages.dev/</link>
+    <description>The world's most unreliable source of extremely reliable laughter. Daily animated editorial cartoons, bureaucratic dispatches, and vintage broadsheet satire.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <atom:link href="https://the-daily-absurd.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Issue No. 003: Glacial Rebellion — Ministry Cuts Frost Budget</title>
+      <link>https://the-daily-absurd.pages.dev/?issue=issue-003</link>
+      <guid isPermaLink="true">https://the-daily-absurd.pages.dev/?issue=issue-003</guid>
+      <pubDate>Tue, 08 Dec 2026 13:00:00 GMT</pubDate>
+      <description><![CDATA[When the Ministry canceled the Frost Census to balance the ledger, three rogue meteorologists set sail on a soup tureen to measure the thaw anyway. Also featuring: Supercomputing Wafers Smuggled as Shortbread and Doorstep Courier Knock Ordinances.]]></description>
+    </item>
+    <item>
+      <title>Issue No. 002: Compliance For Sale! (Case Closed)</title>
+      <link>https://the-daily-absurd.pages.dev/?issue=issue-002</link>
+      <guid isPermaLink="true">https://the-daily-absurd.pages.dev/?issue=issue-002</guid>
+      <pubDate>Fri, 13 Nov 2026 13:00:00 GMT</pubDate>
+      <description><![CDATA[Equipped with a propeller beanie and a clipboard marked "COMPLIANCE (FOR SALE)", the FAA Chief rubber-stamps the entire sky. Paired with the full uncropped double-spread: National Emergency Canceled!]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/kayrugold/the-daily-absurd@main/public/assets/aistudio/gemini_generated_video_cd422f4e_62bfb5e0.mp4" length="16043210" type="video/mp4" />
+    </item>
+    <item>
+      <title>Issue No. 001: The Great Button Crisis</title>
+      <link>https://the-daily-absurd.pages.dev/?issue=issue-001</link>
+      <guid isPermaLink="true">https://the-daily-absurd.pages.dev/?issue=issue-001</guid>
+      <pubDate>Sun, 01 Nov 2026 13:00:00 GMT</pubDate>
+      <description><![CDATA[Two officials. One gigantic red button. Neither knows what it does, so they form a committee to study whether to form a pressing committee.]]></description>
+    </item>
+  </channel>
+</rss>

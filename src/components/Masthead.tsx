@@ -60,6 +60,13 @@ export function Masthead({ issue, onOpenSketch }: MastheadProps) {
           </button>
           <button
             type="button"
+            onClick={() => scrollToSection('#advice')}
+            className="font-sans text-[11px] font-extrabold uppercase tracking-[0.11em] px-2.5 py-1.5 text-[#251a20] hover:bg-[#f6ba36] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#251a20]"
+          >
+            Advice Column
+          </button>
+          <button
+            type="button"
             onClick={() => scrollToSection('#laughter')}
             className="font-sans text-[11px] font-extrabold uppercase tracking-[0.11em] px-2.5 py-1.5 text-[#251a20] hover:bg-[#f6ba36] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#251a20]"
           >
@@ -72,6 +79,14 @@ export function Masthead({ issue, onOpenSketch }: MastheadProps) {
           >
             Horoscopes
           </button>
+          <a
+            href="/feed.xml"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-sans text-[11px] font-extrabold uppercase tracking-[0.11em] px-2.5 py-1.5 text-[#251a20] hover:bg-[#f6ba36] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#251a20]"
+          >
+            RSS Feed
+          </a>
           <button
             type="button"
             onClick={() => onOpenSketch(issue.coverSketchId, 'theater')}
