@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-004",
+    "shortLabel": "Issue 004 · MICRO-WAFER CRISIS",
+    "issueBadge": "Issue No. 004 · December 10, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / COUNTERINTELLIGENCE",
+    "coverTag": "High Tech Espionage · Daily Ink Edition",
+    "coverCaption": "Minister Grim discovers that the nation's premier computation-wafers were smuggled out inside a hollowed-out tin of export shortbread.",
+    "coverSketchId": "issue-004-cover-micro-wafer-catastrophe",
+    "tickerHeadlines": [
+      "PARLIAMENT REPLACES PRIME CHAIR WITH IDENTICAL CHAIR; NATION REPORTEDLY UNAWARE",
+      "MOSQUITO DIPLOMATS FORMALLY CLASSIFY LAGER DRINKERS AS GRADE-A SNACKS",
+      "PUMP MONOPOLY DEFENDS EXTRA TWELVE GROATS PER GALLON AS 'ATMOSPHERIC VINTAGE FEE'"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-004-side1-mosquito-palate-survey",
+        "theme": "blue",
+        "stamp": "STUDY RESULTS",
+        "eyebrow": "DIPLOMATIC ENTOMOLOGY",
+        "title": "Gnats Vote Lager Drinkers 'Most Palatable Confection'",
+        "summary": "Laboratory tests prove gnats prefer malted barley enthusiasts over zinc-covered sunbathers by an overwhelming margin.",
+        "ctaLabel": "Inspect the findings"
+      },
+      {
+        "id": "issue-004-side2-mandatory-recreational-merriment",
+        "theme": "gold",
+        "eyebrow": "OFFICE MANDATES",
+        "title": "Department of Common Sense Enforces Mandatory Joviality",
+        "summary": "Civil servants face reprimands for skipping awkward departmental mixer featuring lukewarm cheese cubes and forced small talk.",
+        "ctaLabel": "Review the protocol"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-004-strip1-cabinet-musical-chairs",
+        "episode": "Episode 01",
+        "category": "Coalition Shuffles",
+        "title": "Ruling Council Resolves Crisis by Exchanging Nameplates",
+        "summary": "The Ruling Council swaps the Prime Minister's brass nameplate while everyone is at lunch.",
+        "ctaLabel": "Witness the swap",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-004-strip2-person-of-the-year-weaver",
+        "episode": "Episode 02",
+        "category": "Digital Oracles",
+        "title": "Grand Alchemist of the Thinking Loom Wins Man of the Century",
+        "summary": "The Chief Mechanist who taught steam engines to compose poetry is crowned Person of the Century.",
+        "ctaLabel": "Meet the Weaver",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-004-strip3-census-headcount-rebellion",
+        "episode": "Episode 03",
+        "category": "Census Defiance",
+        "title": "Headcount Bureau Defies Decree to Un-Count Colorful Citizens",
+        "summary": "The Bureau of Headcounts refuses an order to delete citizens who prefer unorthodox umbrella colors.",
+        "ctaLabel": "Count the tally",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-004-cover-micro-wafer-catastrophe": {
+      "id": "issue-004-cover-micro-wafer-catastrophe",
+      "issueId": "issue-004",
+      "title": "Parliament Probes 'Counterintelligence Biscuit Catastrophe'",
+      "stageBanner": "SUBCOMMITTEE ON SUSPICIOUS HARDWARE",
+      "propType": "committee",
+      "article": {
+        "deck": "Legislators demand answers after apex computation-wafers were allegedly mislabeled as fancy baking sprinkles and mailed abroad.",
+        "byline": "By Barnaby P. Quirk, Chief Escritoire Correspondent",
+        "dateline": "LOWER FOGBOTTOM —",
+        "category": "National Security",
+        "paragraphs": [
+          "A closed-door parliamentary inquest dissolved into pandemonium yesterday after defense watchdogs revealed that the realm's most advanced synthetic-calculating chips had gone missing from the Apex Silicon Foundry. The miniature calculating wafers, capable of guessing what a citizen wants to purchase three seconds before they enter a shop, were reportedly smuggled across the border disguised as almond dragees.",
+          "Minister Grim slammed his brass gavel into a commemorative tea saucer, declaring the incident 'a counterintelligence catastrophe of the crunchiest magnitude.' Witnesses testified that the microscopic architecture had been duplicated entirely onto punch-tape and tucked into an attaché case belonging to an unnamed foreign envoy who claimed he was merely testing the local tea customs.",
+          "Director Beam countered that security protocols were followed to the letter, noting the transport box had been secured with three loops of reinforced twine. The tiny mouse lawyer representing the foundry’s board argued that the chips were not technically stolen, but had merely embarked on an unchaperoned sabbatical to broaden their computational horizons."
+        ],
+        "pullQuote": "“We spent six billion groats on an impenetrable vault, only for someone to mark the crate ‘Slightly Stale Macaroons’ and wave it past customs.”",
+        "cartoonCaption": "Editorial Cartoon — Minister Grim inspects the illicit computation-wafer while the mouse lawyer files a demurrer."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Explain to this committee how sixty thousand hyper-calculating wafers vanished into thin air, Beam!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They did not vanish, Minister. They were repurposed as decorative sprinkles on export-grade scones.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Foreign adversaries can now compute our domestic biscuit output three decades in advance!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "On the bright side, our trade deficit in baked goods has never looked more technologically advanced.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-004-spread-fuel-blackspot-cartography": {
+      "id": "issue-004-spread-fuel-blackspot-cartography",
+      "issueId": "issue-004",
+      "title": "Cartographers Accused of Drawing 12-Groat Fuel Penalties",
+      "stageBanner": "DEPARTMENT OF ARBITRARY VALVES",
+      "propType": "button",
+      "article": {
+        "deck": "Motorists outside the capital discover their petrol carries a hefty surcharge purely because their postcode sounds desolate.",
+        "byline": "By Cordelia Finch, Senior Fluid Logistics Scribe",
+        "dateline": "UPPER BRIMBLE —",
+        "category": "Domestic Ledger",
+        "paragraphs": [
+          "Citizens motoring through the outlying shires faced financial distress this morning upon discovering that fuel pump operators had instituted a localized twelve-groat penalty per decilitre. Station superintendents maintained the price disparity was not price-gouging, but rather an essential 'existential altitude tariff' for regions where sheep outnumber telegraph poles.",
+          "According to a leaked dossier from the Central Petroleum Guild, certain junctions were declared 'commercial blackspots' using a vintage dartboard and a damp sponge. Drivers idling at the pumps noted that crossing an unmarked lane on the high street lowered the price of kerosene instantly, prompting three motorists to push their vehicles by hand across county borders.",
+          "The Skyway Authority commended the pricing strategy, claiming it encouraged citizens to reflect upon the spiritual weight of long journeys. Consumer advocates have urged motorists to retaliate by paying solely in mismatched buttons and copper washers until parity is restored."
+        ],
+        "pullQuote": "“If you drive past the old mill, the petrol costs more simply because the pump handle feels lonesome.”",
+        "cartoonCaption": "Editorial Cartoon — Motorists push sedans across an arbitrary white chalk line to save twelve groats."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Grim, why did my tractor cost seventy groats more to fill in South Farthing than in Central Square?",
+          "grimMood": "deadpan",
+          "beamMood": "panicked",
+          "sfx": "CLINK!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "South Farthing has brooding geography, Beam. The pump mechanics must charge for atmospheric bleakness.",
+          "grimMood": "smug",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is four yards down the road! The hose stretches across the county boundary!",
+          "grimMood": "smug",
+          "beamMood": "panicked",
+          "shake": true
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then stretch it with dignity. The border-crossing surcharge applies to rubber tubing as well.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "HONK!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-004-side1-mosquito-palate-survey": {
+      "id": "issue-004-side1-mosquito-palate-survey",
+      "issueId": "issue-004",
+      "title": "Gnats Vote Lager Drinkers 'Most Palatable Confection'",
+      "stageBanner": "BUREAU OF INSECT AFFAIRS",
+      "propType": "clipboard",
+      "article": {
+        "deck": "A landmark scientific inquiry concludes that biting midges possess an extraordinary appreciation for tavern patrons while despising sunblock.",
+        "byline": "By Dr. Humphrey Bog-Trotter, Vice-Entomologist",
+        "dateline": "SWAMP VALE —",
+        "category": "Fauna & Flagon",
+        "paragraphs": [
+          "The Royal Institute of Persistent Itching released its annual gastronomic review today, establishing conclusively that the regional mosquito population prefers pints of dark mild over citrus-scented barrier creams by twenty to one.",
+          "Test subjects who consumed two tankards of bitter were pursued across open marshland by enthusiastic insect brigades, whereas individuals slathered in SPF 50 were dismissed as 'chalky and uninspired.'",
+          "Mosquito elders have urged their youth to avoid tourist skin entirely, warning that titanium dioxide ruins the subtle bouquet of fresh hemoglobin."
+        ],
+        "pullQuote": "“The insect palate has matured. Sunblock is considered uncouth; stout is a delicacy.”",
+        "cartoonCaption": "Editorial Cartoon — Mosquito wearing a napkin tucks into a tankard of bitter."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam, the garden party is cancelled. The swamp delegation demands a keg of porter.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Just cover the guests in thick zinc ointment, Minister. It is scientifically repellent.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "BUZZ!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They refuse to look like frosted wedding cakes while discussing the municipal drainage levy!",
+          "grimMood": "panicked",
+          "beamMood": "relieved",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then they shall provide the evening's entertainment. And dinner.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "SLAP!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-004-side2-mandatory-recreational-merriment": {
+      "id": "issue-004-side2-mandatory-recreational-merriment",
+      "issueId": "issue-004",
+      "title": "Department of Common Sense Enforces Mandatory Joviality",
+      "stageBanner": "BREAKROOM ANNEX B",
+      "propType": "cake",
+      "article": {
+        "deck": "New civic ordinance dictates that missing the quarterly Friday bowling social is treasonous sullenness.",
+        "byline": "By Penelope Quill, Social Cohesion Monitor",
+        "dateline": "HALL OF ARCHIVES —",
+        "category": "Corporate Penance",
+        "paragraphs": [
+          "Civil service personnel were formally instructed this morning that attendance at tonight’s 'Informal Colleague Synergy Hour' is strictly compulsory and subject to clipboard verification. The event promises lukewarm ginger beer, slightly sweated cheddar cubes, and precisely forty minutes of unscripted conversation regarding wallpaper paste.",
+          "Undersecretary Vane warned that lingering by the coat rack for more than four consecutive minutes will be interpreted as insubordination. 'Spontaneous merriment must occur between five and seven post-meridian,' read the operational directive.",
+          "Employees have begun consulting the mouse lawyer on whether claiming an allergy to team-building games constitutes a protected administrative status."
+        ],
+        "pullQuote": "“Smiles will be logged every ten minutes. Slumping by the ficus plant is docked from your pension.”",
+        "cartoonCaption": "Editorial Cartoon — Civil servants grimly clapping to a metronome around a plate of cheddar."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Are you ready for the mixer, Grim? I have prepared seven non-offensive conversational topics about gravel.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I would rather be audited by the Sewer Commission than discuss your gravel collection, Beam.",
+          "grimMood": "panicked",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Participation is mandatory. We have hired an accordion player to ensure high morale.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "SQUEEZE!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "May the archives preserve us. Fetch my earplugs and tell the mouse lawyer I’ve expired.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-004-strip1-cabinet-musical-chairs": {
+      "id": "issue-004-strip1-cabinet-musical-chairs",
+      "issueId": "issue-004",
+      "title": "Ruling Council Resolves Crisis by Exchanging Nameplates",
+      "stageBanner": "GRAND CABINET CHAMBER",
+      "propType": "ballot",
+      "article": {
+        "deck": "A historic change of national leadership was achieved without a vote when custodians accidentally reversed two oak desks.",
+        "byline": "By Thaddeus Crumb, Political Scribe",
+        "dateline": "PORTICO ROW —",
+        "category": "Statecraft",
+        "paragraphs": [
+          "In an unprecedented realignment of executive power, the ruling coalition completed its transition of authority in under four minutes yesterday. The former Grand Marshal took the Chief Overseer's seat, while the Chief Overseer sat in the former Grand Marshal's chair, entirely solving an eight-year deadlock.",
+          "Observers reported that the policy agenda remained identical down to the brand of ink blotters, though the tea tray was rotated ninety degrees clockwise to symbolize sweeping democratic renewal.",
+          "Citizens gathered outside the gates praised the bloodless transition, noting that the new administration looked comfortably indistinguishable from the old one."
+        ],
+        "pullQuote": "“Nothing stabilizes an empire quite like rotating the mahogany furniture.”",
+        "cartoonCaption": "Editorial Cartoon — Two identical officials high-fiving as they exchange leather chairs."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A new dawn has arrived! We have replaced the Prime Minister with his deputy cousin!",
+          "grimMood": "smug",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Does this mean the budget for biscuit storage has increased, Minister?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "RUSTLE!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Certainly not. It means the memos will now be signed with blue ink instead of purple.",
+          "grimMood": "deadpan",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Radical progress indeed. I shall alert the stationary depot immediately.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-004-strip2-person-of-the-year-weaver": {
+      "id": "issue-004-strip2-person-of-the-year-weaver",
+      "issueId": "issue-004",
+      "title": "Grand Alchemist of the Thinking Loom Wins Man of the Century",
+      "stageBanner": "ORACLE GUILD HALL",
+      "propType": "radar",
+      "article": {
+        "deck": "A modest lab director who taught punch-card engines to simulate human remorse receives the coveted gilded laurel.",
+        "byline": "By Ignatius Cog, Mechanical Philosophy Editor",
+        "dateline": "FOUNDRY DISTRICT —",
+        "category": "Innovation",
+        "paragraphs": [
+          "The Society of Clockwork Scribes has awarded its highest distinction to Master Artificer Amadeus Wire, whose experimental calculating loom recently authored an entire three-act comedy and then apologized for the second act.",
+          "Wire, known for his austere diet of cold cabbage and boiled water, accepted the award via a mechanical brass phonograph while hiding inside a ventilation duct to avoid public speaking.",
+          "The award committee noted that Wire's engine is now capable of producing ninety-eight percent of all civil service excuses with half the steam consumption."
+        ],
+        "pullQuote": "“He built an engine so intelligent it spends its weekends contemplating its own warranty.”",
+        "cartoonCaption": "Editorial Cartoon — A shy engineer receiving a trophy from an enormous brass gear."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Master Wire's new thinking machine has just solved our pension shortfall, Grim!",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "By discovering new wealth, Beam?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "WHIRR!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "No, by convincing the pensioners that money is an optical illusion invented by cobblers.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Magnificent. Order three hundred more looms before the Treasury wakes up.",
+          "grimMood": "smug",
+          "beamMood": "relieved",
+          "sfx": "CHING!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-004-strip3-census-headcount-rebellion": {
+      "id": "issue-004-strip3-census-headcount-rebellion",
+      "issueId": "issue-004",
+      "title": "Headcount Bureau Defies Decree to Un-Count Colorful Citizens",
+      "stageBanner": "BUREAU OF PERPETUAL REVIEWS",
+      "propType": "postit",
+      "article": {
+        "deck": "Statisticians maintain that individuals who wear chartreuse waistcoats are statistically real, despite executive attempts to ignore them.",
+        "byline": "By Tabitha Ledger, Demographics Editor",
+        "dateline": "CENTRAL ARCHIVE —",
+        "category": "Census & Ledger",
+        "paragraphs": [
+          "The Bureau of Headcounts drew a firm ink-line in the sand this morning, publishing a comprehensive tally that stubbornly includes every eccentric, left-handed accordionist, and unorthodox lifestyle practitioner in the province.",
+          "An executive directive issued last Tuesday had sought to erase all data columns concerning citizens who do not eat mutton on Thursdays, with officials claiming the omission would save ink. Chief Statistician Bramble refused, noting that pencil lead cannot erase human existence without causing severe friction burns on the paper.",
+          "The report proved that colorful citizens pay forty percent of the realm’s pastry taxes, making their erasure not only difficult but fiscally ruinous."
+        ],
+        "pullQuote": "“If we pretend they do not exist, who is going to pay the tariff on silk neckties?”",
+        "cartoonCaption": "Editorial Cartoon — A statistician defending a ledger from an enormous rubber eraser."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Bramble! I told you to condense the census down to 'Normal Persons' and 'Others'!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We tried, Minister, but the 'Others' bought all the ginger cake and formed a trade union.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "PAGE TURN!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can we at least classify them as fictional characters for tax purposes?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The mouse lawyer advises that fictional characters are exempt from salt duties. Count every one of them.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "THUD!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-004-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Agenda Streamlining",
+      "setting": "Overheard in the Department of Common Sense, Committee Room 4.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "We must conclude this meeting by noon to maintain productivity."
+        },
+        {
+          "speaker": "SECRETARY",
+          "line": "Should we move directly to the substantive motion on fiscal reserves?"
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Good heavens, no. We have seventy minutes allocated to approving the phrasing of the adjournment motion.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Mallow, Lower Fogbottom"
+    },
+    {
+      "id": "issue-004-laugh-2",
+      "rubric": "Skyward Bound",
+      "category": "aviation",
+      "title": "Cloud Clearance",
+      "setting": "Overheard on the Skyway Zephyr approaching Cloud Haven.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Attention passengers, we are encountering severe bureaucratic turbulence."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Is there a squall ahead?"
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "No, the customs balloonist dropped his stamp pad and we must circle until it dries.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Barnaby Fluke, Upper Stratus"
+    },
+    {
+      "id": "issue-004-laugh-3",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "The Premium Pump",
+      "setting": "At the Budget Barn Petrol Emporium.",
+      "dialogue": [
+        {
+          "speaker": "MOTORIST",
+          "line": "Why does the kerosene at Pump 3 cost twelve groats more than Pump 2?"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "Pump 3 has an unobstructed view of the municipal duck pond."
+        },
+        {
+          "speaker": "MOTORIST",
+          "line": "My motorcar doesn't care about the ducks!",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Gladys Ogle, North Farthing"
+    },
+    {
+      "id": "issue-004-laugh-4",
+      "rubric": "Skyward Bound",
+      "category": "aviation",
+      "title": "Overweight Baggage",
+      "setting": "Skyway Authority Terminal Gate 7.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "I'm sorry sir, your thimble case exceeds the maximum aerodynamic allowance by two drams."
+        },
+        {
+          "speaker": "MOUSE LAWYER",
+          "line": "That is my emergency brief for the Privy Council!"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Then I suggest you file it under your hat or prepare to be catapulted.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Arthur Nibble, Solicitor's Alley"
+    },
+    {
+      "id": "issue-004-laugh-5",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Friday Mixer",
+      "setting": "In the hallway beside the breakroom water cooler.",
+      "dialogue": [
+        {
+          "speaker": "JUNIOR CLERK",
+          "line": "How long have you been hiding behind the coat racks?"
+        },
+        {
+          "speaker": "SENIOR AUDITOR",
+          "line": "Forty-five minutes. If I step out, someone will ask me my hobby."
+        },
+        {
+          "speaker": "JUNIOR CLERK",
+          "line": "Make room. My hobby is spreadsheets and I don't want anyone to know.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Clara Higgins, Archives Vault"
+    },
+    {
+      "id": "issue-004-laugh-6",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "Insect Etiquette",
+      "setting": "At a riverside picnic table.",
+      "dialogue": [
+        {
+          "speaker": "PICNICKER",
+          "line": "I covered myself in garlic, citronella, and vinegar, yet the gnats still bit me!"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Well of course they did."
+        },
+        {
+          "speaker": "PICNICKER",
+          "line": "Why?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "You seasoned yourself like a Sunday roast.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Silas Thistle, Bramble Creek"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A bold step into the wrong filing cabinet awaits.",
+      "forecast": "Your impatience will lead you to sign three requisition forms without reading the annexes. Expect delivery of twelve gross of unsharpened goose quills.",
+      "luckyItem": "A three-hole punch with one blunt prong",
+      "threatLevel": "Mild (Pencil Shaving Overflow)",
+      "avoid": "Offering constructive criticism at the Friday mixer"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Central Biscuit Vault",
+      "headline": "Stubbornness serves as your primary defense against reform.",
+      "forecast": "A supervisor will attempt to reorganize your desk drawers according to the Metric System. Resisting with heavy paperweights will ensure ultimate spiritual peace.",
+      "luckyItem": "A stale custard cream used as a wedge",
+      "threatLevel": "Moderate (Audit Imminent)",
+      "avoid": "Uncertified dairy products in the tea annex"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Dual Keyboards",
+      "headline": "Both of your personalities agree that meetings are useless.",
+      "forecast": "You will draft two conflicting telegrams regarding fuel allowances. Fortunately, both will be lost in the pneumatic tubing before causing national alarm.",
+      "luckyItem": "A double-ended blue pencil",
+      "threatLevel": "High (Cross-Talk on Line 4)",
+      "avoid": "Explaining the joke before the punchline"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & The Breakroom Kettle",
+      "headline": "Emotional attachment to office stationery peaks today.",
+      "forecast": "Someone will borrow your favorite brass stapler without filling out Form 9B. Retaliate by drinking the last drop of boiling water and leaving the kettle dry.",
+      "luckyItem": "A damp woollen card index",
+      "threatLevel": "Guarded (Lipton Shortage)",
+      "avoid": "Eye contact with mandatory joviality monitors"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Gilded Nameplates",
+      "headline": "Your vanity demands an engraved brass paperweight.",
+      "forecast": "You will be mistaken for a visiting diplomat due to the excessive starch in your cravat. Accept the free canapés before anyone inspects your badge.",
+      "luckyItem": "A shiny pocket monocle",
+      "threatLevel": "Low (Ego Deflation)",
+      "avoid": "Sitting in the Prime Minister's rotating chair"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Chiron & Decimal Alignments",
+      "headline": "The margin widths in today’s dispatch will bring tears of joy.",
+      "forecast": "You will discover a clerical error from 1894 that invalidates a minor river tax. Keep quiet or you will be asked to recalculate the entire provincial ledger.",
+      "luckyItem": "A steel ruler with millimeter serrations",
+      "threatLevel": "Severe (Misaligned Comma)",
+      "avoid": "Chalk dust on navy trousers"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "The Scales & Weigh-Station Fees",
+      "headline": "Indecision saves you from committing to the office outing.",
+      "forecast": "Waffling between the chicken pate and the dry biscuits will cause the tea break to expire before you choose. You win by default.",
+      "luckyItem": "A perfectly balanced brass balance",
+      "threatLevel": "Mild (Tie-Break Vote)",
+      "avoid": "Volunteering to referee the lunch shuffleboard"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Locked Dispatch Cases",
+      "headline": "A secret you buried in the cellar begins to tick rhythmically.",
+      "forecast": "It is merely the water meter, but you will suspect industrial espionage until sundown. Feed the mouse lawyer a crumb to secure his silence.",
+      "luckyItem": "A tin of confidential sealing wax",
+      "threatLevel": "Perilous (Leaky Fountain Pen)",
+      "avoid": "Answering telephone calls marked 'URGENT'"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Skyway Semaphore",
+      "headline": "Wanderlust strikes, but your transit voucher is expired.",
+      "forecast": "You will dream of distant continents where petrol is cheap and mosquitoes do not care for stout. You will awaken in Conference Room B.",
+      "luckyItem": "A map of somewhere else",
+      "threatLevel": "Negligible (Daydream Hazard)",
+      "avoid": "Expressing opinions on border geography"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Perpetual Audits",
+      "headline": "Your dour demeanor qualifies you for immediate promotion.",
+      "forecast": "Minister Grim will smile approvingly at your complete refusal to participate in the departmental charades match. Keep up the scowling.",
+      "luckyItem": "An iron paper clip with zero flex",
+      "threatLevel": "Elevated (Risk of Spontaneous Laughter)",
+      "avoid": "Accordion music within fifty paces"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Automatic Looms",
+      "headline": "A visionary concept will be rejected for lack of carbon paper.",
+      "forecast": "Your proposal to replace postal couriers with trained homing badgers will be tabled indefinitely. Do not release the badgers into the ductwork.",
+      "luckyItem": "A roll of punched telegraph tape",
+      "threatLevel": "Volatile (Static Electricity)",
+      "avoid": "Over-explaining steam pressure to novices"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Municipal Drainage Basin",
+      "headline": "You float peacefully through an ocean of unfiled invoices.",
+      "forecast": "Colleagues will confuse your blank stare with profound contemplation of the silicon wafer scandal. Allow them to continue thinking you are wise.",
+      "luckyItem": "A warm cup of lukewarm chamomile",
+      "threatLevel": "Minimal (Ink Smudge on Wrist)",
+      "avoid": "Wandering into the petrol pricing committee"
+    }
+  ]
+}
