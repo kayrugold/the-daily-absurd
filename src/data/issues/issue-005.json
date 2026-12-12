@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-005",
+    "shortLabel": "Issue 005 · PENSION LOCKOUT",
+    "issueBadge": "Issue No. 005 · December 11, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / FISCAL CONFUSION",
+    "coverTag": "Pensions & Panic · Daily Ink Edition",
+    "coverCaption": "Director Beam attempts to guess the master password to the National Hammock Reserve while Minister Grim prepares emergency turnip scrip.",
+    "coverSketchId": "issue-005-cover-grand-hammock-reserve-locked",
+    "tickerHeadlines": [
+      "NATIONAL HAMMOCK & BISCUIT FUND VAULT LOCKED AFTER INTERN LOSES CHUBB KEY IN OATMEAL DISPENSARY",
+      "PARLIAMENT OF CLOCKS PASSES MIDNIGHT TALLOW BILL WITH FOUR SECONDS TO SPARE TO PREVENT CIVIC BEDTIME",
+      "CHIEF COG BARON CONFESSES HE CANNOT REMEMBER IF HIS SECURITY MONOCLE PERMITS HIM IN HIS OWN STUDY",
+      "SKYWAY PIGEON BRIGADE LEAKS PASSENGER SEAT PREFERENCES AND SHOE SIZES INTO PUBLIC DUCK POND"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-005-side1-the-clueless-cog-magnate",
+        "theme": "blue",
+        "stamp": "CONFIDENTIAL!",
+        "eyebrow": "ARCHIVAL INQUIRY",
+        "title": "Billionaire Automaton Baron Unsure If He Is Legally Permitted in His Own Mind",
+        "summary": "Master Cog Architect admits under oath he has no idea whether his silver lapel badge permits him to enter his own broom closet.",
+        "ctaLabel": "Inspect clearance"
+      },
+      {
+        "id": "issue-005-side2-the-great-pigeon-spill",
+        "theme": "gold",
+        "eyebrow": "DATA LEAKAGE",
+        "title": "Five Hundred Thousand Travel Ledgers Recovered from Ornamental Fountain",
+        "summary": "Skyway Pigeon Brigade drops registry of half a million zeppelin travelers into the municipal public bathhouse.",
+        "ctaLabel": "Retrieve manifest"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-005-strip1-passion-on-the-pitch",
+        "episode": "Episode 01",
+        "category": "Athletic Fiction",
+        "title": "Publishers Strike Gold with 800-Page Bodice-Rippers Set During Lawn Bowls Matches",
+        "summary": "Publishers scramble as romantic potboilers about brooding croquet captains take over the high street bookstalls.",
+        "ctaLabel": "Read romance",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-005-strip2-turnip-toss-showdown",
+        "episode": "Episode 02",
+        "category": "Inter-Duchy Sport",
+        "title": "Turnip-Tossing Bracket Pitches Realm Against the Feared Lingonberry Legion",
+        "summary": "The Grand Turnip-Tossing Draw pairs the Commonwealth against the terrifyingly blonde Duchy of Lingonberries.",
+        "ctaLabel": "View bracket",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-005-strip3-yuletide-crumpet-armistice",
+        "episode": "Episode 03",
+        "category": "Peace Treaties",
+        "title": "Frontier Warring Factions Propose Forty-Day Truce to Digest Heavy Puddings",
+        "summary": "Rival dukedom signals willingness to pause border pastry catapulting in exchange for three weeks of uninterrupted caroling.",
+        "ctaLabel": "Inspect treaty",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-005-cover-grand-hammock-reserve-locked": {
+      "id": "issue-005-cover-grand-hammock-reserve-locked",
+      "issueId": "issue-005",
+      "title": "Grand Hammock Reserve Locked for Tenth Day After Custodian Forgets Rhyme",
+      "stageBanner": "MINISTRY OF GOLDEN YEARS — VAULT ANTECHAMBER",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Over four million elderly citizens remain barred from their rocking chairs and biscuit stipends following an unfortunate security upgrade.",
+        "byline": "By Barnaby P. Quirk, Chief Archival Panic Correspondent",
+        "dateline": "NEW CRUMBINGTON —",
+        "category": "Pensions & Peril",
+        "paragraphs": [
+          "Panic rippled across the nation's sun porches this morning as the Bureau of Sunset Comfort confirmed that the Great Hammock & Biscuit Coffer has entered its tenth consecutive day of total pneumatic shutdown. Over four million senior citizens attempting to withdraw their tea allotments were met with brass shutters and a bronze plaque reading: 'INCORRECT PASSPHRASE. ATTEMPTS REMAINING: 1.'",
+          "The calamity began last Tuesday when senior cryptographer Silas Thump was instructed to modernize the vault's security cipher from 'PASSWORD' to something more impenetrable. According to internal memorandums, Thump selected a lyrical couplet concerning badgers, wrote it on a crumpet wrapper, and promptly fed the wrapper to an office gull during high tea.",
+          "Minister Grim urged calm during an emergency terrace address, insisting that while the nation's life savings are technically hermetically sealed behind twelve feet of forged tungsten, they are 'safer than ever.' Director Beam has offered affected pensioners temporary emergency vouchers redeemable for lukewarm tap water and enthusiastic applause."
+        ],
+        "pullQuote": "“We are fairly confident the second word rhymes with turnip, but testing that theory risks triggering the vault's internal foam protocols.”",
+        "cartoonCaption": "Director Beam tests his fourteenth guess while Minister Grim prepares the pneumatic battering ram."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam, four million retirees are outside banging empty tea tins against the iron railings! What was the rhyme?!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLANG!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm your whiskers, Minister. Was it 'When the badger greets the moon, stir the porridge with a spoon'?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "BZZT!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The dial just flashed red! One more strike and the automated scythes deploy into the tea-biscuit repository!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then I propose an immediate public holiday celebrating the noble virtue of deferred refreshment.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUMP!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-005-spread-midnight-tallow-accord-passed": {
+      "id": "issue-005-spread-midnight-tallow-accord-passed",
+      "issueId": "issue-005",
+      "title": "Parliament of Clocks Averts Total Slumber with Eleven-Second Accord",
+      "stageBanner": "CHAMBER OF PERPETUAL ARGUMENTS",
+      "propType": "button",
+      "article": {
+        "deck": "Lawmakers drop ceremonial inkwells to fund the Department of Candle Wax moments before civic machinery ceased spinning.",
+        "byline": "By Prudence Vane, Parliamentary Scrutineer",
+        "dateline": "UPPER COGGHAM —",
+        "category": "High Bureaucracy",
+        "paragraphs": [
+          "In a display of breathless legislative stamina, the High Council of Overseers voted 214 to 211 at precisely eleven seconds before midnight to prevent the immediate cessation of all municipal steam pressure. Had the measure failed, protocol mandated that every bailiff, quill-sharpener, and lighthouse keeper immediately surrender their trousers and commence snoring until spring.",
+          "The deadlock arose over a contentious rider submitted by the Rural Radish Faction, who demanded that twelve thousand sovereign groats be earmarked for the construction of an ornamental moat around the National Turnip Repository. Opponents had argued the nation could ill afford moats during a period of acute moat-maintenance inflation.",
+          "Under the eleventh-hour compromise, the moat has been downgraded to a moderately damp trench, and funding for the Bureau of Loud Coughing has been secured through the vernal equinox. Citizens may resume walking on paved sidewalks without fear of sudden municipal repossession."
+        ],
+        "pullQuote": "“A government that closes at midnight is an outrage; a government that stumbles through the dawn on bad coffee is a sacred tradition.”",
+        "cartoonCaption": "The Speaker of the House hurls a brass ingot into the Great Grandfather Clock just as the cuckoo clears its throat."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "If the pendulum strikes twelve, the entire civil service turns into decorative topiary!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "TICK!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Fret not. I have inserted an amendment classifying all government inactivity as an educational pantomime.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They just signed it! By the grace of three spilled inkwells, our salaries are funded until Tuesday!",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid. Order twenty gross of gold-plated paperclips to celebrate our frugality.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-005-side1-the-clueless-cog-magnate": {
+      "id": "issue-005-side1-the-clueless-cog-magnate",
+      "issueId": "issue-005",
+      "title": "Billionaire Automaton Baron Unsure If He Is Legally Permitted in His Own Mind",
+      "stageBanner": "THE SANCTUM OF TOP SECRETS",
+      "propType": "postit",
+      "article": {
+        "deck": "When asked if he held Grade-IV Imperial Security Clearance, the nation's premier micro-gear magnate offered a polite shrug.",
+        "byline": "By Horatio Quill, Secret Affairs Diarist",
+        "dateline": "GEARTOWN —",
+        "category": "Espionage & Ignorance",
+        "paragraphs": [
+          "Sir Aloysius Sprocket, whose foundries forge 98% of the realm's calculating gears, admitted to an emergency tribunal that he has 'no earthly notion' whether he possesses official clearance to view the very blueprints he drew on a napkin last Friday.",
+          "'I have sixteen different lanyards,' Sir Aloysius confessed, untangling a bird's nest of ribbons from his velvet collar. 'One opens the executive conservatory; one dispenses fizzy lemonade; and one caused armed sentries to tackle me into a rhododendron.'",
+          "The Department of Classified Paper has initiated a formal probe to determine whether Sir Aloysius is an unregistered foreign agent, an indispensable genius, or simply an elderly gentleman who wandered into the Citadel looking for his spectacles."
+        ],
+        "pullQuote": "“If I am trespassing against state secrets, I apologize profusely to myself, as I wrote them.”",
+        "cartoonCaption": "Sir Aloysius tests his fifth badge against the door to the tea station, triggering an air-raid siren."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Sir Aloysius, did the Crown grant you Level-Nine monocle privileges or not?!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He designs the kingdom's entire brass brain, Minister. He could declare this room a turnip patch if he wished.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The protocol must be obeyed! Guards, blindfold that man until he proves he is authorized to see himself!",
+          "grimMood": "panicked",
+          "beamMood": "shocked",
+          "sfx": "WHISTLE!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late. He just accidentally classified his own shoelaces as state secrets.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-005-side2-the-great-pigeon-spill": {
+      "id": "issue-005-side2-the-great-pigeon-spill",
+      "issueId": "issue-005",
+      "title": "Five Hundred Thousand Travel Ledgers Recovered from Ornamental Fountain",
+      "stageBanner": "PORT CLOUDINGTON DOCKS",
+      "propType": "airplane",
+      "article": {
+        "deck": "Disgruntled zeppelin passengers discover their preferred cabin slippers and snoring habits posted on the tavern wall.",
+        "byline": "By Penelope Plump, Cloud Transport Editor",
+        "dateline": "PORT CLOUDINGTON —",
+        "category": "Aviation Mishaps",
+        "paragraphs": [
+          "The Budget Cloudhopper Line faced intense scrutiny today after carrier pigeons transporting the master passenger manifest encountered an aggressive gust of wind over the municipal duck pond, releasing half a million sensitive travel cards into the reeds.",
+          "Among the leaked dossiers were the private travel itineraries of three disgraced former Chancellors, four second-tier duchesses, and over four hundred thousand commoners whose penchant for extra salted pretzels has now been made public.",
+          "Company spokesmen insisted customer privacy remained their 'ninth or tenth highest priority' and offered all compromised travelers a voucher for 3% off their next parachute inspection."
+        ],
+        "pullQuote": "“My mother now knows I flew third-class behind the boiler room to visit a juggler in Ostend. My reputation is in tatters.”",
+        "cartoonCaption": "Pigeons perch innocently atop an empty wicker archive trunk as waterfowl chew upon royal travel papers."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The entire royal family's passport measurements are currently floating past the sawmill!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Look on the bright side: everyone now knows the Earl of Fopham wears velvet bunion-pads.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "This is an intolerable breach! We must demand an audit of every feather in the dispatch corps!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I already dispatched the auditor pigeon. Unfortunately, he was carrying our audit budget and flew into a pie shop.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "COO!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-005-strip1-passion-on-the-pitch": {
+      "id": "issue-005-strip1-passion-on-the-pitch",
+      "issueId": "issue-005",
+      "title": "Publishers Strike Gold with 800-Page Bodice-Rippers Set During Lawn Bowls Matches",
+      "stageBanner": "ST. JUDE'S BOWLING GREEN",
+      "propType": "cake",
+      "article": {
+        "deck": "Sports franchises open lucrative literary divisions after swooning fans buy out entire runs of 'The Mallet of Desire.'",
+        "byline": "By Cynthia Silk, Literary Sociologist",
+        "dateline": "GREENSWARD —",
+        "category": "Pop Culture",
+        "paragraphs": [
+          "The venerable sporting houses of the Commonwealth have stumbled upon an unprecedented financial windfall: pairing grim-jawed athletic stoics with fiery archival clerks across hundreds of pages of smoldering prose.",
+          "Merchandise stalls at the National Croquet Invitational now stock velvet-bound paperbacks alongside spare mallets. The top seller, 'Hoops of the Heart,' depicts a forbidden love between a ruthless boundary-striker and an assistant tea-stewardess.",
+          "'We used to sell meat pies and flat caps,' remarked athletic director Percival Crag. 'Now we sell scented candles named 'Locker Room Melancholy' and sixty-shilling novellas where the captain weeps into his knee-braces.'"
+        ],
+        "pullQuote": "“He knocked the wooden sphere through the iron wicket, but could he navigate the wickets of her soul?”",
+        "cartoonCaption": "A mustachioed lawn-bowler stares passionately into the middle distance while holding a silver trophy and a signed romance draft."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is the Treasury funding a romance novel titled 'Sweat & Scones: The Scrum-Half's Lament'?!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Because, Grim, chapter twelve paid for our entire civil service heating bill this quarter.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CHA-CHING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It says here the goalkeeper's gaze was 'as brooding as an uninspected grain silo'!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Poetry, Grim. Pure civic poetry. Now fetch me a quill; I am writing the sequel about an auditor who loves too deeply.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-005-strip2-turnip-toss-showdown": {
+      "id": "issue-005-strip2-turnip-toss-showdown",
+      "issueId": "issue-005",
+      "title": "Turnip-Tossing Bracket Pitches Realm Against the Feared Lingonberry Legion",
+      "stageBanner": "IMPERIAL ARENA DRAFT HALL",
+      "propType": "committee",
+      "article": {
+        "deck": "Tension peaks as the ceremonial velvet bag pairs our humble root-hurlers with Scandinavia's most efficient turnip catapults.",
+        "byline": "By Archie Fluke, Athletic Correspondent",
+        "dateline": "COLDHARBOUR —",
+        "category": "Tournaments",
+        "paragraphs": [
+          "A collective gasp echoed through the Draft Amphitheatre as the Duchess of Snood drew the gilded turnip designating our opening opponent in the 2027 Quadrennial Root Games: the formidable Northern Duchy of Lingonberries.",
+          "The Lingonberry team, renowned for their austere knitted sweaters and complete refusal to show emotion during a double-loft toss, have defeated our squads in twelve consecutive regional exhibitions.",
+          "Our chief strategist, Colonel Humphrey Boop, remained defiant: 'They may have Nordic geometry and aerodynamic parsnips, but we possess blind optimism and damp woolens. We are ready.'"
+        ],
+        "pullQuote": "“When you stare into the turnip patch, the Lingonberries stare back.”",
+        "cartoonCaption": "A Commonwealth athlete nervously weighs an asymmetrical turnip while two towering blond competitors inspect theirs with micrometers."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Not the Lingonberries! Their root-lofters have shoulders carved from fjord-granite!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "GASP!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Nonsense. Their tactical playbook relies entirely on rational thought. We shall confound them with utter chaos.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Our lead thrower threw his own boot into the grandstand during warm-ups!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "A masterstroke of psychological warfare. They are already terrified of our footwear.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-005-strip3-yuletide-crumpet-armistice": {
+      "id": "issue-005-strip3-yuletide-crumpet-armistice",
+      "issueId": "issue-005",
+      "title": "Frontier Warring Factions Propose Forty-Day Truce to Digest Heavy Puddings",
+      "stageBanner": "NEUTRAL TENT AT BOG'S EDGE",
+      "propType": "radar",
+      "article": {
+        "deck": "Envoys agree that launching artillery fruitcakes across the frozen river is unproductive while everyone is full of marzipan.",
+        "byline": "By Thaddeus Finch, Diplomatic Buffer",
+        "dateline": "THE FROZEN MARCHES —",
+        "category": "Border Relations",
+        "paragraphs": [
+          "In an unexpected outbreak of seasonal exhaustion, commanders from the Northern Principality and the Southern League of Bakers met on a frosted barge to propose a comprehensive Yuletide ceasefire spanning Christmas Eve through the Feast of the Stale Bun.",
+          "The conflict, now in its eleventh month of mutually destructive pastry bombardment, has left the border valley knee-deep in hardened shortbread shards and disputed custard ditches.",
+          "Under the tentative terms, neither side shall lob dense confections after sundown, and both garrisons will synchronize their pocket watches to ensure concurrent performances of 'Hark, the Herald Turnip Sings.'"
+        ],
+        "pullQuote": "“We are not laying down our arms forever; we are simply unbuttoning our waistcoats until Twelfth Night.”",
+        "cartoonCaption": "Two rival sentries shake hands across a barbed-wire fence while exchanging enormous slabs of suet pudding."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are you telling me they agreed to stop hurling fruitcakes purely because their trebuchets are clogged with icing?",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Never question a festive miracle, Grim, particularly when it saves sixteen thousand groats on trebuchet grease.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CHIME!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "What happens on January second when the marzipan supply runs out?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then we deploy the New Year's resolutions, Minister. Nothing paralyzes an enemy faster than guilt.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "HO-HO!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-005-laugh-1",
+      "rubric": "Skyway Chuckles",
+      "category": "aviation",
+      "title": "Carry-On Discretion",
+      "setting": "At the zeppelin boarding gangway.",
+      "dialogue": [
+        {
+          "speaker": "STEWARD",
+          "line": "Sir, your steamer trunk exceeds our cloud-weight regulations by forty pounds."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "That is entirely comprised of my emotional baggage concerning the flight."
+        },
+        {
+          "speaker": "STEWARD",
+          "line": "Then it must be checked into the cargo hold with the other unaddressed childhood resentments.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Barnaby P. Quirk, Upper Clouds"
+    },
+    {
+      "id": "issue-005-laugh-2",
+      "rubric": "Aviation Absurdity",
+      "category": "aviation",
+      "title": "Turbulence Protocol",
+      "setting": "Inside the Gondola of Flight 402.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Ladies and gentlemen, we are entering an area of light chop. Please return your teacups to the upright position."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "What about the scones?"
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Clutch them to your chest and make peace with the clotted cream.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. O. Tealeaf, South Sussex"
+    },
+    {
+      "id": "issue-005-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Committee on Committees",
+      "setting": "Conference Room C, Ministry of Redundancy.",
+      "dialogue": [
+        {
+          "speaker": "CHAIRMAN",
+          "line": "We cannot form a quorum to dissolve the sub-committee on quorum formation."
+        },
+        {
+          "speaker": "SECRETARY",
+          "line": "Should I draft an exploratory memo to establish whether we exist?"
+        },
+        {
+          "speaker": "CHAIRMAN",
+          "line": "Only if you form a task force to select the parchment grade first.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Bureau of Perpetual Reviews"
+    },
+    {
+      "id": "issue-005-laugh-4",
+      "rubric": "Office Politics",
+      "category": "work",
+      "title": "Clearance Levels",
+      "setting": "In the basement archive.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "I cannot let you read this file, Minister. It is classified Grade Magenta."
+        },
+        {
+          "speaker": "MINISTER",
+          "line": "I wrote it this morning!"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Then you should have looked away while your pen was moving.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Mudge, Lower Basements"
+    },
+    {
+      "id": "issue-005-laugh-5",
+      "rubric": "Life's Little Lessons",
+      "category": "everyday",
+      "title": "The Grocery Dilemma",
+      "setting": "Fancy Fresh Marketplace checkout.",
+      "dialogue": [
+        {
+          "speaker": "SHOPPER",
+          "line": "Why does this artisanal carrot cost four silver crowns?"
+        },
+        {
+          "speaker": "GROCER",
+          "line": "It was raised by monks who sang lullabies to the topsoil."
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "Did they teach it to cook itself?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Pringle, East Turnipshire"
+    },
+    {
+      "id": "issue-005-laugh-6",
+      "rubric": "Domestic Bliss",
+      "category": "everyday",
+      "title": "Password Recovery",
+      "setting": "At the family writing bureau.",
+      "dialogue": [
+        {
+          "speaker": "HUSBAND",
+          "line": "The pantry lock says: 'Answer security question: What is your maternal grandfather's favorite hymn?'"
+        },
+        {
+          "speaker": "WIFE",
+          "line": "Did you try typing 'Admin'?"
+        },
+        {
+          "speaker": "HUSBAND",
+          "line": "He was a Wesleyan, not an idiot.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Miss G. Crumb, North Wicket"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Forgotten Combinations",
+      "headline": "Do Not Bang the Vault Door with Your Forehead.",
+      "forecast": "Your impatience will lead you to attempt prying open sealed municipal cabinets with a butter knife. Channel that energy into drafting an angry letter to a cloud.",
+      "luckyItem": "A three-inch brass pry-bar",
+      "threatLevel": "High (Pencil Snap Risk)",
+      "avoid": "Entering any four-digit PIN without checking your sleeve notes"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Crumpets",
+      "headline": "Guard Your Baked Goods with Tenacity.",
+      "forecast": "Financial institutions may lock their doors, but your personal biscuit tin remains sovereign territory. Refuse to lend even a ginger snap to close relatives today.",
+      "luckyItem": "Ceramic biscuit cask with airtight latch",
+      "threatLevel": "Mild (Teacup Dribble)",
+      "avoid": "Promissory notes written on oily serviettes"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Stray Carrier Pigeons",
+      "headline": "Two Opinions, Zero Working Keycards.",
+      "forecast": "One half of your brain wishes to budget responsibly; the other half wishes to spend your pension on an electric organ. A pigeon will deliver conflicting advice.",
+      "luckyItem": "Twin-headed wax crayon",
+      "threatLevel": "Moderate (Gossip Leakage)",
+      "avoid": "Filing confidential ledgers anywhere near a municipal fountain"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Unbuttoned Waistcoats",
+      "headline": "A Holiday Truce Begins on the Domestic Front.",
+      "forecast": "You will agree to stop glaring at your neighbor's overgrown privet hedge until January second. Enjoy the sweet, quiet lull of armed politeness.",
+      "luckyItem": "Sprig of neutral mistletoe",
+      "threatLevel": "Low (Suet Overload)",
+      "avoid": "Hurling hardened fruitcake at passing delivery carriages"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Midnight Clocks",
+      "headline": "Dramatic Entrances Yield Minimal Appropriations.",
+      "forecast": "You will burst into an important committee meeting with eleven seconds to spare, expecting applause. They will merely ask you to turn down the chandelier gas.",
+      "luckyItem": "Pocket watch with an alarmingly loud chime",
+      "threatLevel": "Substantial (Stage Fright)",
+      "avoid": "Proposing ornamental moats during fiscal austerity hearings"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Unsharpened Quills",
+      "headline": "An Audit of the Auditing Auditors Is Urgently Needed.",
+      "forecast": "You will find a typographical error in your retirement slip and spend six hours hunting down the clerk responsible. You will find him retired in the Bahamas.",
+      "luckyItem": "Red inkpot with narrow neck",
+      "threatLevel": "Extreme (Spelling Outrage)",
+      "avoid": "Accepting vouchers that smell faintly of vanilla extract"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Athletic Croquet Scandals",
+      "headline": "Romance Beckons from the Sports Pages.",
+      "forecast": "A sudden urge to read sensationalist potboilers about brooding rowers will strike while in church. Hide the book inside a leather hymnal.",
+      "luckyItem": "Velvet-bound novel with embossed gold lettering",
+      "threatLevel": "Mild (Blushing in Public)",
+      "avoid": "Discussing the emotional arc of lawn-bowlers at the dinner table"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Lapel Lanyards",
+      "headline": "You Are Not Cleared to Know What You Think.",
+      "forecast": "You will try to remember what you hid in the attic trunk three winters ago, only to discover you set your own trap for yourself. Tread carefully around the ladder.",
+      "luckyItem": "Silver badge with no lettering",
+      "threatLevel": "Elevated (Self-Entrapment)",
+      "avoid": "Asking yourself direct questions without an attorney mouse present"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Lingonberry Bracket",
+      "headline": "Your Strategic Aim Leaves Much to Be Desired.",
+      "forecast": "You will prepare a masterly maneuver to solve your domestic squabbles, only to loft the ceremonial root vegetable directly through the greenhouse window.",
+      "luckyItem": "A symmetrical cooking parsnip",
+      "threatLevel": "Moderate (Glazing Bills)",
+      "avoid": "Underestimating opponents wearing thick Nordic knitwear"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & The Midnight Paperclip Accord",
+      "headline": "Prudence Wins the Hour by Eleven Seconds.",
+      "forecast": "You will successfully negotiate a payment extension on your milk bill by quoting obscure municipal bylaws from the reign of King Egbert. Be smug in silence.",
+      "luckyItem": "Hefty brass seal stamper",
+      "threatLevel": "Low (Ink on Cuff)",
+      "avoid": "Volunteering to chair any sub-committee formed after 11:00 PM"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Leaky Pneumatic Tubes",
+      "headline": "Your Private Travel Habits Are Now Common Knowledge.",
+      "forecast": "A document detailing your exact shoe size and preferred brand of elderberry tonic has likely fallen into a puddle. Hold your head high nonetheless.",
+      "luckyItem": "Waterproof wax envelope",
+      "threatLevel": "Moderate (Quack Exposure)",
+      "avoid": "Sending sensitive confessions via third-class messenger gull"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Public Bath Fountain",
+      "headline": "Drifting Among Waterlogged Secrets.",
+      "forecast": "You will find solace near ornamental water features, where you may scoop up abandoned state papers and use them as fire-starters. Warmth exceeds protocol.",
+      "luckyItem": "Net on a bamboo pole",
+      "threatLevel": "Negligible (Damp Socks)",
+      "avoid": "Attempting to decode cipher rhymes composed by hungry seagulls"
+    }
+  ]
+}
