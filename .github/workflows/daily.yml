@@ -1,10 +1,16 @@
 name: Daily Council - The Daily Absurd
 
+# GitHub Actions evaluates `cron` in UTC unless a `timezone:` key is honored.
+# On this repository the timezone key has demonstrably been ignored: the
+# '23 5 * * *' + timezone America/Los_Angeles schedule fired at ~05:23 UTC
+# (runs 48730254819 and 48942597568), not 13:23 UTC / 5:23 AM Pacific.
+# So we schedule both UTC hours that can be 5:00 AM Pacific and let the
+# "Verify 5 AM Pacific window" step keep only the one matching today's
+# current Pacific UTC offset. This also handles DST automatically.
 on:
   schedule:
-    # 5:23 AM Pacific daily, including daylight saving time
-    - cron: '23 5 * * *'
-      timezone: 'America/Los_Angeles'
+    - cron: '0 13 * * *'   # 5:00 AM PST (UTC-8), roughly Nov-Mar
+    - cron: '0 12 * * *'   # 5:00 AM PDT (UTC-7), roughly Mar-Nov
   workflow_dispatch:
     inputs:
       topic:
@@ -19,32 +25,71 @@ on:
         description: 'Optional editorial revision notes for AI'
         required: false
         default: ''
+      newsletter_only:
+        description: 'Skip generation/publishing and only (re)send the Morning Edition for issue_id (or latest)'
+        required: false
+        type: boolean
+        default: false
+      skip_newsletter:
+        description: 'Generate/publish the issue but do not send the Morning Edition email'
+        required: false
+        type: boolean
+        default: false
+      force_resend:
+        description: 'Resend the newsletter even if it was already dispatched (use with newsletter_only)'
+        required: false
+        type: boolean
+        default: false
 
 jobs:
   publish-issue:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    concurrency:
+      group: daily-council-publish
+      cancel-in-progress: false
     steps:
+      - name: Verify 5 AM Pacific window
+        id: guard
+        shell: bash
+        run: |
+          echo "proceed=true" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            cron="${{ github.event.schedule }}"
+            offset="$(TZ=America/Los_Angeles date +%z)"
+            if { [ "$offset" = "-0800" ] && [ "$cron" = "0 13 * * *" ]; } || { [ "$offset" = "-0700" ] && [ "$cron" = "0 12 * * *" ]; }; then
+              echo "::notice title=Daily Council::Running scheduled cron '$cron' at Pacific offset $offset (~5:00 AM Pacific)."
+            else
+              echo "proceed=false" >> "$GITHUB_OUTPUT"
+              echo "::notice title=Daily Council skipped::Cron '$cron' does not match current Pacific offset '$offset'; the other UTC cron already covers 5:00 AM Pacific today."
+            fi
+          fi
+
       - name: Checkout repository
+        if: steps.guard.outputs.proceed == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
+        if: steps.guard.outputs.proceed == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
+        if: steps.guard.outputs.proceed == 'true'
         run: npm ci || npm install
 
       - name: Install ffmpeg for animated cover cut
+        if: steps.guard.outputs.proceed == 'true' && inputs.newsletter_only != true
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Generate daily allegorical satire issue
         id: generate
+        if: steps.guard.outputs.proceed == 'true' && inputs.newsletter_only != true
         run: >
           node scripts/council_run.js
           --topic "${{ inputs.topic }}"
@@ -55,9 +100,11 @@ jobs:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
 
       - name: Verify Vite production build
+        if: steps.guard.outputs.proceed == 'true' && inputs.newsletter_only != true
         run: npm run build
 
       - name: Auto-publish verified issue to main
+        if: steps.guard.outputs.proceed == 'true' && inputs.newsletter_only != true
         env:
           ISSUE_ID: ${{ steps.generate.outputs.issue_id }}
           COVER_TITLE: ${{ steps.generate.outputs.cover_title }}
@@ -75,8 +122,29 @@ jobs:
           git push origin main
 
       - name: Send Morning Edition email to subscribers
-        if: ${{ inputs.edit_notes == '' }}
+        if: >-
+          steps.guard.outputs.proceed == 'true' &&
+          inputs.skip_newsletter != true &&
+          inputs.edit_notes == ''
         run: node scripts/send-newsletter.js
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
-          ISSUE_ID: ${{ steps.generate.outputs.issue_id }}
+          ISSUE_ID: ${{ steps.generate.outputs.issue_id || inputs.issue_id }}
+          FORCE_RESEND: ${{ inputs.force_resend && '1' || '' }}
+
+      - name: Persist newsletter dispatch state
+        if: >-
+          steps.guard.outputs.proceed == 'true' &&
+          inputs.skip_newsletter != true &&
+          inputs.edit_notes == ''
+        run: |
+          if [ -z "$(git status --porcelain src/data/newsletter-state.json)" ]; then
+            echo "No newsletter state change to commit."
+            exit 0
+          fi
+          git config user.name "Royal Council Bot"
+          git config user.email "council@thedailyabsurd.pages.dev"
+          git add src/data/newsletter-state.json
+          git commit -m "chore(newsletter): record Morning Edition dispatch"
+          git pull --rebase origin main
+          git push origin main

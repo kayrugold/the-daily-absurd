@@ -46,15 +46,70 @@ const RSS_FEEDS = [
 ];
 
 function parseArgs(argv) {
-  const args = { topic: '', editNotes: '', issueId: '', noVideo: false };
+  const args = { topic: '', editNotes: '', issueId: '', noVideo: false, forceNew: false };
   for (let i = 0; i < argv.length; i++) {
     const token = argv[i];
     if (token === '--topic' && argv[i + 1]) args.topic = argv[++i].trim();
     else if (token === '--edit-notes' && argv[i + 1]) args.editNotes = argv[++i].trim();
     else if (token === '--issue' && argv[i + 1]) args.issueId = argv[++i].trim();
     else if (token === '--no-video') args.noVideo = true;
+    else if (token === '--force-new') args.forceNew = true;
   }
   return args;
+}
+
+const PACIFIC_MONTHS = {
+  january: '01',
+  february: '02',
+  march: '03',
+  april: '04',
+  may: '05',
+  june: '06',
+  july: '07',
+  august: '08',
+  september: '09',
+  october: '10',
+  november: '11',
+  december: '12',
+};
+
+function pacificIsoDate(date = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Los_Angeles',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(date);
+  const get = (type) => parts.find((p) => p.type === type)?.value || '';
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+
+function parseBadgeDate(badge) {
+  const match = /([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/.exec(String(badge || ''));
+  if (!match) return null;
+  const month = PACIFIC_MONTHS[match[1].toLowerCase()];
+  return month ? `${match[3]}-${month}-${match[2].padStart(2, '0')}` : null;
+}
+
+function findIssueForEditionDate(editionDate) {
+  if (!fs.existsSync(ISSUES_DATA_DIR)) return null;
+  let latest = null;
+  for (const file of fs.readdirSync(ISSUES_DATA_DIR)) {
+    const match = file.match(/^issue-(\d+)\.json$/);
+    if (!match) continue;
+    try {
+      const bundle = JSON.parse(fs.readFileSync(path.join(ISSUES_DATA_DIR, file), 'utf8'));
+      const issue = bundle.issue || {};
+      const date = issue.editionDate || parseBadgeDate(issue.issueBadge);
+      if (date === editionDate) {
+        const num = parseInt(match[1], 10);
+        if (!latest || num > latest.num) latest = { num, file, bundle };
+      }
+    } catch (err) {
+      console.warn(`Skipping unreadable issue file ${file}: ${err.message}`);
+    }
+  }
+  return latest;
 }
 
 function decodeXmlEntities(str) {
@@ -483,11 +538,36 @@ function normalizeSketch(raw, issueId, prefix, fallbackIndex) {
 }
 
 async function main() {
+  const args = parseArgs(process.argv.slice(2));
+  const today = pacificIsoDate();
+
+  // Idempotency: if today's Pacific edition is already published, reuse it instead
+  // of generating a duplicate issue. This lets a failed newsletter step be retried
+  // without minting issue-00N+1.
+  if (!args.issueId && !args.forceNew && !args.editNotes && !args.topic) {
+    const existingForToday = findIssueForEditionDate(today);
+    if (existingForToday) {
+      const issue = existingForToday.bundle.issue || {};
+      const cover = existingForToday.bundle.sketches?.[issue.coverSketchId];
+      console.log(
+        `ℹ️  Edition ${today} already exists as ${issue.id}; reusing it and skipping generation.`,
+      );
+      if (process.env.GITHUB_OUTPUT) {
+        fs.appendFileSync(process.env.GITHUB_OUTPUT, `issue_id=${issue.id}\n`);
+        const cleanTitle = String(cover?.title || issue.shortLabel || '')
+          .replace(/["'\r\n]/g, '')
+          .trim();
+        fs.appendFileSync(process.env.GITHUB_OUTPUT, `cover_title=${cleanTitle}\n`);
+        fs.appendFileSync(process.env.GITHUB_OUTPUT, `reused=true\n`);
+      }
+      return;
+    }
+  }
+
   if (!API_KEY) {
     throw new Error('Missing GEMINI_API_KEY (or AI_API_KEY) environment variable.');
   }
 
-  const args = parseArgs(process.argv.slice(2));
   const issueId = determineIssueId(args.issueId);
   const issueNumber = parseInt(issueId.replace(/\D+/g, ''), 10);
   const now = new Date();
@@ -505,6 +585,18 @@ async function main() {
 
   const existingPath = path.join(ISSUES_DATA_DIR, `${issueId}.json`);
   const existingJson = fs.existsSync(existingPath) ? fs.readFileSync(existingPath, 'utf8') : '';
+  let existingBundle = null;
+  if (existingJson) {
+    try {
+      existingBundle = JSON.parse(existingJson);
+    } catch (err) {
+      console.warn(`Existing issue JSON could not be parsed (${err.message}); treating as new.`);
+    }
+  }
+  const editionDate =
+    existingBundle?.issue?.editionDate ||
+    parseBadgeDate(existingBundle?.issue?.issueBadge) ||
+    today;
 
   console.log(`🗞️  The Daily Absurd Council starting ${issueId} (${displayDate})...`);
   const headlines = await fetchNewsHeadlines();
@@ -639,6 +731,7 @@ async function main() {
     schemaVersion: 1,
     issue: {
       id: issueId,
+      editionDate,
       shortLabel: `Issue ${String(issueNumber).padStart(3, '0')} · ${shortTag}`,
       issueBadge: `Issue No. ${String(issueNumber).padStart(3, '0')} · ${displayDate}`,
       coverEyebrow: String(generated.coverEyebrow || 'Featured Editorial Cartoon / Daily Satire'),
@@ -715,6 +808,7 @@ async function main() {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `issue_id=${issueId}\n`);
     const cleanTitle = coverSketch.title.replace(/["'\r\n]/g, '').trim();
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `cover_title=${cleanTitle}\n`);
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, `reused=false\n`);
   }
 }
 
