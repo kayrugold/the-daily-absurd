@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-006",
+    "editionDate": "2026-12-12",
+    "shortLabel": "Issue 006 · CLEARANCE CLOUD",
+    "issueBadge": "Issue No. 006 · December 12, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CLASSIFIED FOIBLES",
+    "coverTag": "Security & Ledger · Daily Ink Edition",
+    "coverCaption": "Minister Grim frantically cross-references leather-jacketed gadget barons against the Grand Ledger of Authorized Persons.",
+    "coverSketchId": "issue-006-cover-gizmo-baron-clearance-conundrum",
+    "tickerHeadlines": [
+      "CHIEF ABACUS TYCOON WONDERS IF HIS TOP-SECRET CLEARANCE WAS JUST A GYM PASS",
+      "BUDGET DIRIGIBLE FLEET ACCIDENTALLY BROADCASTS 500,000 PASSENGERS' SANDWICH HABITS",
+      "HEAVENS PROMISE 10,000 SHOOTING PEBBLES AS CITIZENS PEER THROUGH CERTIFIED TOILET ROLLS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-006-side1-meteor-queue-regulations",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "ASTRONOMICAL MANDATE",
+        "title": "Citizens Advised To Blink In Shifts To Conserve Cosmic Majesty",
+        "summary": "Bureau of Skyward Gazing warns that Sunday’s meteor shower must be viewed strictly according to alphabetical seating order.",
+        "ctaLabel": "Peer into the sky"
+      },
+      {
+        "id": "issue-006-side2-duke-of-muffins-returns",
+        "theme": "gold",
+        "eyebrow": "RETURN OF THE PRODIGAL",
+        "title": "Exiled Dignitary Unfolds Self From Steamer Trunk After Nine-Year Sabbatical",
+        "summary": "Exiled Duke of Muffins returns after nine years hiding inside a traveling trunk, claiming his seat on the Parish Oversight Bench.",
+        "ctaLabel": "Inspect the trunk"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-006-strip1-rhyme-and-rouge-crisis",
+        "episode": "Episode 01",
+        "category": "Aesthetic Remedies",
+        "title": "Town Apothecary Prescribes Three Stanzas Of Blank Verse For Smudged Mascara",
+        "summary": "Poetry prescribed by royal apothecaries as the sole antidote for catastrophic cowlicks and runaway rouge.",
+        "ctaLabel": "Read the meter",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-006-strip2-five-hundred-pigeon-hunt",
+        "episode": "Episode 02",
+        "category": "Employment Bureau",
+        "title": "Scholar With Triple Gold Honours Receives 500th Automated Regret Scroll",
+        "summary": "Top academy graduate sends 500 carrier pigeons for entry-level quill polisher post, receives 500 identical rejections.",
+        "ctaLabel": "Send the 501st pigeon",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-006-strip3-master-soup-artisan-vigil",
+        "episode": "Episode 03",
+        "category": "Civic Heart",
+        "title": "A Hundred Thousand Spoons Raised For The Master Of The Midnight Broth",
+        "summary": "Nationwide solidarity bowls raised in honor of the beloved midnight noodle chef whose steam warmed the lower trolley stations.",
+        "ctaLabel": "Raise the wooden ladle",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-006-cover-gizmo-baron-clearance-conundrum": {
+      "id": "issue-006-cover-gizmo-baron-clearance-conundrum",
+      "issueId": "issue-006",
+      "title": "Silicon Gizmo Baron Unsure If He Holds Level-Seven Clearance Or Merely A Very Nice Badge",
+      "stageBanner": "BUREAU OF CRYPTIC PERMITS",
+      "propType": "clipboard",
+      "article": {
+        "deck": "When asked if his high-speed abacus empire possesses national secret clearance, the leather-jacketed titan admitted he was mostly waved through checkpoints because he looked terribly confident.",
+        "byline": "By Barnaby P. Quirk, High-Tech & Humbug Correspondent",
+        "dateline": "NEW GADGETON —",
+        "category": "State Secrets & Haberdashery",
+        "paragraphs": [
+          "Panic erupted across the Ministry of Deep Pockets this morning when the realm’s premier manufacturer of copper thinking-chips admitted under polite questioning that he had no earthly idea whether his Level-Seven Ultra-Secret Clearance had ever been formally filed, rubber-stamped, or baked into an official gingerbread wafer.",
+          "“I definitely possess a brass lanyard,” the executive stated while casually smoothing the collar of his bespoke steer-hide waistcoat. “And guards frequently bow when I approach the pneumatic dispatch tunnels. But whether that constitutes statutory vetting by the Department of Common Sense remains a philosophical question best left to the abacus.”",
+          "Minister Grim spent three hours rummaging through the Citadel’s damp subterranean footlockers before producing a 1994 cafeteria voucher bearing the tycoon’s signature. Director Beam immediately decreed that all future national secrets must be stored on loose scraps of parchment tucked beneath the executive’s lapels for safekeeping."
+        ],
+        "pullQuote": "“If wearing a calfskin jacket and nodding firmly doesn’t confer state clearance, then half our generals are trespassers.”",
+        "cartoonCaption": "Editorial Cartoon — The High Ledger clerk weighs leather swatches against state secrets."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He has been attending the Imperial War Strategy Tea for five solid years on a laminated library card!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Yes, but his micro-abacus calculated the national butter ration in three seconds flat. The card stays.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "What if he accidentally mentions the coastal catapult coordinates while selling decorative copper coils?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We shall simply mark the catapults unclassified. Problem solved by lunchtime.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-006-spread-budget-air-passenger-data-gust": {
+      "id": "issue-006-spread-budget-air-passenger-data-gust",
+      "issueId": "issue-006",
+      "title": "Budget Sky-Bus Leaks Manifest Of 500,000 Foldable Umbrellas And Dry Scones",
+      "stageBanner": "TERMINAL SIXTY-FOUR SOUTH",
+      "propType": "airplane",
+      "article": {
+        "deck": "Discount aeronauts assure travelers that despite half a million ledger sheets floating across the countryside, seatback tray tables remain securely wedged in the upright agony position.",
+        "byline": "By Penelope Plink, Skyway Auditor",
+        "dateline": "LOWER CLOUDSHIRE —",
+        "category": "Aviation Misadventures",
+        "paragraphs": [
+          "Travelers aboard Penny-Pinch Air and Shilling Express were notified via carrier pigeon today that their complete booking dossiers—including shoe sizes, luggage weights, and deeply private requests for lukewarm stew—had slipped out of an unlatched filing cabinet somewhere above the Midlands.",
+          "The Skyway Authority convened an emergency symposium to determine whether competing coach lines might exploit the breach by undercutting the price of stale crusts. Early indicators suggest rival carriers were horrified to learn how little legroom passengers were willing to endure for six pence.",
+          "The tiny mouse lawyer, Clement Clatterpaw, Esq., representing several million ruffled passengers, advised clients to immediately change their middle names to prevent rogue stationmasters from claiming their complimentary miniature wet-naps."
+        ],
+        "pullQuote": "“Our records were kept behind the highest security possible: an intern named Arthur who promised not to look.”",
+        "cartoonCaption": "Editorial Cartoon — Clouds of customer manifests raining down on cows."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Five hundred thousand names! The entire realm now knows that Lord Pompous travels with three hot-water bottles!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "GASP!",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We charged each passenger a two-shilling fee for the paper drift. Revenue has never been higher.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They paid extra to have their personal tea preferences dumped over a turnip patch?",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We labeled it 'Aerodynamic Open-Air Cloud Storage.' They applauded upon landing.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "KA-CHING!"
+        }
+      ]
+    },
+    "issue-006-side1-meteor-queue-regulations": {
+      "id": "issue-006-side1-meteor-queue-regulations",
+      "issueId": "issue-006",
+      "title": "Citizens Advised To Blink In Shifts To Conserve Cosmic Majesty",
+      "stageBanner": "MOUNT EQUINOX OBSERVATORY",
+      "propType": "radar",
+      "article": {
+        "deck": "Astronomers confirm peak pebble-fall will occur precisely during the coldest ten minutes before dawn, rendering cozy armchairs entirely useless.",
+        "byline": "By Thaddeus Quill, Celestial Warden",
+        "dateline": "STAR-BY-THE-HILL —",
+        "category": "Orbits & Oddities",
+        "paragraphs": [
+          "With thousands of incandescent space pebbles set to sizzle across the thermosphere, the Department of Common Sense has issued strict gazing guidance. To prevent eye-sprain and collective awe without a license, citizens must only glance upward through cardboard tubes.",
+          "Townsfolk gathered on damp ridges last night, wrapped in seven wool blankets, reporting that eighty percent of sightings were merely high-altitude owls carrying pocket-watches.",
+          "Director Beam praised the celestial display as 'cost-effective civic lighting that requires zero coal and minimal municipal maintenance.'"
+        ],
+        "pullQuote": "“If a falling star does not have a permit, making a wish upon it constitutes illegal lobbying.”",
+        "cartoonCaption": "Editorial Cartoon — An owl in goggles inspecting a streak of light."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The public is staring directly at the stratosphere without filing Form 88-B!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "WHOOSH!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Let them gaze, Grim. It distracts them from the price of winter parsnips.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A falling rock just singed the weathercock on the Town Hall!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid. Invoice the constellation Orion for masonry repair.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "THUMP!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-006-side2-duke-of-muffins-returns": {
+      "id": "issue-006-side2-duke-of-muffins-returns",
+      "issueId": "issue-006",
+      "title": "Exiled Dignitary Unfolds Self From Steamer Trunk After Nine-Year Sabbatical",
+      "stageBanner": "BORDER GATE FOUR",
+      "propType": "suitcase",
+      "article": {
+        "deck": "Despite several outstanding warrants regarding unpaid pastry levies, the self-exiled grandee walked straight past customs by humming briskly.",
+        "byline": "By Hester Prynne-Smythe, Border Correspondent",
+        "dateline": "VALE OF CRUMPETS —",
+        "category": "Dignity & Defiance",
+        "paragraphs": [
+          "Nine years after fleeing the province over an unresolved disputation concerning parliamentary crumpet subsidies, Lord Peregrine Poplar popped the brass latches of an oversized wardrobe trunk and stepped out onto the cobbles.",
+          "Surprised border guards attempted to consult the Wanted Posters, only to find the likeness was rendered in faded watercolor and bore little resemblance to the now-heavily-bearded grandee.",
+          "Clement Clatterpaw, Esq., successfully argued that a statute of limitations naturally dissolves whenever an individual stays folded in cedar shavings for longer than ninety-six consecutive months."
+        ],
+        "pullQuote": "“I wasn't in hiding; I was conducting an exhaustive audit of dry cleaning standards abroad.”",
+        "cartoonCaption": "Editorial Cartoon — A nobleman popping out of luggage like a jack-in-the-box."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He owes the treasury four crates of raspberry jam! Arrest him before he unpacks!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "CREAK!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He brought back nine years of foreign diplomatic biscuits, Grim. Be reasonable.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are they chocolate-coated?",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Double Dutch cocoa. All charges have been reclassified as misunderstandings.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "CRUNCH!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-006-strip1-rhyme-and-rouge-crisis": {
+      "id": "issue-006-strip1-rhyme-and-rouge-crisis",
+      "issueId": "issue-006",
+      "title": "Town Apothecary Prescribes Three Stanzas Of Blank Verse For Smudged Mascara",
+      "stageBanner": "DISPENSARY OF BELLES-LETTRES",
+      "propType": "postit",
+      "article": {
+        "deck": "Medical board rules that weeping over a bad haircut is best countered by iambic heptameter recited firmly into a handheld mirror.",
+        "byline": "By Clara Vane, Vanity Correspondent",
+        "dateline": "POWDER-ON-THE-HILL —",
+        "category": "Cosmetic Culture",
+        "paragraphs": [
+          "Faced with an unprecedented shortage of cold cream and pomade, the Grand Council of Barbers has authorized the emergency application of lyrical ballads.",
+          "Citizens suffering from asymmetrical sideburns reported marked improvement after whispering sixteen couplets by Lord Tennyson into their hot flannel washcloths.",
+          "Grim cautioned that mixing heroic couplets with cheap hair-grease could lead to chronic pretentiousness, but Beam declared verse 'tax-deductible grooming.'"
+        ],
+        "pullQuote": "“Thy bangs are straight, thy chin is fine, if read aloud in meter nine.”",
+        "cartoonCaption": "A mirror fogged with ornate rhyming couplets."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The entire secretarial pool is chanting Keats instead of filing receipts!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Notice how well-groomed their eyebrows appear, Grim. Pure efficiency.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A sonnet cannot fix a blotched powdering, Beam!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "GASP!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "An octet lifts the cheeks; a sestet hides the pores. Back to your stanza.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SHUFFLE!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-006-strip2-five-hundred-pigeon-hunt": {
+      "id": "issue-006-strip2-five-hundred-pigeon-hunt",
+      "issueId": "issue-006",
+      "title": "Scholar With Triple Gold Honours Receives 500th Automated Regret Scroll",
+      "stageBanner": "BUREAU OF PERPETUAL REVIEWS",
+      "propType": "postit",
+      "article": {
+        "deck": "Entry-level parchment scraper position requires forty-five years of experience, three royal references, and personal mastery of ancient Latin shorthand.",
+        "byline": "By Arthur Penny, Labor & Lamentations",
+        "dateline": "INKWELL CROSSING —",
+        "category": "Labor & Longing",
+        "paragraphs": [
+          "Young Master Timothy Spool, having achieved top marks in Comparative Calligraphy and High Decimal Multiplication, remains unemployed after dispatching five hundred carrier pigeons across the province.",
+          "Every single return bird arrived bearing a mechanically stamped note praising his exceptional pedigree while regretting that the firm had selected a candidate with eighty-two years of prior experience.",
+          "Director Beam suggested Spool simply accept an unpaid apprentice post sharpening pencil stubs for nine seasons to build character."
+        ],
+        "pullQuote": "“We loved your application, but we decided to move forward with a candidate who was present at the signing of the Magna Carta.”",
+        "cartoonCaption": "A coop packed with five hundred birds bearing identical tiny rejection ribbons."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Five hundred applications! The youth have far too much leisure stationery!",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I suggested he print 500 more, but write them entirely in lemon juice to demonstrate hustle.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "COO!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He graduated summa cum laude in ledger balance! Can he not file invoices?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He lacks our corporate culture, Grim. He smiles far too sincerely.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUD!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-006-strip3-master-soup-artisan-vigil": {
+      "id": "issue-006-strip3-master-soup-artisan-vigil",
+      "issueId": "issue-006",
+      "title": "A Hundred Thousand Spoons Raised For The Master Of The Midnight Broth",
+      "stageBanner": "MARKET SQUARE DOCKS",
+      "propType": "cake",
+      "article": {
+        "deck": "Street vendors, coal-heavers, and night clerks unite in silent reverence for the late master who believed nobody should ever commute on an empty stomach.",
+        "byline": "By Sarah Braithwaite, Common Weal Reporter",
+        "dateline": "GREATER BROOKDALE —",
+        "category": "Solidarity & Sustenance",
+        "paragraphs": [
+          "In every dimly lit terminal across the province, commuters stood shoulder-to-shoulder holding steaming bowls of scallion broth in solemn memory of Master Liang, whose underground soup cart kept night workers fed for decades.",
+          "Known for sliding an extra ginger dumpling into the dish of anyone who looked particularly beleaguered by civic bureaucracy, Liang’s memory brought together rival trade guilds, clerks, and stationmasters.",
+          "Even the flint-hearted inspectors of the Skyway Authority lowered their clipboards for ten full minutes, whispering that no statute could ever rival a well-salted broth."
+        ],
+        "pullQuote": "“A city is not measured by its granite monuments, but by the warmth of its midnight ladle.”",
+        "cartoonCaption": "A single brass ladle hanging under a glowing streetlamp while crowds stand in quiet unity."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Every trolley conductor in the East District has ceased whistling. They are... sharing soup in peace.",
+          "grimMood": "relieved",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I had his five-spice dumpling once on a stormy Tuesday in 2012. It softened even my audit instincts.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "TINK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We should name the Central Concourse after him. A place where everyone is fed.",
+          "grimMood": "relieved",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Agreed, Grim. Stamp the decree immediately. No fee, no delay.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-006-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Candidate Review",
+      "setting": "Overheard in the HR Ante-Chamber.",
+      "dialogue": [
+        {
+          "speaker": "INTERVIEWER",
+          "line": "I see you have a master's degree in Theoretical Ledger Studies."
+        },
+        {
+          "speaker": "APPLICANT",
+          "line": "Yes, I graduated with highest honors."
+        },
+        {
+          "speaker": "INTERVIEWER",
+          "line": "Fabulous. Can you operate the handle on the three-hole punch without panicking?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Mallow, Upper Fen"
+    },
+    {
+      "id": "issue-006-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Clearance Levels",
+      "setting": "Inside the Vault of Top Records.",
+      "dialogue": [
+        {
+          "speaker": "GUARD",
+          "line": "Halt! You need Crimson Clearance to read this dossier."
+        },
+        {
+          "speaker": "AUDITOR",
+          "line": "I have Crimson Clearance right here."
+        },
+        {
+          "speaker": "GUARD",
+          "line": "Unfortunately, knowing you have Crimson Clearance requires Violet Clearance. Hand over your badge.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by D. Spindle, St. Jude-in-the-Mire"
+    },
+    {
+      "id": "issue-006-laugh-3",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "The Economy Class Squeeze",
+      "setting": "Aboard the 8:15 Penny-Pinch Dirigible.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Steward, my knees are pressed firmly against my collarbone."
+        },
+        {
+          "speaker": "STEWARD",
+          "line": "Splendid! That will be an extra fourpence for the ergonomic chin support.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Prowler, Cloudrest"
+    },
+    {
+      "id": "issue-006-laugh-4",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "Data Protection",
+      "setting": "At the Discount Air Check-In Desk.",
+      "dialogue": [
+        {
+          "speaker": "TRAVELER",
+          "line": "Is my luggage routing information safe from leaks?"
+        },
+        {
+          "speaker": "AGENT",
+          "line": "Entirely safe, sir. Not even our own cargo loaders know where it is.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Figg, Port Bunting"
+    },
+    {
+      "id": "issue-006-laugh-5",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "Stargazer Logic",
+      "setting": "On the Hillside at 3:00 AM.",
+      "dialogue": [
+        {
+          "speaker": "HUSBAND",
+          "line": "Did you see that streak of cosmic glory, dear?"
+        },
+        {
+          "speaker": "WIFE",
+          "line": "No, I blinked because my eyelids were frozen together.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Beatrice K., North Clod"
+    },
+    {
+      "id": "issue-006-laugh-6",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "Cosmetic Literature",
+      "setting": "At the Dressing Table.",
+      "dialogue": [
+        {
+          "speaker": "DAUGHTER",
+          "line": "Mother, my bangs are curling sideways!"
+        },
+        {
+          "speaker": "MOTHER",
+          "line": "Recite Lord Byron's third ode immediately, and if that fails, put on a very large bonnet.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. O. Trudge, High Bramble"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Clearance Memos",
+      "headline": "Bold Swagger Wins The Day",
+      "forecast": "Striding through restricted checkpoints with an intimidating leather jacket will grant you access to executive teacups. Don't look down at your badge.",
+      "luckyItem": "A laminated library ticket",
+      "threatLevel": "Mild (Pencil Snaps)",
+      "avoid": "Admitting you forgot your passcode"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Central Biscuit Vault",
+      "headline": "Patience At The Noodle Stall",
+      "forecast": "A steaming bowl of comfort will restore your faith in civic governance. Avoid debating soup thickness with the deputy mayor.",
+      "luckyItem": "A brass slotted spoon",
+      "threatLevel": "Low (Lukewarm Broth)",
+      "avoid": "Over-salted parsnip purée"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Stray Carrier Pigeons",
+      "headline": "Twin Inquiries, Zero Replies",
+      "forecast": "You will draft 250 polite resumes before noon. Expect exactly 250 birds to return bearing pre-printed rejection cards.",
+      "luckyItem": "A surplus pigeon feather",
+      "threatLevel": "Moderate (Ink Smudge)",
+      "avoid": "Adding decorative ribbons to formal scrolls"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Antique Trunks",
+      "headline": "Come Out Of The Cedar Box",
+      "forecast": "Your self-imposed nine-year exile behind the hall coats has ended. Step forth boldly; nobody remembered the original fine anyway.",
+      "luckyItem": "Mothballs of confidence",
+      "threatLevel": "Mild (Stiff Knees)",
+      "avoid": "Opening dusty brass clasps suddenly"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Shooting Gravel",
+      "headline": "All Eyes On The Heavens",
+      "forecast": "You will demand the meteor shower align specifically with your profile. The universe will comply with a small, cheerful sizzle.",
+      "luckyItem": "Cardboard viewing funnel",
+      "threatLevel": "Low (Neck Cramp)",
+      "avoid": "Standing under rusty gutters during dawn"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Vulcan & The Lost Ledger",
+      "headline": "Five Hundred Thousand Misplaced Receipts",
+      "forecast": "Your inner file clerk will experience acute palpitations upon learning luggage inventories were dropped on a sheep meadow. Breathe through it.",
+      "luckyItem": "An alphabetical divider",
+      "threatLevel": "High (Disorganized Folders)",
+      "avoid": "Discount aeronautical transport"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Balance & The Beauty Sonnet",
+      "headline": "Rhyme Over Rouge",
+      "forecast": "A rogue cowlick threatens your diplomacy today. Quoting four lines of rhyming couplets will magically tame your unruly hair.",
+      "luckyItem": "A pocket rhyming dictionary",
+      "threatLevel": "Mild (Wind Gusts)",
+      "avoid": "Greasy pomade bought from street vendors"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & The Secret Clearance",
+      "headline": "Knowledge You Shouldn't Have",
+      "forecast": "You will accidentally learn where the Ministry hides the good ginger snaps. Keep this secret safe beneath your bowler hat.",
+      "luckyItem": "A hollowed-out almanac",
+      "threatLevel": "Moderate (Suspicious Whispers)",
+      "avoid": "Making eye contact with Director Beam"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Skyward Tram",
+      "headline": "Cheap Fares, High Cramps",
+      "forecast": "You will book a two-pence dirigible voyage and discover your assigned seat is inside the luggage netting. Enjoy the brisk breeze.",
+      "luckyItem": "A woolen neckerchief",
+      "threatLevel": "Moderate (Elbow Jostling)",
+      "avoid": "Complaining to flight stewards with mustaches"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Perpetual Audits",
+      "headline": "Eighty Years Experience Required",
+      "forecast": "Even your grandfather does not meet the qualifications for today’s junior paper-clip sorting post. Persevere with grim dignity.",
+      "luckyItem": "A vintage pocket watch",
+      "threatLevel": "Low (Bureaucratic Scurvy)",
+      "avoid": "Entry-level job listings that mention 'passion'"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Cosmic Clutter",
+      "headline": "A Wish Upon A Blunder",
+      "forecast": "You will mistake an ascending coal-balloon for an interstellar shooting star. Make your wish regardless; the coal-heaver needs it.",
+      "luckyItem": "A warm thermos of cocoa",
+      "threatLevel": "Low (Soot Marks)",
+      "avoid": "Checking the skies without a scarf"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Midnight Kettle",
+      "headline": "Broth For The Tired Soul",
+      "forecast": "A kind word from a weary baker or cart-puller will guide your afternoon. Repay the favor with exact change and genuine thanks.",
+      "luckyItem": "A porcelain soup spoon",
+      "threatLevel": "Zero (Comfort Restored)",
+      "avoid": "Hurrying through crowded platform corridors"
+    }
+  ]
+}
