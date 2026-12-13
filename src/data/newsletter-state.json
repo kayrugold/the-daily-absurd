@@ -1,1 +1,9 @@
-{}
+{
+  "issue-006": {
+    "status": "sent",
+    "sentAt": "2026-12-13T00:11:07.640Z",
+    "emailId": "em_6d6f634yf682qt65c27abcy953",
+    "subject": "🗞️ The Daily Absurd: Silicon Gizmo Baron Unsure If He Holds Level-Seven Clearance Or Merely A Very Nice Badge",
+    "idempotencyKey": "daily-absurd-newsletter-issue-006"
+  }
+}
