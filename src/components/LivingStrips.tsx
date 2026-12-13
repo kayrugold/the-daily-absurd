@@ -1,13 +1,29 @@
 import { BookOpen, Play } from 'lucide-react';
 import { ALL_ISSUES, ALL_SKETCH_SCRIPTS } from '../data/issueRegistry';
+import { getProceduralScene, shouldUseProceduralArt } from '../data/proceduralScenes';
+import type { ProceduralScene } from '../data/proceduralArt';
 import { IssueId, LivingStripItem, SketchId } from '../data/sketches';
 import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
 import { ResilientImage, ResilientVideo } from './ResilientMedia';
+import { SceneBackdrop } from './SceneBackdrop';
 import { ShareButton } from './ShareButton';
 
 interface LivingStripsProps {
   activeIssueId: IssueId;
+  proceduralPreview?: boolean;
   onOpenSketch: (id: SketchId, tab?: 'theater' | 'article') => void;
+}
+
+const STRIP_TRANSFORMS: Record<string, string> = {
+  balanced: 'none',
+  spotlight: 'scale(1.06)',
+  'grim-left': 'translateX(-4px) rotate(-1deg)',
+  'beam-left': 'translateX(4px) rotate(1deg)',
+  procession: 'scale(0.95) translateY(2px)',
+};
+
+function stripTransform(scene: ProceduralScene): string {
+  return STRIP_TRANSFORMS[scene.composition] ?? 'none';
 }
 
 function StripIllustration({ id }: { id: SketchId }) {
@@ -190,14 +206,18 @@ function StripIllustration({ id }: { id: SketchId }) {
 
 function StripRow({
   strips,
+  useProcedural,
   onOpenSketch,
 }: {
   strips: LivingStripItem[];
+  useProcedural: boolean;
   onOpenSketch: (id: SketchId, tab?: 'theater' | 'article') => void;
 }) {
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-[17px]">
-      {strips.map((strip) => (
+      {strips.map((strip) => {
+        const scene = useProcedural ? getProceduralScene(strip.id) : null;
+        return (
         <article
           key={strip.id}
           className="bg-[#fff1d6] border-[3px] border-[#251a20] shadow-[5px_6px_0_#24131c] overflow-hidden flex flex-col sm:flex-row md:flex-col"
@@ -205,9 +225,12 @@ function StripRow({
           <div
             onClick={() => onOpenSketch(strip.id, 'theater')}
             className="aspect-video sm:w-[40%] sm:aspect-auto md:w-full md:aspect-video grid place-items-center relative overflow-hidden border-b-[3px] sm:border-b-0 sm:border-r-[3px] md:border-r-0 md:border-b-[3px] border-[#251a20] cursor-pointer"
-            style={{ backgroundColor: strip.bgTint }}
+            style={{ backgroundColor: scene?.livingTint ?? strip.bgTint }}
           >
-            <StripIllustration id={strip.id} />
+            {scene && <SceneBackdrop scene={scene} variant="light" />}
+            <div className="relative z-10" style={scene ? { transform: stripTransform(scene) } : undefined}>
+              <StripIllustration id={strip.id} />
+            </div>
           </div>
 
           <div className="p-4 sm:p-[17px] flex-1 flex flex-col">
@@ -241,12 +264,13 @@ function StripRow({
             </div>
           </div>
         </article>
-      ))}
+        );
+      })}
     </div>
   );
 }
 
-export function LivingStrips({ activeIssueId, onOpenSketch }: LivingStripsProps) {
+export function LivingStrips({ activeIssueId, proceduralPreview = false, onOpenSketch }: LivingStripsProps) {
   const currentStrips = ALL_ISSUES[activeIssueId]?.livingStrips ?? [];
   const originalIssue = ALL_ISSUES['issue-001'];
 
@@ -259,7 +283,11 @@ export function LivingStrips({ activeIssueId, onOpenSketch }: LivingStripsProps)
         Living strips
       </h2>
 
-      <StripRow strips={currentStrips} onOpenSketch={onOpenSketch} />
+      <StripRow
+        strips={currentStrips}
+        useProcedural={shouldUseProceduralArt(activeIssueId, proceduralPreview)}
+        onOpenSketch={onOpenSketch}
+      />
 
       {activeIssueId !== 'issue-001' && originalIssue && (
         <div className="mt-12" id="original-cast">
@@ -295,7 +323,11 @@ export function LivingStrips({ activeIssueId, onOpenSketch }: LivingStripsProps)
             </div>
           </div>
 
-          <StripRow strips={originalIssue.livingStrips} onOpenSketch={onOpenSketch} />
+          <StripRow
+            strips={originalIssue.livingStrips}
+            useProcedural={shouldUseProceduralArt('issue-001', proceduralPreview)}
+            onOpenSketch={onOpenSketch}
+          />
         </div>
       )}
     </section>

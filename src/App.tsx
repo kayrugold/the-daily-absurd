@@ -33,28 +33,31 @@ function getInitialRouteState(): {
   issueId: IssueId;
   sketchId: SketchId | null;
   tab: 'theater' | 'article';
+  proceduralPreview: boolean;
 } {
   if (typeof window === 'undefined') {
-    return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater' };
+    return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater', proceduralPreview: false };
   }
   const params = new URLSearchParams(window.location.search);
   const sketchParam = params.get('sketch') as SketchId | null;
   const issueParam = params.get('issue') as IssueId | null;
   const tabParam = params.get('tab');
+  const proceduralPreview = params.get('procedural-preview') === '1';
 
   if (sketchParam && sketchParam in ALL_SKETCH_SCRIPTS) {
     return {
       issueId: ALL_SKETCH_SCRIPTS[sketchParam].issueId,
       sketchId: sketchParam,
       tab: tabParam === 'article' ? 'article' : 'theater',
+      proceduralPreview,
     };
   }
 
   if (issueParam && issueParam in ALL_ISSUES) {
-    return { issueId: issueParam, sketchId: null, tab: 'theater' };
+    return { issueId: issueParam, sketchId: null, tab: 'theater', proceduralPreview };
   }
 
-  return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater' };
+  return { issueId: LATEST_ISSUE_ID, sketchId: null, tab: 'theater', proceduralPreview: false };
 }
 
 export default function App() {
@@ -62,6 +65,7 @@ export default function App() {
   const [activeIssueId, setActiveIssueId] = useState<IssueId>(initial.issueId);
   const [activeSketchId, setActiveSketchId] = useState<SketchId | null>(initial.sketchId);
   const [modalInitialTab, setModalInitialTab] = useState<'theater' | 'article'>(initial.tab);
+  const [proceduralPreview, setProceduralPreview] = useState<boolean>(initial.proceduralPreview);
 
   // Search & Filter State
   const [filter, setFilter] = useState<IssueFilterState>({
@@ -259,6 +263,7 @@ export default function App() {
                     issue={currentIssue}
                     activeIssueId={currentIssue.id}
                     isModalOpen={activeSketchId !== null}
+                    proceduralPreview={proceduralPreview}
                     onOpenSketch={handleOpenSketch}
                     showEyebrow={true}
                   />
@@ -273,7 +278,11 @@ export default function App() {
                   )}
 
                   {/* Living Strips Showcase */}
-                  <LivingStrips activeIssueId={currentIssue.id} onOpenSketch={handleOpenSketch} />
+                  <LivingStrips
+                    activeIssueId={currentIssue.id}
+                    proceduralPreview={proceduralPreview}
+                    onOpenSketch={handleOpenSketch}
+                  />
 
                   {/* Shared Editorial Feasts (Rendered after primary issue) */}
                   {isFirst && (
@@ -365,6 +374,7 @@ export default function App() {
         activeSketchId={activeSketchId}
         initialTab={modalInitialTab}
         activeIssueId={primaryIssue.id}
+        proceduralPreview={proceduralPreview}
         onClose={handleCloseSketch}
         onSelectSketch={(id) => handleOpenSketch(id, modalInitialTab)}
       />
