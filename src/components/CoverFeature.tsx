@@ -7,6 +7,7 @@ interface CoverFeatureProps {
   issue: IssueConfig;
   activeIssueId?: IssueId;
   isModalOpen: boolean;
+  proceduralPreview?: boolean;
   onSelectIssue?: (id: IssueId) => void;
   onOpenSketch: (id: SketchId, tab?: 'theater' | 'article') => void;
   showEyebrow?: boolean;
@@ -44,6 +45,7 @@ function ClassicIssueCover({
 export function CoverFeature({
   issue,
   isModalOpen,
+  proceduralPreview = false,
   onOpenSketch,
   showEyebrow = true,
 }: CoverFeatureProps) {
@@ -75,6 +77,7 @@ export function CoverFeature({
             issue={issue}
             script={coverScript}
             isModalOpen={isModalOpen}
+            proceduralPreview={proceduralPreview}
             onOpenTheater={() => onOpenSketch(issue.coverSketchId, 'theater')}
           />
 

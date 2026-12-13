@@ -75,6 +75,7 @@ export interface SidebarStory {
 export interface IssueConfig {
   id: IssueId;
   editionDate?: string;
+  proceduralArtVersion?: number;
   shortLabel: string;
   issueBadge: string;
   coverEyebrow: string;

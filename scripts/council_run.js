@@ -5,7 +5,48 @@ import { execFileSync } from 'child_process';
 const API_KEY = process.env.GEMINI_API_KEY || process.env.AI_API_KEY;
 const ISSUES_ASSET_DIR = path.join('public', 'assets', 'aistudio');
 const ISSUES_DATA_DIR = path.join('src', 'data', 'issues');
+const CACHE_DIR = path.join('public', 'assets', 'aistudio', '.cache');
+const MODEL_FAILURE_CACHE = path.join(CACHE_DIR, 'image-model-failures.json');
 const STATIC_MAX_ISSUE_NUM = 2; // issue-001 and issue-002 live in src/data/sketches.ts
+
+// Models that returned 404 (obsolete) or 429 (quota-exhausted) are recorded here
+// so the council stops invoking them on this run and on future runs. Supported
+// models are never cached, so working image generation is always preserved.
+const failedModels = new Set();
+
+function loadModelFailureCache() {
+  try {
+    if (fs.existsSync(MODEL_FAILURE_CACHE)) {
+      const data = JSON.parse(fs.readFileSync(MODEL_FAILURE_CACHE, 'utf8'));
+      if (Array.isArray(data)) {
+        for (const name of data) failedModels.add(String(name));
+      }
+    }
+  } catch {
+    /* Ignore corrupt cache; start fresh. */
+  }
+}
+
+function saveModelFailureCache() {
+  try {
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(MODEL_FAILURE_CACHE, JSON.stringify([...failedModels], null, 2) + '\n');
+  } catch (err) {
+    console.warn(`Image model failure cache write skipped: ${err.message}`);
+  }
+}
+
+function recordModelFailure(model, status) {
+  const key = String(model || '').replace(/^models\//, '');
+  if (!key || failedModels.has(key)) return;
+  if (status === 404 || status === 429) {
+    failedModels.add(key);
+    saveModelFailureCache();
+    console.warn(
+      `🚫 Circuit-break image model "${key}" (HTTP ${status}); it will be skipped this run and in future runs.`,
+    );
+  }
+}
 
 const VALID_PROPS = new Set([
   'radar',
@@ -233,7 +274,9 @@ async function geminiJson(prompt) {
 
 async function geminiCartoonImage(prompt, outPath) {
   // 1. Try Imagen 3 endpoint (v1beta :predict)
-  const imagenModels = ['imagen-3.0-generate-002', 'imagen-3.0-generate-001'];
+  const imagenModels = ['imagen-3.0-generate-002', 'imagen-3.0-generate-001'].filter(
+    (m) => !failedModels.has(m),
+  );
   for (const model of imagenModels) {
     try {
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:predict?key=${API_KEY}`;
@@ -251,6 +294,7 @@ async function geminiCartoonImage(prompt, outPath) {
       });
       const data = await res.json();
       if (!res.ok) {
+        recordModelFailure(model, res.status);
         console.warn(`Imagen model ${model} failed (${res.status}): ${data?.error?.message || 'unknown'}`);
         continue;
       }
@@ -276,7 +320,9 @@ async function geminiCartoonImage(prompt, outPath) {
     )
     .map((m) => m.name.replace(/^models\//, ''));
 
-  const models = [...new Set([...dynamicImage, 'gemini-2.0-flash-exp', 'gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'])];
+  const models = [
+    ...new Set([...dynamicImage.filter((m) => !failedModels.has(m)), 'gemini-2.0-flash-exp', 'gemini-2.5-flash-image', 'gemini-2.0-flash-preview-image-generation'].filter((m) => !failedModels.has(m))),
+  ];
 
   for (const model of models) {
     try {
@@ -291,6 +337,7 @@ async function geminiCartoonImage(prompt, outPath) {
       });
       const data = await res.json();
       if (!res.ok) {
+        recordModelFailure(model, res.status);
         console.warn(`Image model ${model} failed (${res.status}): ${data?.error?.message || 'unknown'}`);
         continue;
       }
@@ -540,6 +587,7 @@ function normalizeSketch(raw, issueId, prefix, fallbackIndex) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const today = pacificIsoDate();
+  loadModelFailureCache();
 
   // Idempotency: if today's Pacific edition is already published, reuse it instead
   // of generating a duplicate issue. This lets a failed newsletter step be retried

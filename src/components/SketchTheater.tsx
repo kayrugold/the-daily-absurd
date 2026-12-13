@@ -23,31 +23,132 @@ import {
   formatArticleMarkdown,
   formatArticlePlainText,
 } from '../data/sketches';
+import { getProceduralScene, shouldUseProceduralArt } from '../data/proceduralScenes';
+import type {
+  CharacterPose,
+  CharacterVariant,
+  ProceduralScene,
+} from '../data/proceduralArt';
 import { playComicSfx } from '../utils/comicSfx';
 import { ResilientImage, ResilientVideo } from './ResilientMedia';
+import { SceneBackdrop } from './SceneBackdrop';
 import { ShareButton } from './ShareButton';
 
 interface SketchTheaterProps {
   activeSketchId: SketchId | null;
   initialTab: 'theater' | 'article';
   activeIssueId: IssueId;
+  proceduralPreview?: boolean;
   onClose: () => void;
   onSelectSketch: (id: SketchId) => void;
+}
+
+const POSE_CLASSES: Record<CharacterPose, string> = {
+  upright: '',
+  lean: 'translate-x-1 rotate-1',
+  gesture: 'translate-x-2 -rotate-1',
+  hunch: 'translate-y-2 scale-y-[0.97]',
+  'arms-crossed': 'scale-x-[0.97]',
+  startled: '-translate-y-2 scale-[1.03]',
+  reclining: 'scale-y-[0.9]',
+  kneeling: 'translate-y-4',
+};
+
+function CharacterAccessory({
+  role,
+  variant,
+}: {
+  role: 'grim' | 'beam';
+  variant: CharacterVariant;
+}) {
+  if (variant === 'classic') return null;
+  if (variant === 'formal') {
+    return (
+      <div
+        className={`absolute left-1/2 -translate-x-1/2 -top-[16%] w-[74%] h-[17%] border-4 border-[#241823] rounded-sm ${
+          role === 'grim' ? 'bg-[#2b2530]' : 'bg-[#7c3034]'
+        }`}
+        aria-hidden="true"
+      >
+        <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-[124%] h-2.5 bg-[#241823] rounded-full" />
+        <div className="absolute top-[34%] left-0 right-0 h-1.5 bg-[#c79a3d]" />
+      </div>
+    );
+  }
+  if (variant === 'field') {
+    return (
+      <div
+        className={`absolute left-1/2 -translate-x-1/2 -top-[7%] w-[84%] h-[11%] border-4 border-[#241823] rounded-t-[50%] ${
+          role === 'grim' ? 'bg-[#46584a]' : 'bg-[#5b6377]'
+        }`}
+        aria-hidden="true"
+      >
+        <div className="absolute top-full left-1/2 -translate-x-1/2 w-[118%] h-2 bg-[#241823] rounded-full" />
+      </div>
+    );
+  }
+  if (variant === 'winter') {
+    return (
+      <div
+        className={`absolute left-[8%] right-[8%] top-[88%] h-[16%] border-4 border-[#241823] rounded-b-xl ${
+          role === 'grim' ? 'bg-[#a4413f]' : 'bg-[#3f7680]'
+        }`}
+        aria-hidden="true"
+      >
+        <div className="absolute right-[10%] top-full w-[18%] h-[70%] bg-inherit border-4 border-t-0 border-[#241823]" />
+      </div>
+    );
+  }
+  if (variant === 'festive') {
+    return (
+      <div
+        className="absolute left-1/2 -translate-x-1/2 -top-[15%] w-[34%] h-[18%] border-4 border-[#241823]"
+        style={{
+          backgroundColor: role === 'grim' ? '#c79a3d' : '#b83a2e',
+          clipPath: 'polygon(50% 0, 100% 100%, 0 100%)',
+        }}
+        aria-hidden="true"
+      />
+    );
+  }
+  return (
+    <div
+      className={`absolute left-1/2 -translate-x-1/2 -top-[9%] w-[82%] h-[10%] border-4 border-[#241823] rounded-t-[40%] ${
+        role === 'grim' ? 'bg-[#28242c]' : 'bg-[#3e4450]'
+      }`}
+      aria-hidden="true"
+    >
+      <div className="absolute top-full left-1/2 -translate-x-1/2 w-[122%] h-2.5 bg-[#241823] rounded-full" />
+      <div className="absolute top-[30%] left-[12%] right-[12%] h-1 bg-[#c79a3d]" />
+    </div>
+  );
 }
 
 function StageCharacter({
   role,
   talking,
   mood = 'neutral',
+  scene,
 }: {
   role: 'grim' | 'beam';
   talking: boolean;
   mood?: CharacterMood;
+  scene?: ProceduralScene | null;
 }) {
   const isGrim = role === 'grim';
-  const bodyColor = isGrim ? 'bg-[#8c3637]' : 'bg-[#466f7a]';
+  const bodyColor = scene
+    ? scene.palette.body[role]
+    : isGrim
+      ? '#8c3637'
+      : '#466f7a';
   const skinColor = isGrim ? 'bg-[#e2a276]' : 'bg-[#efc59d]';
-  const hairColor = isGrim ? 'bg-[#373036]' : 'bg-[#e1e0d2]';
+  const hairColor = scene
+    ? scene.palette.hair[role]
+    : isGrim
+      ? '#373036'
+      : '#e1e0d2';
+  const poseClass = scene ? POSE_CLASSES[isGrim ? scene.grimPose : scene.beamPose] : '';
+  const variant = scene ? (isGrim ? scene.grimVariant : scene.beamVariant) : 'classic';
   const headTilt =
     mood === 'panicked'
       ? isGrim
@@ -59,7 +160,7 @@ function StageCharacter({
 
   return (
     <div
-      className={`h-[66%] w-[38%] relative flex items-end justify-center transition-transform duration-200 ${
+      className={`h-[66%] w-[38%] relative flex items-end justify-center transition-transform duration-200 ${poseClass} ${
         talking ? 'scale-[1.04]' : 'opacity-90'
       } ${isGrim ? 'animate-tda-float' : 'animate-tda-float-delayed'}`}
     >
@@ -70,15 +171,18 @@ function StageCharacter({
       )}
 
       <div
-        className={`absolute bottom-0 w-[73%] h-[54%] ${bodyColor} border-[5px] border-[#301a24] rounded-t-[45%] rounded-b-[5%]`}
+        className="absolute bottom-0 w-[73%] h-[54%] border-[5px] border-[#301a24] rounded-t-[45%] rounded-b-[5%]"
+        style={{ backgroundColor: bodyColor }}
       />
 
       <div
         className={`absolute bottom-[35%] h-[56%] w-[78%] sm:w-[67%] rounded-[47%_47%_45%_45%] border-[5px] border-[#371f25] ${skinColor} transition-transform duration-200 ${headTilt}`}
       >
         <div
-          className={`absolute left-0 right-0 -top-3.5 h-[26%] ${hairColor} border-4 border-[#241823] rounded-[60%_45%_20%_15%] -rotate-6`}
+          className="absolute left-0 right-0 -top-3.5 h-[26%] border-4 border-[#241823] rounded-[60%_45%_20%_15%] -rotate-6"
+          style={{ backgroundColor: hairColor }}
         />
+        <CharacterAccessory role={role} variant={variant} />
 
         <div className="absolute top-[25%] left-[16%] right-[16%] flex justify-around pointer-events-none">
           <span
@@ -328,6 +432,7 @@ export function SketchTheater({
   activeSketchId,
   initialTab,
   activeIssueId,
+  proceduralPreview = false,
   onClose,
   onSelectSketch,
 }: SketchTheaterProps) {
@@ -343,6 +448,12 @@ export function SketchTheater({
   const isVideoSketch = Boolean(script?.videoUrl);
   const totalLines = script ? script.lines.length : 0;
   const currentLine = script ? script.lines[lineIndex] ?? script.lines[0] : null;
+  const scene =
+    script && shouldUseProceduralArt(script.issueId, proceduralPreview)
+      ? getProceduralScene(script.id)
+      : null;
+  const characterOrder: Array<'grim' | 'beam'> =
+    scene?.composition === 'beam-left' ? ['beam', 'grim'] : ['grim', 'beam'];
 
   const displayIssueId = script ? script.issueId : activeIssueId;
   const relatedSketches = Object.values(ALL_SKETCH_SCRIPTS).filter(
@@ -750,15 +861,26 @@ export function SketchTheater({
               key={`${activeSketchId}-${lineIndex}`}
               className={`h-[min(46vh,410px)] min-h-[260px] relative overflow-hidden flex items-end justify-evenly border-b-4 border-[#f5cf79] ${
                 currentLine.shake ? 'animate-tda-shake' : ''
-              }`}
-              style={{
-                background:
-                  currentLine.grimMood === 'panicked' || currentLine.beamMood === 'panicked'
-                    ? 'radial-gradient(circle at 50% 25%, #f5b79f, #7a3b45 65%, #221f36)'
-                    : 'radial-gradient(circle at 50% 20%, #b6cad1, #536982 65%, #222f47)',
-              }}
+              } ${scene?.composition === 'procession' ? 'gap-2 sm:gap-6' : ''}`}
+              style={
+                scene
+                  ? undefined
+                  : {
+                      background:
+                        currentLine.grimMood === 'panicked' || currentLine.beamMood === 'panicked'
+                          ? 'radial-gradient(circle at 50% 25%, #f5b79f, #7a3b45 65%, #221f36)'
+                          : 'radial-gradient(circle at 50% 20%, #b6cad1, #536982 65%, #222f47)',
+                    }
+              }
             >
-              <div className="absolute top-4 sm:top-5 left-[8%] right-[8%] text-center border-4 border-[#542b24] bg-[#f5d384] text-[#4b2a2f] py-2 px-3 font-sans font-black text-[clamp(11px,2.1vw,18px)] tracking-[0.06em] -rotate-1 z-20 shadow-[3px_3px_0_rgba(36,19,28,0.35)]">
+              {scene && <SceneBackdrop scene={scene} variant="stage" />}
+
+              <div
+                className={`absolute top-4 sm:top-5 left-[8%] right-[8%] text-center border-4 border-[#542b24] bg-[#f5d384] text-[#4b2a2f] py-2 px-3 font-sans font-black text-[clamp(11px,2.1vw,18px)] tracking-[0.06em] z-20 shadow-[3px_3px_0_rgba(36,19,28,0.35)] ${
+                  scene ? '' : '-rotate-1'
+                }`}
+                style={scene ? { transform: `rotate(${scene.bannerTilt}deg)` } : undefined}
+              >
                 {script.stageBanner}
               </div>
 
@@ -771,8 +893,15 @@ export function SketchTheater({
                 </div>
               )}
 
-              <StageCharacter role="grim" talking={grimTalking} mood={currentLine.grimMood} />
-              <StageCharacter role="beam" talking={beamTalking} mood={currentLine.beamMood} />
+              {characterOrder.map((role) => (
+                <StageCharacter
+                  key={role}
+                  role={role}
+                  talking={role === 'grim' ? grimTalking : beamTalking}
+                  mood={role === 'grim' ? currentLine.grimMood : currentLine.beamMood}
+                  scene={scene}
+                />
+              ))}
               <StageProp propType={script.propType} />
             </div>
 

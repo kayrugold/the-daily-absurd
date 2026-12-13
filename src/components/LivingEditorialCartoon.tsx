@@ -1,13 +1,16 @@
 import { Film, Maximize2, Play, Sparkles, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { IssueConfig, SketchScript } from '../data/sketches';
+import { getProceduralScene, shouldUseProceduralArt } from '../data/proceduralScenes';
 import { playComicSfx } from '../utils/comicSfx';
 import { ResilientImage, ResilientVideo } from './ResilientMedia';
+import { SceneBackdrop } from './SceneBackdrop';
 
 interface LivingEditorialCartoonProps {
   issue: IssueConfig;
   script: SketchScript;
   isModalOpen: boolean;
+  proceduralPreview?: boolean;
   onOpenTheater: () => void;
 }
 
@@ -15,6 +18,7 @@ export function LivingEditorialCartoon({
   issue,
   script,
   isModalOpen,
+  proceduralPreview = false,
   onOpenTheater,
 }: LivingEditorialCartoonProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -25,6 +29,21 @@ export function LivingEditorialCartoon({
   const hasVideo = Boolean(script.videoUrl);
   const hasImage = Boolean(script.imageUrl);
   const coverTitle = script.title || issue.shortLabel;
+  const scene =
+    !hasVideo && !hasImage && shouldUseProceduralArt(issue.id, proceduralPreview)
+      ? getProceduralScene(script.id)
+      : null;
+  const palette = scene?.palette;
+  const grimPose = scene?.grimPose ?? 'upright';
+  const beamPose = scene?.beamPose ?? 'upright';
+  const poseTransforms: Record<string, string> = {
+    upright: 'translateY(0) rotate(0deg)',
+    lean: 'translateX(6px) rotate(2deg)',
+    gesture: 'translateX(10px) rotate(-2deg)',
+    hunch: 'translateY(8px) scaleY(0.97)',
+    'arms-crossed': 'scaleX(0.98)',
+    startled: 'translateY(-8px) scale(1.03)',
+  };
 
   // Auto-pause video when theater modal is open
   useEffect(() => {
@@ -122,26 +141,36 @@ export function LivingEditorialCartoon({
           <div
             onClick={onOpenTheater}
             className="w-full h-full flex-1 relative bg-[#f4ebd9] cursor-pointer flex flex-col justify-between p-4 sm:p-6 overflow-hidden"
+            style={palette ? { backgroundColor: palette.paper } : undefined}
           >
-            {/* Background crosshatch & rays pattern */}
-            <svg
-              className="absolute inset-0 w-full h-full opacity-15 pointer-events-none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <defs>
-                <pattern id="hatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
-                  <line x1="0" y1="0" x2="0" y2="12" stroke="#251a20" strokeWidth="1.5" />
-                </pattern>
-              </defs>
-              <rect width="100%" height="100%" fill="url(#hatch)" />
-            </svg>
+            {scene ? (
+              <SceneBackdrop scene={scene} variant="light" />
+            ) : (
+              <svg
+                className="absolute inset-0 w-full h-full opacity-15 pointer-events-none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <pattern id="hatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#251a20" strokeWidth="1.5" />
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#hatch)" />
+              </svg>
+            )}
 
             {/* Stage Curtains Header — Clean Marquee with zero overlapping sticker */}
             <div className="relative z-10 flex flex-wrap justify-between items-center gap-2 text-[10px] sm:text-xs font-sans font-black uppercase tracking-widest text-[#251a20] border-b-2 border-[#251a20] pb-2.5 mb-4">
-              <span className="bg-[#bf302e] text-white px-2.5 py-1 border border-[#251a20] shadow-[2px_2px_0_#24131c]">
+              <span
+                className="text-white px-2.5 py-1 border border-[#251a20] shadow-[2px_2px_0_#24131c]"
+                style={palette ? { backgroundColor: palette.accent } : { backgroundColor: '#bf302e' }}
+              >
                 ★ THE ROYAL COUNCIL THEATER ★
               </span>
-              <span className="text-[#bf302e] font-serif italic text-xs sm:text-sm font-bold truncate max-w-[260px] sm:max-w-md">
+              <span
+                className="font-serif italic text-xs sm:text-sm font-bold truncate max-w-[260px] sm:max-w-md"
+                style={palette ? { color: palette.accentAlt } : { color: '#bf302e' }}
+              >
                 Act I: {script.stageBanner || 'Departmental Inquiries'}
               </span>
             </div>
@@ -149,49 +178,52 @@ export function LivingEditorialCartoon({
             {/* Central Animated Caricatures Scene with ample breathing room */}
             <div className="relative z-10 my-auto flex items-center justify-around max-w-4xl mx-auto w-full px-2 py-3">
               {/* Minister Grim (Caricature with twitching mustache & stern brows) */}
-              <div className="flex flex-col items-center">
+              <div
+                className="flex flex-col items-center transition-transform duration-300"
+                style={scene ? { transform: poseTransforms[grimPose] } : undefined}
+              >
                 <svg
                   viewBox="0 0 160 200"
                   className="w-20 sm:w-28 md:w-36 h-auto drop-shadow-[3px_3px_0_#24131c]"
                 >
                   {/* Top Hat */}
-                  <rect x="42" y="10" width="76" height="58" fill="#251a20" />
-                  <rect x="30" y="64" width="100" height="9" fill="#251a20" rx="3" />
-                  <rect x="42" y="52" width="76" height="8" fill="#bf302e" />
+                  <rect x="42" y="10" width="76" height="58" fill={palette?.ink ?? '#251a20'} />
+                  <rect x="30" y="64" width="100" height="9" fill={palette?.ink ?? '#251a20'} rx="3" />
+                  <rect x="42" y="52" width="76" height="8" fill={palette?.accent ?? '#bf302e'} />
                   {/* Head */}
-                  <ellipse cx="80" cy="100" rx="36" ry="42" fill="#fff1d6" stroke="#251a20" strokeWidth="4" />
+                  <ellipse cx="80" cy="100" rx="36" ry="42" fill="#fff1d6" stroke={palette?.ink ?? '#251a20'} strokeWidth="4" />
                   {/* Stern Eyebrows with CSS animation */}
                   <path
                     d="M 52 82 Q 68 88 78 86"
-                    stroke="#251a20"
+                    stroke={palette?.ink ?? '#251a20'}
                     strokeWidth="5"
                     strokeLinecap="round"
                     className="animate-pulse"
                   />
                   <path
                     d="M 108 82 Q 92 88 82 86"
-                    stroke="#251a20"
+                    stroke={palette?.ink ?? '#251a20'}
                     strokeWidth="5"
                     strokeLinecap="round"
                     className="animate-pulse"
                   />
                   {/* Eyes that blink */}
-                  <circle cx="64" cy="94" r="5" fill="#251a20" />
-                  <circle cx="96" cy="94" r="5" fill="#251a20" />
+                  <circle cx="64" cy="94" r="5" fill={palette?.ink ?? '#251a20'} />
+                  <circle cx="96" cy="94" r="5" fill={palette?.ink ?? '#251a20'} />
                   {/* Monocle on right eye */}
-                  <circle cx="96" cy="94" r="12" fill="none" stroke="#f6ba36" strokeWidth="3" />
-                  <line x1="108" y1="94" x2="132" y2="130" stroke="#f6ba36" strokeWidth="2" strokeDasharray="2 2" />
+                  <circle cx="96" cy="94" r="12" fill="none" stroke={palette?.accentAlt ?? '#f6ba36'} strokeWidth="3" />
+                  <line x1="108" y1="94" x2="132" y2="130" stroke={palette?.accentAlt ?? '#f6ba36'} strokeWidth="2" strokeDasharray="2 2" />
                   {/* Nose */}
-                  <path d="M 80 92 L 85 110 L 76 112" fill="none" stroke="#251a20" strokeWidth="4" strokeLinecap="round" />
+                  <path d="M 80 92 L 85 110 L 76 112" fill="none" stroke={palette?.ink ?? '#251a20'} strokeWidth="4" strokeLinecap="round" />
                   {/* Giant Twitching Mustache */}
                   <path
                     d="M 50 120 Q 80 114 80 124 Q 80 114 110 120 Q 80 134 50 120 Z"
-                    fill="#251a20"
+                    fill={palette?.ink ?? '#251a20'}
                     className="origin-center transition-transform hover:rotate-3"
                   />
                   {/* Victorian Suit Collar */}
-                  <path d="M 40 142 L 80 185 L 120 142 Z" fill="#253c5b" stroke="#251a20" strokeWidth="4" />
-                  <polygon points="76,145 84,145 80,180" fill="#bf302e" />
+                  <path d="M 40 142 L 80 185 L 120 142 Z" fill={palette?.body.grim ?? '#253c5b'} stroke={palette?.ink ?? '#251a20'} strokeWidth="4" />
+                  <polygon points="76,145 84,145 80,180" fill={palette?.accent ?? '#bf302e'} />
                 </svg>
                 {/* Clear, highly readable bold name badge */}
                 <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none whitespace-nowrap">
@@ -201,51 +233,60 @@ export function LivingEditorialCartoon({
 
               {/* Center Prop Podium */}
               <div className="flex flex-col items-center px-2">
-                <div className="w-14 sm:w-20 h-14 sm:h-20 rounded-full bg-[#f6ba36] border-3 sm:border-4 border-[#251a20] flex items-center justify-center shadow-[3px_3px_0_#24131c] animate-bounce">
-                  <Sparkles className="w-7 sm:w-10 h-7 sm:h-10 text-[#bf302e]" />
+                <div
+                  className="w-14 sm:w-20 h-14 sm:h-20 rounded-full border-3 sm:border-4 border-[#251a20] flex items-center justify-center shadow-[3px_3px_0_#24131c] animate-bounce"
+                  style={{ backgroundColor: palette?.accent ?? '#f6ba36' }}
+                >
+                  <Sparkles className="w-7 sm:w-10 h-7 sm:h-10" style={{ color: palette?.ink ?? '#bf302e' }} />
                 </div>
-                <div className="font-sans text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#fff8e6] bg-[#bf302e] px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] whitespace-nowrap">
-                  {script.propType?.toUpperCase() || 'EVIDENCE'}
+                <div
+                  className="font-sans text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#fff8e6] px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] whitespace-nowrap"
+                  style={{ backgroundColor: palette?.accentAlt ?? '#bf302e' }}
+                >
+                  {scene?.propLabel ?? script.propType?.toUpperCase() ?? 'EVIDENCE'}
                 </div>
               </div>
 
               {/* Director Beam (Excitable Caricature with waving arms & open grin) */}
-              <div className="flex flex-col items-center">
+              <div
+                className="flex flex-col items-center transition-transform duration-300"
+                style={scene ? { transform: poseTransforms[beamPose] } : undefined}
+              >
                 <svg
                   viewBox="0 0 160 200"
                   className="w-20 sm:w-28 md:w-36 h-auto drop-shadow-[3px_3px_0_#24131c]"
                 >
                   {/* Bowler Hat tilted */}
-                  <ellipse cx="80" cy="50" rx="36" ry="24" fill="#bf302e" />
-                  <ellipse cx="80" cy="62" rx="48" ry="8" fill="#251a20" />
+                  <ellipse cx="80" cy="50" rx="36" ry="24" fill={palette?.accentAlt ?? '#bf302e'} />
+                  <ellipse cx="80" cy="62" rx="48" ry="8" fill={palette?.ink ?? '#251a20'} />
                   {/* Round Face */}
-                  <ellipse cx="80" cy="104" rx="38" ry="38" fill="#fff1d6" stroke="#251a20" strokeWidth="4" />
+                  <ellipse cx="80" cy="104" rx="38" ry="38" fill="#fff1d6" stroke={palette?.ink ?? '#251a20'} strokeWidth="4" />
                   {/* Arched Surprised Eyebrows */}
-                  <path d="M 52 82 Q 64 74 74 80" stroke="#251a20" strokeWidth="4" strokeLinecap="round" />
-                  <path d="M 108 82 Q 96 74 86 80" stroke="#251a20" strokeWidth="4" strokeLinecap="round" />
+                  <path d="M 52 82 Q 64 74 74 80" stroke={palette?.ink ?? '#251a20'} strokeWidth="4" strokeLinecap="round" />
+                  <path d="M 108 82 Q 96 74 86 80" stroke={palette?.ink ?? '#251a20'} strokeWidth="4" strokeLinecap="round" />
                   {/* Big Wide Eyes */}
-                  <ellipse cx="64" cy="94" rx="7" ry="9" fill="#fff" stroke="#251a20" strokeWidth="3" />
-                  <circle cx="64" cy="94" r="4" fill="#251a20" />
-                  <ellipse cx="96" cy="94" rx="7" ry="9" fill="#fff" stroke="#251a20" strokeWidth="3" />
-                  <circle cx="96" cy="94" r="4" fill="#251a20" />
+                  <ellipse cx="64" cy="94" rx="7" ry="9" fill="#fff" stroke={palette?.ink ?? '#251a20'} strokeWidth="3" />
+                  <circle cx="64" cy="94" r="4" fill={palette?.ink ?? '#251a20'} />
+                  <ellipse cx="96" cy="94" rx="7" ry="9" fill="#fff" stroke={palette?.ink ?? '#251a20'} strokeWidth="3" />
+                  <circle cx="96" cy="94" r="4" fill={palette?.ink ?? '#251a20'} />
                   {/* Rosy Cheeks */}
-                  <ellipse cx="50" cy="112" rx="6" ry="4" fill="#bf302e" opacity="0.3" />
-                  <ellipse cx="110" cy="112" rx="6" ry="4" fill="#bf302e" opacity="0.3" />
+                  <ellipse cx="50" cy="112" rx="6" ry="4" fill={palette?.accent ?? '#bf302e'} opacity="0.3" />
+                  <ellipse cx="110" cy="112" rx="6" ry="4" fill={palette?.accent ?? '#bf302e'} opacity="0.3" />
                   {/* Nose */}
-                  <ellipse cx="80" cy="104" rx="6" ry="7" fill="#f6ba36" stroke="#251a20" strokeWidth="3" />
+                  <ellipse cx="80" cy="104" rx="6" ry="7" fill={palette?.accent ?? '#f6ba36'} stroke={palette?.ink ?? '#251a20'} strokeWidth="3" />
                   {/* Wide Smirk / Laughing Mouth */}
                   <path
                     d="M 58 122 Q 80 144 102 122 Z"
-                    fill="#bf302e"
-                    stroke="#251a20"
+                    fill={palette?.accent ?? '#bf302e'}
+                    stroke={palette?.ink ?? '#251a20'}
                     strokeWidth="3"
                   />
                   <rect x="70" y="122" width="20" height="5" fill="#fff" />
                   {/* Suit and polka dot bowtie */}
-                  <path d="M 42 142 L 80 185 L 118 142 Z" fill="#e6cda5" stroke="#251a20" strokeWidth="4" />
-                  <polygon points="68,142 80,150 68,158" fill="#bf302e" />
-                  <polygon points="92,142 80,150 92,158" fill="#bf302e" />
-                  <circle cx="80" cy="150" r="4" fill="#251a20" />
+                  <path d="M 42 142 L 80 185 L 118 142 Z" fill={palette?.body.beam ?? '#e6cda5'} stroke={palette?.ink ?? '#251a20'} strokeWidth="4" />
+                  <polygon points="68,142 80,150 68,158" fill={palette?.accent ?? '#bf302e'} />
+                  <polygon points="92,142 80,150 92,158" fill={palette?.accent ?? '#bf302e'} />
+                  <circle cx="80" cy="150" r="4" fill={palette?.ink ?? '#251a20'} />
                 </svg>
                 {/* Clear, highly readable bold name badge */}
                 <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none whitespace-nowrap">
