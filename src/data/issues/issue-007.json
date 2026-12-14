@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-007",
+    "editionDate": "2026-12-13",
+    "shortLabel": "Issue 007 · BEASTLY BUREAUCRACY",
+    "issueBadge": "Issue No. 007 · December 13, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / WILDLIFE JURISPRUDENCE",
+    "coverTag": "Wildlife & Bureaucracy · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to negotiate tax compliance with an escaped woodland stripe-cat while a tiny mouse lawyer checks the zoning permits.",
+    "coverSketchId": "issue-007-cover-tiger-on-the-lam",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE WARNS OF CRUMBLING MONETARY POLICY",
+      "PENGUIN DELEGATION DEMANDS HIGHER ICE CUBE SUBSIDIES AT G20 SUMMIT",
+      "MISSING FLIGHT MH370 DISCOVERED IN LOST AND FOUND DRAWER OF SKYWAY AUTHORITY"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-007-side1-north-sea-shuffle",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "NORTH SEA EXIT",
+        "title": "Drilling for Sunshine",
+        "summary": "Big oil giant trades rainy platforms for tropical lemonade stands in multi-billion dollar shuffle.",
+        "ctaLabel": "Watch the bit"
+      },
+      {
+        "id": "issue-007-side2-golf-course-grief",
+        "theme": "gold",
+        "eyebrow": "GOLF COURSE BLOCKED",
+        "title": "Putting Green Paralysis",
+        "summary": "Judge halts presidential putting green redesign over endangered dandelion concerns.",
+        "ctaLabel": "See the bit"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-007-strip1-flight-mystery",
+        "episode": "Episode 01",
+        "category": "Aviation",
+        "title": "The Radar's Lament",
+        "summary": "The endless hunt for missing flight MH370 takes a bizarre turn into the fourth dimension.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-007-strip2-virtual-summit",
+        "episode": "Episode 02",
+        "category": "Global",
+        "title": "The Muted Microphone",
+        "summary": "Virtual diplomacy reaches new heights as world leaders argue through grainy webcams.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-007-strip3-supermarket-squeeze",
+        "episode": "Episode 03",
+        "category": "Marketplace",
+        "title": "The Biscuit Crisis",
+        "summary": "Budget Barn Supermarket faces sudden price inflation on canned nostalgia.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-007-cover-tiger-on-the-lam": {
+      "id": "issue-007-cover-tiger-on-the-lam",
+      "issueId": "issue-007",
+      "title": "The Great Forest Caper: Stripe-Cat Evades Department of Common Sense for Eight Days",
+      "stageBanner": "BREAKING: THE TIGER ESCAPES",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Authorities finally corral elusive feline after a week-long game of hide-and-seek in the municipal shrubbery.",
+        "byline": "By Barnaby P. Quirk, Chief Wildlife Auditor",
+        "dateline": "BOTANICAL OUTSKIRTS —",
+        "category": "Civic Fauna",
+        "paragraphs": [
+          "After eight days of unauthorized sightseeing through the deep forest, the municipal stripe-cat has been safely returned to its gilded cage of regulations. The creature had successfully evaded every trap set by the Bureau of Perpetual Reviews, mostly by ignoring their paperwork entirely.",
+          "Witnesses report the beast spent its vacation napping on top of high-value municipal bonds and ignoring phone calls from the Skyway Authority. Experts agree that total administrative silence is the only effective defense against modern bureaucratic overreach.",
+          "As celebrations commence across the Fancy Fresh Marketplace, officials are debating whether to fine the tiger for jaywalking or promote it to Deputy Director of Forest Operations for sheer administrative competence."
+        ],
+        "pullQuote": "“The beast simply refused to sign our triple-plicate freedom waivers, leaving us completely powerless.”",
+        "cartoonCaption": "Figure 1: The tiger calmly reviewing municipal codes before returning to custody."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did you successfully audit the tiger's illegal tree-climbing activities?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Not quite, Minister. The tiger ate my clipboard and promoted itself to regional supervisor.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Well, at least someone around here is getting a promotion.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Shall I file this under 'Cat-astrophic Failures' or 'Wildlife Synergy'?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-007-spread-century-old-citizen": {
+      "id": "issue-007-spread-century-old-citizen",
+      "issueId": "issue-007",
+      "title": "The Secret to 116 Years of Life: Ignoring Every Email from the Bureaucracy",
+      "stageBanner": "HISTORIC MILESTONE REACHED",
+      "propType": "cake",
+      "article": {
+        "deck": "Pennsylvania resident celebrates record-breaking birthday by throwing all incoming utility bills directly into the fireplace.",
+        "byline": "By Barnaby P. Quirk, Senior Longevity Correspondent",
+        "dateline": "FRONT PORCH ROCKER —",
+        "category": "Human Interest",
+        "paragraphs": [
+          "In a stunning display of peaceful defiance, a local resident has officially been crowned the world's oldest human at 116 years young. When asked about her secret to longevity, she credited a strict daily diet of peppermint tea, daytime television, and pretending not to hear the doorbell whenever tax season approaches.",
+          "The Bureau of Perpetual Reviews immediately dispatched a delegation to investigate her lack of compliance forms, only to find themselves invited in for freshly baked lemon squares and a lecture on why worry is the true enemy of the cardiovascular system.",
+          "Local leaders have declared her front porch an official zone of tranquility, exempt from all future municipal sidewalk repairs and noise ordinances."
+        ],
+        "pullQuote": "“I simply threw away every piece of mail that didn't contain chocolate or a joke.”",
+        "cartoonCaption": "Figure 2: The centenarian politely declining a stack of audit notices."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "She has lived for 116 years without filing a single quarterly report!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GASP!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Incredible. Her filing cabinet must be completely empty.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CLICK",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Send in the tiny mouse lawyer. He loves a challenge against elderly women.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Sir, the mouse lawyer has already surrendered and is currently eating her lemon squares.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRUNCH",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-007-side1-north-sea-shuffle": {
+      "id": "issue-007-side1-north-sea-shuffle",
+      "issueId": "issue-007",
+      "title": "Drilling for Sunshine",
+      "stageBanner": "OFFSHORE DRAMA",
+      "propType": "button",
+      "article": {
+        "deck": "Energy titan bids farewell to chilly waters after sixty years of salty romance.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "RIG NUMBER 4 —",
+        "category": "Economy",
+        "paragraphs": [
+          "After sixty years of battling rogue waves and rusty bolts, our favorite energy conglomerate has officially traded its North Sea oil rigs for a lovely stake in a tropical coconut plantation.",
+          "Analysts at the Central Biscuit Reserve note that switching from crude oil to coconut milk is a bullish move for the global pastry sector."
+        ],
+        "pullQuote": "“We came for the oil, we stayed for the waterproof jackets.”",
+        "cartoonCaption": "Rig workers swapping hard hats for coconut shells."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Where are we going to drill for our morning tea now?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPLASH",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Fear not, sir. We found an underground spring of warm cocoa.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Deploy the biscuits immediately!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "All stations report maximum crunch capability.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRUNCH",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-007-side2-golf-course-grief": {
+      "id": "issue-007-side2-golf-course-grief",
+      "issueId": "issue-007",
+      "title": "Putting Green Paralysis",
+      "stageBanner": "JUDICIAL HAZARD",
+      "propType": "ballot",
+      "article": {
+        "deck": "Another setback in the capital's endless turf wars as magistrates rule in favor of local gophers.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CAPITAL BUNKER —",
+        "category": "Civic Turf",
+        "paragraphs": [
+          "A federal magistrate has officially blocked the latest multi-million dollar renovation of the presidential putting green, citing severe disruption to local rodent real estate.",
+          "Golf carts have been grounded until further notice, forcing dignitaries to negotiate treaties while riding miniature electric scooters."
+        ],
+        "pullQuote": "“Fore! And by fore, I mean file another injunction.”",
+        "cartoonCaption": "Magistrate reading a ruling to a confused caddy."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is the golf course now classified as a protected gopher sanctuary?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "FORE!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Because the gophers hired the tiny mouse lawyer as lead counsel.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We cannot win against rodent jurisprudence.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Shall I surrender the sand traps now, sir?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "RATTLE",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-007-strip1-flight-mystery": {
+      "id": "issue-007-strip1-flight-mystery",
+      "issueId": "issue-007",
+      "title": "The Radar's Lament",
+      "stageBanner": "SKYWAY DESK",
+      "propType": "radar",
+      "article": {
+        "deck": "Skyway Authority reopens ancient aviation mystery with upgraded binoculars.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "RADAR TOWER —",
+        "category": "Aviation",
+        "paragraphs": [
+          "The international search for missing flight MH370 has officially resumed, with investigators scouring every cloud formation from here to the stratosphere.",
+          "Experts believe the plane may have simply taken a very long coffee break in an alternate timezone."
+        ],
+        "pullQuote": "“We checked behind the sofa cushions of the atmosphere, but found nothing.”",
+        "cartoonCaption": "Radar operator squinting into an empty cup of coffee."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Have we located the missing flight yet?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BEEP",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Not yet, sir. Our radar only detects migrating flocks of origami swans.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Keep looking! Passengers expect complimentary peanuts on arrival.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Deploying extra radar snacks immediately.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRUNCH",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-007-strip2-virtual-summit": {
+      "id": "issue-007-strip2-virtual-summit",
+      "issueId": "issue-007",
+      "title": "The Muted Microphone",
+      "stageBanner": "G20 ZOOM ROOM",
+      "propType": "tv-globe",
+      "article": {
+        "deck": "High-stakes international dispute reduced to technical difficulties and frozen screens.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "PIXEL PLAZA —",
+        "category": "Diplomacy",
+        "paragraphs": [
+          "Tempers flared this week when regional leaders threatened to call out opposing delegates who attempted to join the global summit via fuzzy video link.",
+          "The Department of Common Sense recommends all future geopolitical disagreements be settled via rock-paper-scissors in a breakout room."
+        ],
+        "pullQuote": "“You're on mute, Minister! And your cat is running the treasury!”",
+        "cartoonCaption": "Global leaders staring blankly at a frozen loading wheel."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He's attempting to join the summit via video stream! Cut the Wi-Fi!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLICK",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I can't, sir. He's sharing his screen and it's just endless spreadsheets.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "May heaven have mercy on our bandwidth.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Connection lost, sir. We are saved by poor internet infrastructure.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STATIC",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-007-strip3-supermarket-squeeze": {
+      "id": "issue-007-strip3-supermarket-squeeze",
+      "issueId": "issue-007",
+      "title": "The Biscuit Crisis",
+      "stageBanner": "AISLE FOUR",
+      "propType": "switch",
+      "article": {
+        "deck": "Shoppers grapple with soaring costs of vintage shortbread at the local grocery store.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "BARGAIN BIN —",
+        "category": "Economy",
+        "paragraphs": [
+          "Inflation has finally reached the biscuit aisle at Budget Barn Supermarket, leaving shoppers clutching their wallets and staring in disbelief at empty tin shelves.",
+          "The Central Biscuit Reserve has stepped in with emergency rations of dry crackers."
+        ],
+        "pullQuote": "“We are facing a severe shortage of dunkable carbohydrates.”",
+        "cartoonCaption": "Shoppers mourning an empty shelf of Fancy Fresh cookies."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The price of biscuits has doubled overnight at Budget Barn!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRASH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm down, Minister. We still have the emergency pretzel reserves.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are they salt-free or weaponized?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Slightly salted and legally questionable, sir.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "MUNCH",
+          "sfxTone": "ding"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-007-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Does anyone have any final questions before we conclude this meeting?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Yes, what was the original purpose of this gathering?"
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Meeting adjourned for lack of existential foundation.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-007-laugh-2",
+      "rubric": "Skyway Stories",
+      "category": "aviation",
+      "title": "Luggage Logic",
+      "setting": "Baggage Claim Terminal 4.",
+      "dialogue": [
+        {
+          "speaker": "AGENT",
+          "line": "Your bag didn't arrive, but your tropical daydreams made it safely."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Can I unpack my daydreams for a clean shirt?"
+        },
+        {
+          "speaker": "AGENT",
+          "line": "Only if you pay the emotional baggage fee.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Sprocket, Leeds"
+    },
+    {
+      "id": "issue-007-laugh-3",
+      "rubric": "Everyday Absurdity",
+      "category": "everyday",
+      "title": "The Grocery Gambit",
+      "setting": "Checkout Lane 3, Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "CASHIER",
+          "line": "Would you like paper, plastic, or a mild existential crisis with your groceries?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "Just put the carrots in a bag, please."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Very well. That will be three stamps and a funny story.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Doodle, Cork"
+    },
+    {
+      "id": "issue-007-laugh-4",
+      "rubric": "Office Politics",
+      "category": "work",
+      "title": "The Bureaucratic Maze",
+      "setting": "Department of Common Sense.",
+      "dialogue": [
+        {
+          "speaker": "INTERN",
+          "line": "Where do I file this complaint about unnecessary paperwork?"
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "Right inside a larger piece of paperwork, naturally."
+        },
+        {
+          "speaker": "INTERN",
+          "line": "And what do I do with that one?",
+          "isPunchline": true
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "Shred it with dignity and apply for a snack break.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by B. Baffle, Bristol"
+    },
+    {
+      "id": "issue-007-laugh-5",
+      "rubric": "Aero-Nonsense",
+      "category": "aviation",
+      "title": "Cloud Navigation",
+      "setting": "Cockpit of Skyway Flight 404.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Copilot, are we lost or just enjoying the scenery?"
+        },
+        {
+          "speaker": "COPILOT",
+          "line": "According to my compass, we are currently heading directly into yesterday."
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Excellent. Order breakfast again.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Cloud, Denver"
+    },
+    {
+      "id": "issue-007-laugh-6",
+      "rubric": "Domestic Comedies",
+      "category": "everyday",
+      "title": "The Perpetual Calendar",
+      "setting": "Kitchen table, early morning.",
+      "dialogue": [
+        {
+          "speaker": "SPOUSE",
+          "line": "What day of the week is it according to your spreadsheet?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "It appears to be Tuesday the Thirty-Second."
+        },
+        {
+          "speaker": "SPOUSE",
+          "line": "Splendid! We still have time to avoid Monday.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by L. Latchkey, Seattle"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A bold charge into a brick wall of red tape.",
+      "forecast": "Your boundless energy will successfully knock over three staplers today. Just watch out for roving bands of tigers.",
+      "luckyItem": "A shiny red rubber stamp",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Sudden urges to reorganize the filing cabinet."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Extra Butter",
+      "headline": "A stubborn refusal to move from the couch.",
+      "forecast": "You will achieve ultimate peace by ignoring every phone call from the Bureau of Perpetual Reviews. Enjoy your tea.",
+      "luckyItem": "A very large butter cookie",
+      "threatLevel": "Zero (Maximum Comfort)",
+      "avoid": "Productivity seminars."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Confused Pigeons",
+      "headline": "Talking to yourself and agreeing with both sides.",
+      "forecast": "Your twin personalities will debate whether to eat cake for breakfast or lunch. Cake wins by a landslide.",
+      "luckyItem": "A double-sided coin",
+      "threatLevel": "Moderate (Deccision Fatigue)",
+      "avoid": "Single-choice menus."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Crumbled Biscuits",
+      "headline": "Retreating into your shell with a good book.",
+      "forecast": "Emotional tides are high, mostly due to a shortage of your favorite biscuits at Budget Barn. Seek comfort in blankets.",
+      "luckyItem": "A cozy woolen shawl",
+      "threatLevel": "Mild (Snack Deprivation)",
+      "avoid": "People who ask sensible questions."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Fancy Hats",
+      "headline": "Demanding applause for simply waking up.",
+      "forecast": "The spotlight is yours today, whether the tiger likes it or not. Wear your finest top hat for maximum effect.",
+      "luckyItem": "A gold-plated monocle",
+      "threatLevel": "Low (Ego Inflation)",
+      "avoid": "Humility workshops."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Ceres & Sharpened Pencils",
+      "headline": "Finding order in a hurricane of paperwork.",
+      "forecast": "You will color-code your entire life by noon, only to realize you used the wrong shade of blue. Panic softly.",
+      "luckyItem": "A color-coded spreadsheet",
+      "threatLevel": "Severe (Misplaced Highlighter)",
+      "avoid": "Mess desks."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Teetering Scales",
+      "headline": "Weighing the pros and cons of taking a nap.",
+      "forecast": "Balance is everything today, especially when carrying a stack of pastries across a slippery courtroom floor.",
+      "luckyItem": "A tiny set of golden scales",
+      "threatLevel": "Mild (Wobbly Table)",
+      "avoid": "Making up your mind quickly."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Files",
+      "headline": "Plotting a quiet revolution from the breakroom.",
+      "forecast": "Your mysterious aura will convince everyone you know where the missing flight is hidden. You don't, but it's fun to look wise.",
+      "luckyItem": "A trench coat and dark sunglasses",
+      "threatLevel": "Moderate (Suspicious Glances)",
+      "avoid": "Direct eye contact with Minister Grim."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Lost Luggage",
+      "headline": "Wandering off into uncharted office corridors.",
+      "forecast": "Your quest for adventure will lead you straight into the pantry. Discover a rare brand of imported crackers.",
+      "luckyItem": "A compass that points to tea time",
+      "threatLevel": "Low (Wandering Feet)",
+      "avoid": "Following official maps."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Heavy Ledgers",
+      "headline": "Climbing the corporate ladder one complaint at a time.",
+      "forecast": "Hard work pays off with more work, but at least your desk chair squeaks in a comforting G-major chord.",
+      "luckyItem": "A sturdy leather briefcase",
+      "threatLevel": "High (Endless To-Do Lists)",
+      "avoid": "Relaxation of any kind."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Strange Inventions",
+      "headline": "Inventing a toaster that doubles as a radar.",
+      "forecast": "Your eccentric ideas will baffle Director Beam and delight the tiny mouse lawyer. Patent nothing immediately.",
+      "luckyItem": "A pocket-sized radar dish",
+      "threatLevel": "Moderate (Electrical Sparks)",
+      "avoid": "Normal appliances."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Floating Clouds",
+      "headline": "Daydreaming your way through a budget audit.",
+      "forecast": "Your imagination is so vivid you might actually convince yourself that bills pay themselves. Enjoy the illusion while it lasts.",
+      "luckyItem": "A watercolor paint set",
+      "threatLevel": "Mild (Cloud Nine Drift)",
+      "avoid": "Realistic financial advisors."
+    }
+  ]
+}
