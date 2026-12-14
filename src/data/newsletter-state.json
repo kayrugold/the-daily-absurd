@@ -5,5 +5,12 @@
     "emailId": "em_6d6f634yf682qt65c27abcy953",
     "subject": "🗞️ The Daily Absurd: Silicon Gizmo Baron Unsure If He Holds Level-Seven Clearance Or Merely A Very Nice Badge",
     "idempotencyKey": "daily-absurd-newsletter-issue-006"
+  },
+  "issue-007": {
+    "status": "sent",
+    "sentAt": "2026-12-14T04:07:55.156Z",
+    "emailId": "em_6kj92aj41r9e0sgn2rg8nqnph3",
+    "subject": "🗞️ The Daily Absurd: The Great Forest Caper: Stripe-Cat Evades Department of Common Sense for Eight Days",
+    "idempotencyKey": "daily-absurd-newsletter-issue-007"
   }
 }
