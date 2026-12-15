@@ -12,5 +12,12 @@
     "emailId": "em_6kj92aj41r9e0sgn2rg8nqnph3",
     "subject": "🗞️ The Daily Absurd: The Great Forest Caper: Stripe-Cat Evades Department of Common Sense for Eight Days",
     "idempotencyKey": "daily-absurd-newsletter-issue-007"
+  },
+  "issue-008": {
+    "status": "sent",
+    "sentAt": "2026-12-15T23:23:01.331Z",
+    "emailId": "em_7stxwremmx832rfv0nw7da6n4d",
+    "subject": "🗞️ The Daily Absurd: Minister Grim Swears Solemnly to Remember Absolutely Nothing",
+    "idempotencyKey": "daily-absurd-newsletter-issue-008"
   }
 }
