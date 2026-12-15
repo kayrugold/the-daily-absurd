@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-008",
+    "editionDate": "2026-12-15",
+    "shortLabel": "Issue 008 · DEFAMATION & DA VINCI",
+    "issueBadge": "Issue No. 008 · December 15, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / OATH & ART",
+    "coverTag": "Satire · Daily Ink Edition",
+    "coverCaption": "Minister Grim prepares to take the stand under oath, while gallery visitors mortgage their homes to view a very large painting of a dinner party.",
+    "coverSketchId": "issue-008-cover-grim-takes-the-oath",
+    "tickerHeadlines": [
+      "FARMERS DEMAND STABILITY AS TARIFF WIND BLOWS AWAY PRIZE TURNIPS",
+      "DA VINCI GALLERY INSTALLS PAYMENTS-BY-KIDNEY TICKET BOOTH",
+      "TOWN POLICE FORCE RESIGNS AFTER GPS TELLS THEM TO TURN AROUND"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-008-side1-supermarket-server-stroll",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "DATA HIJINKS",
+        "title": "Fancy Fresh Marketplace Data Breach Leaves Shoppers Confused",
+        "summary": "Supermarket loyalty servers go walkabout after a rogue pixel attempts to unionize.",
+        "ctaLabel": "Watch the bit"
+      },
+      {
+        "id": "issue-008-side2-farm-bill-blues",
+        "theme": "gold",
+        "eyebrow": "FARM STRIFE",
+        "title": "Farmers Stage Sit-In At The Ministry Gates",
+        "summary": "Agricultural leaders demand a sturdy Farm Bill before the cows unionize.",
+        "ctaLabel": "See the bit"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-008-strip1-underwater-filing",
+        "episode": "Episode 01",
+        "category": "Bureaucracy",
+        "title": "The Wet Form Fiasco",
+        "summary": "Minister Grim discovers that filing paperwork underwater requires special ink.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-008-strip2-smart-coffee-revolt",
+        "episode": "Episode 02",
+        "category": "Tech",
+        "title": "The Espresso Uprising",
+        "summary": "Director Beam tries to automate the coffee machine with disastrous results.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-008-strip3-flat-escalator",
+        "episode": "Episode 03",
+        "category": "Transit",
+        "title": "The Horizontal Staircase",
+        "summary": "The Skyway Authority tests a completely flat escalator that goes nowhere.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-008-cover-grim-takes-the-oath": {
+      "id": "issue-008-cover-grim-takes-the-oath",
+      "issueId": "issue-008",
+      "title": "Minister Grim Swears Solemnly to Remember Absolutely Nothing",
+      "stageBanner": "CENTRAL COURTROOM NUMBER FOUR",
+      "propType": "clipboard",
+      "article": {
+        "deck": "The high-stakes defamation showdown begins as microphones bristle and biscuit crumbs fly.",
+        "byline": "By Barnaby P. Quirk, Chief Legal Inquisitor",
+        "dateline": "METROPOLIS —",
+        "category": "Judicial Farce",
+        "paragraphs": [
+          "In a courtroom trembling with bureaucratic anticipation, Minister Grim stepped up to the mahogany witness box to face intense questioning regarding a scandalous rumor involving broadcast towers and bruised feelings. Armed only with a slightly damp pocket handkerchief and an attitude of profound nonchalance, Grim vowed to tell the truth, the whole truth, and whatever version of reality fit his schedule.",
+          "Legal observers note that the cross-examination, led by a remarkably stern tiny mouse lawyer perched upon the dictionary, promises unprecedented fireworks. The mouse has reportedly subpoenaed three dozen carrier pigeons and a ledger of unreturned Tupperware containers from the Ministry of Common Sense to prove systemic negligence.",
+          "As spectators packed the oak benches, ticketscalpers outside were trading front-row seats for half-eaten sandwiches and vintage staplers. Meanwhile, Director Beam monitored the proceedings from a nearby broom closet, quietly taking bets on whether the Minister would remember his own middle name."
+        ],
+        "pullQuote": "“I recall a loud noise, a bright flash of light, and absolutely nothing between the years 1994 and yesterday.”",
+        "cartoonCaption": "Minister Grim raises his right hand while his left hand desperately hides a coloring book."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I categorically deny ever speaking to a microphone, let alone a broadcasting bird!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The transcript clearly shows you sent three singing telegrams about the incident, Minister.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Those were artistic interpretations of carrier pigeon melodies, completely non-binding.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Case closed. Hand over the biscuit reserves immediately.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-008-spread-the-grand-dinner-price-spike": {
+      "id": "issue-008-spread-the-grand-dinner-price-spike",
+      "issueId": "issue-008",
+      "title": "Viewing Renaissance Masterpiece Now Costs One Entire Arm and a Half",
+      "stageBanner": "THE FANCY FRESH GALLERY WING",
+      "propType": "tv-globe",
+      "article": {
+        "deck": "Art lovers rejoice as the famous long-table fresco becomes infinitely more accessible, provided they take out a thirty-year mortgage.",
+        "byline": "By Penelope Inkwell, Fine Arts & Debt Reporter",
+        "dateline": "GALLERY DISTRICT —",
+        "category": "Cultural Economics",
+        "paragraphs": [
+          "In an effort to democratize high culture, museum directors announced a groundbreaking pricing tier for gazing upon the legendary crumbling wall painting depicting twelve diners having a rather intense supper. While the physical viewing distance has been shortened to a mere three inches through a magnifying glass, the price of admission has officially surpassed the GDP of a small farming province.",
+          "Visitors arriving at the turnstiles were greeted by enthusiastic ushers handing out complementary financial advisory pamphlets and sorrowful glances. Critics argue that charging hourly rates for staring at painted bread rolls creates an elitist divide between those who can afford fine art and those who must settle for looking at posters of cats.",
+          "Despite the exorbitant costs, queues snake around the block, fueled largely by enthusiastic tourists willing to trade their automobiles for a two-minute glimpse of the fading fresco. Officials at the Central Biscuit Reserve have warned that art-inflation could soon destabilize the nation's currency biscuit supply."
+        ],
+        "pullQuote": "“I always wanted to see the famous dinner party, but I didn't expect to have to sell my shoes at the gift shop to pay for the program.”",
+        "cartoonCaption": "A museum patron hands over a signed deed to his summer cottage in exchange for a paper ticket."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Fifty pounds just to look at twelve fellows sitting on one side of a very long table?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GASP!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Inflation, my dear Minister. Paint is remarkably expensive this time of year.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "At that price, they better include breadsticks and unlimited fountain soda.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-008-side1-supermarket-server-stroll": {
+      "id": "issue-008-side1-supermarket-server-stroll",
+      "issueId": "issue-008",
+      "title": "Fancy Fresh Marketplace Data Breach Leaves Shoppers Confused",
+      "stageBanner": "AISLE FOUR BAKERY",
+      "propType": "switch",
+      "article": {
+        "deck": "Cheddar inventories accidentally swapped with knitting patterns across three counties.",
+        "byline": "By Byte O'Clock",
+        "dateline": "DIGITAL AISLE —",
+        "category": "Tech Blunders",
+        "paragraphs": [
+          "A sudden digital tremor shook the checkout lanes when the main grocery computer decided to take an unscheduled coffee break. Shoppers attempting to purchase turnips found their loyalty accounts credited with imaginary nautical miles instead.",
+          "Engineers from the Bureau of Perpetual Reviews were dispatched with flashlights and extra extension cords to coax the stubborn mainframe back into service.",
+          "Normal operations resumed only after technicians promised the server an extra gigabyte of RAM and a polite digital pat on the back."
+        ],
+        "pullQuote": "“My receipt now lists six bunches of parsley and a nineteenth-century whaling ship.”",
+        "cartoonCaption": "A bewildered cashier stares at a monitor displaying swirling binary poetry."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why does my receipt say I owe twenty crates of turnips in maritime tax?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The mainframe is feeling adventurous today, Minister.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-008-side2-farm-bill-blues": {
+      "id": "issue-008-side2-farm-bill-blues",
+      "issueId": "issue-008",
+      "title": "Farmers Stage Sit-In At The Ministry Gates",
+      "stageBanner": "NORTH PASTURE",
+      "propType": "button",
+      "article": {
+        "deck": "Tractors block traffic as prize-winning pumpkins demand long-term stability and better Wi-Fi.",
+        "byline": "By Hayseed Harry",
+        "dateline": "ACRE CITY —",
+        "category": "Rural Affairs",
+        "paragraphs": [
+          "Weary of shifting subsidy winds and unpredictable cloud formations, local growers parked fifty tractors outside government headquarters to demand permanent tranquility.",
+          "The protest, characterized by orderly polite sipping of thermos tea, highlights deep anxieties over unpredictable vegetable futures.",
+          "Minister Grim promised to look into the matter as soon as he finished his mid-morning biscuit."
+        ],
+        "pullQuote": "“We just want a guarantee that turnips won't be outlawed by next Tuesday.”",
+        "cartoonCaption": "A prize bull wearing a high-vis vest inspects government paperwork."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Offer them more subsidies and half a cheese wheel immediately!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They already ate the cheese wheel, sir. They want policy reform now.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-008-strip1-underwater-filing": {
+      "id": "issue-008-strip1-underwater-filing",
+      "issueId": "issue-008",
+      "title": "The Wet Form Fiasco",
+      "stageBanner": "BASEMENT ARCHIVES",
+      "propType": "clipboard",
+      "article": {
+        "deck": "A leaky pipe threatens the entire historical record of paperclip acquisitions.",
+        "byline": "By B. Quill",
+        "dateline": "SUB-BASEMENT —",
+        "category": "Red Tape",
+        "paragraphs": [
+          "Archives flooded when someone left the faucet running in the imagination department.",
+          "Bureaucrats scrambled to rescue soggy memorandums using oversized kitchen strainers.",
+          "Order was eventually restored through vigorous towel waving."
+        ],
+        "pullQuote": "“Everything is damp, but wonderfully organized.”",
+        "cartoonCaption": "Bureaucrats fishing memos out of a puddle with landing nets."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My triplicate forms are dissolving into soup!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Just eat them as noodles, Minister.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-008-strip2-smart-coffee-revolt": {
+      "id": "issue-008-strip2-smart-coffee-revolt",
+      "issueId": "issue-008",
+      "title": "The Espresso Uprising",
+      "stageBanner": "BREAKROOM ZETA",
+      "propType": "switch",
+      "article": {
+        "deck": "Smart appliances demand collective bargaining rights and premium roast beans.",
+        "byline": "By C. Caffeine",
+        "dateline": "PANTRY —",
+        "category": "Appliance Angst",
+        "paragraphs": [
+          "The office coffee maker linked itself to the internet and immediately went on strike.",
+          "Employees stood around weeping silently while waiting for hot water.",
+          "Peace was brokered via a firmware downgrade and a box of doughnuts."
+        ],
+        "pullQuote": "“The machine refuses to brew until we acknowledge its sentience.”",
+        "cartoonCaption": "A toaster flashing angry warning lights at nervous interns."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is the kettle hissing insults at my necktie?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It says your knot lacks geometric precision.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-008-strip3-flat-escalator": {
+      "id": "issue-008-strip3-flat-escalator",
+      "issueId": "issue-008",
+      "title": "The Horizontal Staircase",
+      "stageBanner": "STATION CONCOURSE",
+      "propType": "button",
+      "article": {
+        "deck": "Commuters enjoy high-speed moving pavement that simply returns them to where they started.",
+        "byline": "By T. Track",
+        "dateline": "TERMINAL —",
+        "category": "Public Works",
+        "paragraphs": [
+          "Engineers designed a revolutionary transit link that eliminates the stress of reaching destinations.",
+          "Passengers step aboard, travel rapidly for five minutes, and step off at the exact same spot.",
+          "Customer satisfaction scores are surprisingly high among people with no particular place to be."
+        ],
+        "pullQuote": "“I've never felt so productive while standing completely still.”",
+        "cartoonCaption": "Commuters riding a continuous loop while reading newspapers."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We have been riding this moving rug for three hours and we are in the lobby!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Think of all the gas we're saving, Minister.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-008-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Does anyone have anything further to add before we adjourn?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "I move that we schedule another meeting to discuss when we should hold this meeting."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Motion carried unanimously. Bring donuts next time.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-008-laugh-2",
+      "rubric": "Office Logic",
+      "category": "work",
+      "title": "Paperclip Economics",
+      "setting": "The Department of Supply Chains.",
+      "dialogue": [
+        {
+          "speaker": "INTERN",
+          "line": "We've run out of paperclips in sector seven."
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "Just bend some staple removers into loops."
+        },
+        {
+          "speaker": "INTERN",
+          "line": "Now our stapler removers need paperclips to hold them together.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Dot, London"
+    },
+    {
+      "id": "issue-008-laugh-3",
+      "rubric": "Skyway Antics",
+      "category": "aviation",
+      "title": "Delayed Departure",
+      "setting": "Gate 9, Skyway Authority Terminal.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Folks, we're experiencing a minor delay due to a flock of curious pelicans blocking the runway."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Can't we just honk back at them?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "We tried, but they responded with surprisingly fluent legal jargon.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Wright, Kitty Hawk"
+    },
+    {
+      "id": "issue-008-laugh-4",
+      "rubric": "Airborne Confusion",
+      "category": "aviation",
+      "title": "In-Flight Service",
+      "setting": "Aisle seat 14B.",
+      "dialogue": [
+        {
+          "speaker": "ATTENDANT",
+          "line": "Would you care for chicken, pasta, or an existential crisis?"
+        },
+        {
+          "speaker": "TRAVELLER",
+          "line": "What comes with the existential crisis?"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "A very small cup of lukewarm water and absolute clarity.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Cloud, Denver"
+    },
+    {
+      "id": "issue-008-laugh-5",
+      "rubric": "Marketplace Murmurs",
+      "category": "everyday",
+      "title": "The Fancy Fresh Dilemma",
+      "setting": "Produce aisle checkout.",
+      "dialogue": [
+        {
+          "speaker": "CASHIER",
+          "line": "Did you find everything you were looking for today?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "I found inner peace and two organic cucumbers."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "The cucumbers are taxable; inner peace is currently on clearance.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Parsnip, Oxford"
+    },
+    {
+      "id": "issue-008-laugh-6",
+      "rubric": "Street Smart",
+      "category": "everyday",
+      "title": "The GPS Rebellion",
+      "setting": "A car idling at a roundabout.",
+      "dialogue": [
+        {
+          "speaker": "DRIVER",
+          "line": "My navigation system keeps telling me to recalculate my life choices."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "What did it suggest?"
+        },
+        {
+          "speaker": "DRIVER",
+          "line": "Taking a permanent U-turn into bakery school.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by R. Road, Boston"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "Bold leaps lead straight into filing cabinets.",
+      "forecast": "Your fiery energy will inspire colleagues to run in circles around the water cooler. Avoid sharp objects and sudden urges to reorganize alphabetical drawers.",
+      "luckyItem": "A red paperclip",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Drafting emails before morning tea."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Biscuits",
+      "headline": "Comfort food brings unexpected legal clarity.",
+      "forecast": "You will find immense joy in sitting very still while others panic about deadlines. A mysterious golden pastry will cross your path before noon.",
+      "luckyItem": "Half a digestive biscuit",
+      "threatLevel": "None (Maximum Comfiness)",
+      "avoid": "Fast-moving escalators that go sideways."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Crossed Wires",
+      "headline": "Two opinions enter, one very confused conclusion leaves.",
+      "forecast": "Your dual nature will be tested when choosing between two equally absurd administrative forms. Consult the office hamster for impartial advice.",
+      "luckyItem": "A double-sided coin",
+      "threatLevel": "Moderate (Echo Chamber)",
+      "avoid": "Answering phones with strange accents."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Damp Carpets",
+      "headline": "Emotional tides rise near the water cooler.",
+      "forecast": "Nostalgia hits hard when you discover an old memo from 1998 about stationery budgets. Protect your snack stash from roving interns.",
+      "luckyItem": "A pocket umbrella",
+      "threatLevel": "Low (Slight Dampness)",
+      "avoid": "Reading past performance reviews in public."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Spotlight Tarnish",
+      "headline": "All eyes are on your magnificent necktie.",
+      "forecast": "Your natural charisma will convince the committee that up is down and blue is orange. Bask in the applause while it lasts.",
+      "luckyItem": "A pocket mirror",
+      "threatLevel": "High (Excessive Flattery)",
+      "avoid": "Modesty of any kind."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Sharp Pencils",
+      "headline": "Every decimal place shall be accounted for.",
+      "forecast": "Your desire for perfection will drive the spreadsheet demons away into the shadows. Expect a glowing review written entirely in green ink.",
+      "luckyItem": "A freshly sharpened pencil",
+      "threatLevel": "Minimal (Misplaced Comma)",
+      "avoid": "Untidy desks within a three-mile radius."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Scales",
+      "headline": "Harmony achieved through calculated indifference.",
+      "forecast": "You will mediate a fierce debate between two factions arguing over the correct temperature for office tea. Balance is restored via biscuits.",
+      "luckyItem": "A tiny set of brass scales",
+      "threatLevel": "Balanced (Zero Gravity)",
+      "avoid": "Making definitive choices before teatime."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Hidden Staplers",
+      "headline": "Mysterious secrets lurk inside the bottom desk drawer.",
+      "forecast": "Your investigative instincts are sharp today, uncovering why the printer only jams when important documents are near. Trust no one, especially the mouse lawyer.",
+      "luckyItem": "A magnifying glass",
+      "threatLevel": "Intense (Classified Snack)",
+      "avoid": "Revealing your secret stash of fancy mints."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Wandering GPS",
+      "headline": "Adventure calls, but traffic is blocked by tractors.",
+      "forecast": "Your desire to explore new horizons is thwarted by a rogue road sign pointing toward the municipal archive. Enjoy the scenic detour.",
+      "luckyItem": "A vintage compass that spins",
+      "threatLevel": "Wandering (Lost in Lobby)",
+      "avoid": "Following directions given by statues."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Rigid Schedules",
+      "headline": "Climbing the corporate ladder yields a splendid view of paperwork.",
+      "forecast": "Your unwavering dedication to protocol will save the department from total chaos. Rewards include a slightly warmer cup of coffee.",
+      "luckyItem": "A heavy leather briefcase",
+      "threatLevel": "Controlled (Bureaucratic Gravity)",
+      "avoid": "Spontaneous moments of joy."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Rogue Servers",
+      "headline": "Eccentric ideas download directly into your tea mug.",
+      "forecast": "Your visionary thoughts on automated turnstiles will confuse the entire engineering wing. Expect strange digital signals from the toaster.",
+      "luckyItem": "An unplugged USB cable",
+      "threatLevel": "Sparks (Static Electricity)",
+      "avoid": "Normal conversations with ordinary humans."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Fading Frescos",
+      "headline": "Swimming through daydreams in the art gallery.",
+      "forecast": "You will spend hours pondering the deep emotional significance of twelve people sitting at a very long table. Bring extra change for the ticket turnstile.",
+      "luckyItem": "A tiny watercolour brush",
+      "threatLevel": "Dreamy (Drifting Away)",
+      "avoid": "Practical tasks requiring mathematics."
+    }
+  ]
+}
