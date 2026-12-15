@@ -55,13 +55,13 @@ export function IssueSearchFilter({
     <div className="mb-6 bg-[#fff1d6] border-3 border-[#251a20] shadow-[4px_4px_0_#24131c] p-3 sm:p-4">
       <div className="flex flex-col md:flex-row justify-between items-stretch md:items-center gap-3">
         {/* Left: Quick search input */}
-        <div className="relative flex-1 max-w-md">
+        <div className="relative flex-1 min-w-0 w-full max-w-md">
           <Search className="w-4 h-4 text-[#705c50] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
           <input
             type="search"
             value={filter.searchQuery}
             onChange={handleSearchChange}
-            placeholder="Search all editions by headline, topic, or minister..."
+            placeholder="Search editions..." aria-label="Search editions by headline, topic, or minister"
             className="w-full bg-[#faf4e6] border-2 border-[#251a20] pl-9 pr-8 py-1.5 font-sans text-xs sm:text-sm text-[#251a20] placeholder-[#8a7567] focus:outline-none focus:ring-2 focus:ring-[#bf302e]"
           />
           {filter.searchQuery && (
@@ -119,7 +119,7 @@ export function IssueSearchFilter({
       </div>
 
       {/* Category Pills Row */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 mt-3 pt-2 border-t-2 border-[#251a20]/15 scrollbar-thin">
+      <div className="flex flex-wrap items-center gap-1.5 pb-1 mt-3 pt-2 border-t-2 border-[#251a20]/15 scrollbar-thin">
         <span className="font-sans text-[10px] font-black uppercase tracking-wider text-[#705c50] shrink-0 pr-1 flex items-center gap-1">
           <Filter className="w-3 h-3 text-[#bf302e]" />
           Topics:
@@ -132,7 +132,7 @@ export function IssueSearchFilter({
               key={cat}
               type="button"
               onClick={() => handleCategoryClick(cat)}
-              className={`px-2.5 py-1 font-sans text-[10px] font-black uppercase tracking-wider transition-colors whitespace-nowrap shrink-0 border border-[#251a20] ${
+              className={`px-2.5 py-1 font-sans text-[10px] font-black uppercase tracking-wider transition-colors whitespace-normal break-words max-w-full border border-[#251a20] ${
                 isActive
                   ? 'bg-[#251a20] text-[#ffe15f] shadow-[1px_1px_0_#24131c]'
                   : 'bg-[#faf4e6] text-[#251a20] hover:bg-[#f6ba36]'

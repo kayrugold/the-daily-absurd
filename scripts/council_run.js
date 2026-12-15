@@ -221,55 +221,43 @@ async function discoverModels() {
 }
 
 async function geminiJson(prompt) {
-  const preferred = ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash'];
-  const discovered = await discoverModels();
-  const dynamicFlash = discovered
-    .filter(
-      (m) =>
-        Array.isArray(m.supportedGenerationMethods) &&
-        m.supportedGenerationMethods.includes('generateContent') &&
-        /gemini/i.test(m.name) &&
-        !/image|tts|audio|embedding|veo/i.test(m.name),
-    )
-    .map((m) => m.name.replace(/^models\//, ''))
-    .filter((name) => !preferred.includes(name));
-
-  const models = [...preferred, ...dynamicFlash.slice(0, 4)];
+  // Explicit low-cost text model allowlist. Never discover premium models as fallbacks.
+  const models = ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash'];
   let lastError = null;
-
   for (const model of models) {
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${API_KEY}`;
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.9,
-        },
-      }),
-    });
-
-    const data = await res.json();
-    if (!res.ok) {
-      lastError = `${model} HTTP ${res.status}: ${data?.error?.message || JSON.stringify(data)}`;
-      console.warn(lastError);
-      continue;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        console.log(`Generating issue via ${model} (attempt ${attempt})`);
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(120_000),
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseMimeType: 'application/json', temperature: 0.9 },
+          }),
+        });
+        if (!res.ok) {
+          lastError = `${model} HTTP ${res.status}`;
+          console.warn(lastError);
+          if (res.status < 500 && res.status !== 408) break;
+        } else {
+          const data = await res.json();
+          const text = data.candidates?.[0]?.content?.parts?.map(p => p.thought ? '' : (p.text || '')).join('');
+          if (!text) throw new Error('Empty text response');
+          const parsed = JSON.parse(text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim());
+          console.log(`Generated issue JSON via ${model}`);
+          return parsed;
+        }
+      } catch (err) {
+        lastError = `${model}: ${err.name || 'Error'} (${err.cause?.code || 'request or response failure'})`;
+        console.warn(lastError);
+      }
+      if (attempt === 1) await new Promise(resolve => setTimeout(resolve, 2000));
     }
-
-    const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (!text) {
-      lastError = `${model} returned empty text`;
-      continue;
-    }
-
-    console.log(`✅ Generated issue JSON via ${model}`);
-    const cleaned = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
-    return JSON.parse(cleaned);
   }
-
-  throw new Error(`All Gemini text models failed. Last error: ${lastError}`);
+  throw new Error(`All allowed Gemini text models failed. Last error: ${lastError}`);
 }
 
 async function geminiCartoonImage(prompt, outPath) {
