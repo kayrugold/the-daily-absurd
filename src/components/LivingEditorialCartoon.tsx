@@ -168,7 +168,7 @@ export function LivingEditorialCartoon({
                 ★ THE ROYAL COUNCIL THEATER ★
               </span>
               <span
-                className="font-serif italic text-xs sm:text-sm font-bold truncate max-w-[260px] sm:max-w-md"
+                className="font-serif italic text-xs sm:text-sm font-bold min-w-0 max-w-full break-words whitespace-normal sm:max-w-md"
                 style={palette ? { color: palette.accentAlt } : { color: '#bf302e' }}
               >
                 Act I: {script.stageBanner || 'Departmental Inquiries'}
@@ -176,15 +176,15 @@ export function LivingEditorialCartoon({
             </div>
 
             {/* Central Animated Caricatures Scene with ample breathing room */}
-            <div className="relative z-10 my-auto flex items-center justify-around max-w-4xl mx-auto w-full px-2 py-3">
+            <div className="relative z-10 my-auto grid grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)_minmax(0,1fr)] items-center gap-1 sm:gap-3 max-w-4xl mx-auto w-full px-0 sm:px-2 py-3">
               {/* Minister Grim (Caricature with twitching mustache & stern brows) */}
               <div
-                className="flex flex-col items-center transition-transform duration-300"
+                className="flex min-w-0 flex-col items-center transition-transform duration-300"
                 style={scene ? { transform: poseTransforms[grimPose] } : undefined}
               >
                 <svg
                   viewBox="0 0 160 200"
-                  className="w-20 sm:w-28 md:w-36 h-auto drop-shadow-[3px_3px_0_#24131c]"
+                  className="w-20 sm:w-28 md:w-36 max-w-full h-auto drop-shadow-[3px_3px_0_#24131c]"
                 >
                   {/* Top Hat */}
                   <rect x="42" y="10" width="76" height="58" fill={palette?.ink ?? '#251a20'} />
@@ -226,21 +226,21 @@ export function LivingEditorialCartoon({
                   <polygon points="76,145 84,145 80,180" fill={palette?.accent ?? '#bf302e'} />
                 </svg>
                 {/* Clear, highly readable bold name badge */}
-                <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none whitespace-nowrap">
+                <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-1 sm:px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none max-w-full text-center whitespace-normal break-words">
                   Minister Grim
                 </span>
               </div>
 
               {/* Center Prop Podium */}
-              <div className="flex flex-col items-center px-2">
+              <div className="flex min-w-0 flex-col items-center px-0 sm:px-2">
                 <div
-                  className="w-14 sm:w-20 h-14 sm:h-20 rounded-full border-3 sm:border-4 border-[#251a20] flex items-center justify-center shadow-[3px_3px_0_#24131c] animate-bounce"
+                  className="w-14 sm:w-20 max-w-full aspect-square rounded-full border-3 sm:border-4 border-[#251a20] flex items-center justify-center shadow-[3px_3px_0_#24131c] animate-bounce"
                   style={{ backgroundColor: palette?.accent ?? '#f6ba36' }}
                 >
                   <Sparkles className="w-7 sm:w-10 h-7 sm:h-10" style={{ color: palette?.ink ?? '#bf302e' }} />
                 </div>
                 <div
-                  className="font-sans text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#fff8e6] px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] whitespace-nowrap"
+                  className="font-sans text-[9px] sm:text-[11px] font-black uppercase tracking-normal sm:tracking-widest text-[#fff8e6] px-1 sm:px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] max-w-full text-center whitespace-normal break-words"
                   style={{ backgroundColor: palette?.accentAlt ?? '#bf302e' }}
                 >
                   {scene?.propLabel ?? script.propType?.toUpperCase() ?? 'EVIDENCE'}
@@ -249,12 +249,12 @@ export function LivingEditorialCartoon({
 
               {/* Director Beam (Excitable Caricature with waving arms & open grin) */}
               <div
-                className="flex flex-col items-center transition-transform duration-300"
+                className="flex min-w-0 flex-col items-center transition-transform duration-300"
                 style={scene ? { transform: poseTransforms[beamPose] } : undefined}
               >
                 <svg
                   viewBox="0 0 160 200"
-                  className="w-20 sm:w-28 md:w-36 h-auto drop-shadow-[3px_3px_0_#24131c]"
+                  className="w-20 sm:w-28 md:w-36 max-w-full h-auto drop-shadow-[3px_3px_0_#24131c]"
                 >
                   {/* Bowler Hat tilted */}
                   <ellipse cx="80" cy="50" rx="36" ry="24" fill={palette?.accentAlt ?? '#bf302e'} />
@@ -289,7 +289,7 @@ export function LivingEditorialCartoon({
                   <circle cx="80" cy="150" r="4" fill={palette?.ink ?? '#251a20'} />
                 </svg>
                 {/* Clear, highly readable bold name badge */}
-                <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none whitespace-nowrap">
+                <span className="font-sans text-[11px] sm:text-xs font-black uppercase tracking-wider text-[#fff8e6] bg-[#251a20] px-1 sm:px-3 py-1 border-2 border-[#251a20] mt-2.5 shadow-[2px_2px_0_#000] select-none max-w-full text-center whitespace-normal break-words">
                   Director Beam
                 </span>
               </div>
