@@ -47,7 +47,7 @@ export function EmergencyCanceledSpread({
             Full-Page Cartoon Spread
           </h2>
           <p className="font-sans text-xs text-[#5c4a40] mt-1 mb-0">
-            Uncropped Sunday ink edition — toggle to play the voiced animated cut with sound.
+            Uncropped ink edition — play the animated cut when available.
           </p>
         </div>
       </div>
@@ -85,7 +85,7 @@ export function EmergencyCanceledSpread({
         <div className="bg-[#251a20] text-[#fff8e6] px-4 py-4 sm:px-6 sm:py-5 border-t-[4px] border-[#251a20] flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
           <div className="max-w-2xl">
             <div className="font-sans text-[11px] font-extrabold tracking-[0.12em] uppercase text-[#ffe28b]">
-              {script.article.category} · Full Ink Spread{script.videoUrl ? ' + Voiced Cut' : ''}
+              {script.article.category} · Full Ink Spread{script.videoUrl ? ' + Animated Cut' : ''}
             </div>
             <h3 className="font-serif text-[clamp(22px,3vw,32px)] font-black leading-[1.06] tracking-[-0.03em] text-[#fff8e6] mt-1">
               {script.title}
@@ -114,7 +114,7 @@ export function EmergencyCanceledSpread({
                 ) : (
                   <>
                     <Film className="w-3.5 h-3.5" aria-hidden="true" />
-                    Play Voiced Clip
+                    Play Animated Clip
                   </>
                 )}
               </button>
