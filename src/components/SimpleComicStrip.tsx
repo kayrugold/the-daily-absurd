@@ -16,7 +16,7 @@ interface ComicPanel {
   prop?: 'lamp' | 'phone' | 'clipboard';
 }
 
-interface ComicStripIssue {
+export interface ComicStripIssue {
   number: string;
   title: string;
   byline: string;
@@ -257,16 +257,17 @@ function MiniCastIllustration({ panel }: { panel: ComicPanel }) {
   );
 }
 
-export function SimpleComicStrip() {
-  const [stripIndex, setStripIndex] = useState(0);
-  const strip = COMIC_STRIPS[stripIndex] ?? COMIC_STRIPS[0];
+export function SimpleComicStrip({ issueNumber = 1, dailyComic }: { issueNumber?: number; dailyComic?: ComicStripIssue }) {
+  const comics = dailyComic ? [dailyComic, ...COMIC_STRIPS] : COMIC_STRIPS;
+  const [stripIndex, setStripIndex] = useState(dailyComic ? 0 : (issueNumber - 1) % comics.length);
+  const strip = comics[stripIndex] ?? comics[0];
 
   const handleNext = () => {
-    setStripIndex((prev) => (prev + 1) % COMIC_STRIPS.length);
+    setStripIndex((prev) => (prev + 1) % comics.length);
   };
 
   const handlePrev = () => {
-    setStripIndex((prev) => (prev - 1 + COMIC_STRIPS.length) % COMIC_STRIPS.length);
+    setStripIndex((prev) => (prev - 1 + comics.length) % comics.length);
   };
 
   return (
@@ -295,7 +296,7 @@ export function SimpleComicStrip() {
             Prev
           </button>
           <span className="font-sans text-[11px] font-black px-2 text-[#251a20] tabular-nums">
-            {stripIndex + 1} / {COMIC_STRIPS.length}
+            {stripIndex + 1} / {comics.length}
           </span>
           <button
             type="button"
