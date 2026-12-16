@@ -68,5 +68,5 @@ export function issueHasProceduralArtV2(issueId: IssueId): boolean {
 }
 
 export function shouldUseProceduralArt(issueId: IssueId, previewEnabled: boolean): boolean {
-  return previewEnabled || issueHasProceduralArtV2(issueId);
+  return previewEnabled || issueHasProceduralArtV2(issueId) || issueNumber(issueId) >= 3;
 }
