@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-009",
+    "editionDate": "2026-12-16",
+    "shortLabel": "Issue 009 · THE PLASTIC RECKONING",
+    "issueBadge": "Issue No. 009 · December 16, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CIVIC ABSURDITIES",
+    "coverTag": "Bureaucratic Materialism · Daily Ink Edition",
+    "coverCaption": "Minister Grim inspects the miraculous cobalt cylinder while Director Beam calculates its resale value in unbuttered biscuits.",
+    "coverSketchId": "issue-009-cover-the-sacred-blue-pail",
+    "tickerHeadlines": [
+      "FIVE-GALLON PLASTIC PAIL DECLARED NATIONAL MONUMENT AFTER HOLDING NOTHING WITH PROFOUND DIGNITY",
+      "CENTRAL BISCUIT RESERVE WARNS FUEL MAY BE THREEPENCE CHEAPER BUT JAM IS NOW LUXURY CONTRABAND",
+      "HIGH TRIBUNAL GRANTS LEAVE TO RE-ARGUE WHETHER SNEERING IN 1998 WAS LEGALLY TORTIOUS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-009-side1-the-nursery-surcharge",
+        "theme": "blue",
+        "stamp": "NEW PROTOCOL!",
+        "eyebrow": "LEDGER MADNESS",
+        "title": "DEPARTMENT OF ACCOUNTS RECLASSIFIES NEWBORNS AS UNPERMITTED SQUATTERS",
+        "summary": "Effective New Year's Day, new arrivals must pay room and board for the delivery ward before opening their eyes.",
+        "ctaLabel": "Audit the nursery"
+      },
+      {
+        "id": "issue-009-side2-the-village-of-whispers",
+        "theme": "gold",
+        "eyebrow": "ALPINE GEOGRAPHY",
+        "title": "GHOST HAMLET VOTES 100% IN FAVOR OF SILENT COMPLIANCE",
+        "summary": "A remote mountain settlement completely abandoned by residents is declared the most cooperative town in the realm.",
+        "ctaLabel": "Inspect the village"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-009-strip1-the-great-crumpet-rendition",
+        "episode": "Episode 01",
+        "category": "International Diplomacy",
+        "title": "THE GREAT CRUMPET SWAP ON THE BRIDGE OF SIGHS",
+        "summary": "High envoys negotiate a delicate swap of detained crumpets across a neutral fog-covered bridge.",
+        "ctaLabel": "Inspect the border",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-009-strip2-cheap-steam-dear-butter",
+        "episode": "Episode 02",
+        "category": "Household Economy",
+        "title": "THE PARADOX OF THE CHEAP COAL AND THE IMPERIAL EGG",
+        "summary": "Fuel has dropped by half a farthing, but purchasing an egg now requires a second mortgage.",
+        "ctaLabel": "Audit the pantry",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-009-strip3-the-infinite-docket",
+        "episode": "Episode 03",
+        "category": "Judicial Theater",
+        "title": "HIGH BENCH ACCEPTS APPEAL NO. 9,414 CONCERNING A HAUGHTY COUGH",
+        "summary": "The High Bench agrees to hear an appeal regarding whether a ruffled cravat in 1982 constituted slander.",
+        "ctaLabel": "Enter the courtroom",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-009-cover-the-sacred-blue-pail": {
+      "id": "issue-009-cover-the-sacred-blue-pail",
+      "issueId": "issue-009",
+      "title": "THE SACRED BLUE PAIL: FIVE GALLONS OF PURE CIVIC HYSTERIA",
+      "stageBanner": "DEPARTMENT OF MATERIAL SIMPLICITY",
+      "propType": "clipboard",
+      "article": {
+        "deck": "A molded copolymer utility cylinder has paralyzed global trade by being moderately priced, waterproof, and completely indifferent to human vanity.",
+        "byline": "By Barnaby P. Quirk, Chief Commodity Diviner",
+        "dateline": "LOWER GRUMBLETHORPE —",
+        "category": "Economic Mysticism",
+        "paragraphs": [
+          "Citizens across the Commonwealth were urged to remain calm this Tuesday after a blue, injection-molded five-gallon pail attained supreme spiritual and fiscal importance. Having been observed sitting in an alleyway holding neither rainwater nor grout, the vessel was hailed by retail commentators as the only sensible object manufactured in the last forty-seven years.",
+          "The Department of Common Sense immediately dispatched three sub-committees to determine if the bucket possessed executive authority. Preliminary audits confirm that the pail has a wire bail handle with a comfortable plastic grip, holds its volume without asking for an administrative fee, and has refused all press interviews with an admirable stoicism unseen since the Bronze Age.",
+          "Minister Grim warned that unbridled public reverence for an affordable receptacle threatens the foundational tenets of modern finance. 'If people discover they can simply carry things from place to place in a five-shilling tub,' Grim remarked, 'the entire luggage consultancy complex will collapse before tea.'"
+        ],
+        "pullQuote": "“It does not vibrate, it does not send telemetry, and it holds soapy water. It is clearly treasonous.”",
+        "cartoonCaption": "Editorial Cartoon — Minister Grim applies liturgical calipers to the bottom of the Blue Pail while Director Beam files for emergency pail copyright."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Director, explain why forty thousand citizens are currently queuing outside Budget Barn to kneel before hardware aisle four!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLATTER!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is the Cobalt Utility Vessel, Minister! It holds five gallons, requires no subscription, and resists heavy impacts.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "PING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "No subscription? An object that exists permanently after one purchase? Confiscate it immediately under the Durable Goods Menace Act!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late, sir. The Tiny Mouse Lawyer has already incorporated the bucket as an offshore sovereign protectorate.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-009-spread-the-great-gridlock-symphony": {
+      "id": "issue-009-spread-the-great-gridlock-symphony",
+      "issueId": "issue-009",
+      "title": "PARLIAMENT AND PALACE REACH HISTORIC AGREEMENT TO PROHIBIT FORWARD MOTION",
+      "stageBanner": "THE GRAND ROTUNDA OF RECIPROCAL SPITE",
+      "propType": "ballot",
+      "article": {
+        "deck": "Legislators celebrate triumph of checks and balances by legally welding the front doors of all administrative buildings shut.",
+        "byline": "By Cordelia Snag, Parliamentary Pantomime Correspondent",
+        "dateline": "UPPER PARCHMENT —",
+        "category": "High Statecraft",
+        "paragraphs": [
+          "A breakthrough in constitutional gridlock was achieved yesterday when the Lower Chamber of Scrutiny and the High Regent's Council of Personal Desires agreed never to allow another bill, memo, or tea trolley to pass between their chambers. Both sides claimed total victory in preventing the other from accidentally assisting the populace.",
+          "Under the terms of the Non-Action Accord, any decree issued by the Grand Executive will be immediately countermanded by a legislative resolution ordering the opposite, followed by a joint petition to refer the resulting confusion to the Bureau of Perpetual Reviews. Analysts estimate this will save thirty-six million man-hours of mistaken governance.",
+          "The tiny mouse lawyer, serving as special master of stalemate, presented each leader with an engraved brass turtle. 'When the steering wheel is locked to the left and the wheels are pointed to the right,' the advocate noted via tiny megaphone, 'the ditch is at least approached with magnificent symmetry.'"
+        ],
+        "pullQuote": "“To govern is human; to thoroughly thwart every municipal initiative is true statecraft.”",
+        "cartoonCaption": "Sunday Spread — Both factions furiously pass giant rubber stamps back and forth over an ever-growing pile of unread circulars."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The Chamber has passed a bill declaring it is officially Thursday! This executive overreach shall not stand!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "RATTLE!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Fear not, Minister. I have issued a counter-proclamation confirming that yesterday was Wednesday and tomorrow is cancelled.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Brilliant! What shall we do about the collapsing river aqueduct?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We have formed a bipartisan committee to determine whether the falling masonry is wet or merely moist.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "TINKLE!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-009-side1-the-nursery-surcharge": {
+      "id": "issue-009-side1-the-nursery-surcharge",
+      "issueId": "issue-009",
+      "title": "DEPARTMENT OF ACCOUNTS RECLASSIFIES NEWBORNS AS UNPERMITTED SQUATTERS",
+      "stageBanner": "MATERNITY SUB-BASEMENT",
+      "propType": "postit",
+      "article": {
+        "deck": "Standardized hospital ledgers will unbundle infant deliveries into ninety separate surcharges, including air ingestion and involuntary yawning.",
+        "byline": "By Dr. Thaddeus Flap, Ledger Pathologist",
+        "dateline": "CRADLE ROCK —",
+        "category": "Bureaucratic Care",
+        "paragraphs": [
+          "Expectant parents were warned this morning that beginning January 1st, the miracle of life will be processed exclusively on Form 88-INFANT ('Notice of Unauthorized Human Manifestation'). Under the revamped billing regime, the previous flat fee has been replaced by artisanal itemization.",
+          "Items on the new schedule include an initial ambient oxygen license, a wear-and-tear fee for the delivery table's linoleum, and a mandatory surcharge for any crying deemed non-harmonious by the hospital treasurer. Blanket swaddling will henceforth be billed as commercial textile leasing.",
+          "'We must maintain fiscal discipline,' explained Hospital Registrar Vane. 'If infants are allowed to arrive free of line-item scrutiny, they might grow up expecting their appendix removals to be affordable.'"
+        ],
+        "pullQuote": "“The infant inhaled four liters of ward oxygen without providing a credit guarantor.”",
+        "cartoonCaption": "Sidebar Sketch — A nurse presents an invoice thirty feet long to a stork hovering anxiously outside a window."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is this newborn billed seven guineas for 'Acoustic Disruption of the Linoleum'?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CRINKLE!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The baby sneezed without signing the liability disclaimer, Minister.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CHIN-CHING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can a four-minute-old child write a cheque?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The tiny mouse lawyer has co-signed for the diaper deposit. We are fully collateralized.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "SWISH!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-009-side2-the-village-of-whispers": {
+      "id": "issue-009-side2-the-village-of-whispers",
+      "issueId": "issue-009",
+      "title": "GHOST HAMLET VOTES 100% IN FAVOR OF SILENT COMPLIANCE",
+      "stageBanner": "MISTY RIDGE TERRITORY",
+      "propType": "suitcase",
+      "article": {
+        "deck": "With every living soul departed for city apartments, high-altitude hamlet achieves record-low municipal complaints.",
+        "byline": "By Penelope Pith, Geographic Skeptic",
+        "dateline": "UPPER CRAG —",
+        "category": "Rural Solitude",
+        "paragraphs": [
+          "The steep-terraced village of Oakhaven has set a national administrative record: zero complaints concerning rubbish collection, zero boundary disputes, and perfectly balanced council budgets for eight consecutive quarters. This was accomplished by all its inhabitants moving to the lowlands four years ago.",
+          "The Ministry of Settlement dispatched an inspector yesterday to survey the stone houses, where lace curtains still flutter in unlatched windows. The only resident encountered was an elderly goat named Barnaby, who declined the office of Mayor on the grounds that chewing wild thyme carried fewer fiduciary responsibilities.",
+          "'It is an administrative paradise,' remarked Minister Grim upon reading the report. 'Not one single taxpayer asking for street lighting or pothole repairs. If we could replicate this across the entire kingdom, the treasury would thrive.'"
+        ],
+        "pullQuote": "“The stones have paid their water rates in lichen, which satisfies our current audit requirements.”",
+        "cartoonCaption": "Sidebar Sketch — A solemn census enumerator counts twelve empty cottages and interviews a mountain crow."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam, who is paying the hearth tax in this Himalayan settlement if the residents have all vanished?",
+          "grimMood": "deadpan",
+          "beamMood": "panicked",
+          "sfx": "WHOOSH!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The mountain wind blows loose copper pennies into the collection box every equinox, sir.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CLINK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "And the crime rate?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Absolute zero. Though the goat is suspected of harboring unlicensed cud.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "BLEAT!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-009-strip1-the-great-crumpet-rendition": {
+      "id": "issue-009-strip1-the-great-crumpet-rendition",
+      "issueId": "issue-009",
+      "title": "THE GREAT CRUMPET SWAP ON THE BRIDGE OF SIGHS",
+      "stageBanner": "NEUTRAL FOG CROSSING",
+      "propType": "committee",
+      "article": {
+        "deck": "Tense late-night negotiations result in thirty-two buttered crumpets being returned in exchange for fourteen artisanal scones.",
+        "byline": "By Nigel Turnstile, Envoy Correspondent",
+        "dateline": "BORDER POST SEVEN —",
+        "category": "Foreign Entanglements",
+        "paragraphs": [
+          "Under cover of pre-dawn mist, top-hatted diplomats from the Northern Duchies met representatives from the Eastern Republic in the middle of an iron footbridge to finalize the largest pastry repatriation since the Great Marmalade War.",
+          "Special envoys spent forty-eight sleepless hours verifying the structural integrity and butter saturation of each released scone. Both sides agreed to overlook minor jam irregularities to ensure the safe transfer of three high-ranking brioches held under house arrest in a pantry since mid-autumn.",
+          "The tiny mouse lawyer served as guarantor, tasting a solitary crumb from each side before permitting the neutral bell to sound. The pastries were subsequently escorted to Fancy Fresh Marketplace for immediate butter reintegration."
+        ],
+        "pullQuote": "“A scone in hand is worth two dozen heavily fortified tea biscuits behind enemy lines.”",
+        "cartoonCaption": "Episode 1 — Diplomats with trench coats exchange locked silver cloches under a flickering gas lamp."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are you certain the scones have not been tampered with? No unlicensed raisins?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CREAK!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Our mouse counsel inspected every crumb under ultraviolet light. They are 100% whole-wheat and politically neutral.",
+          "grimMood": "relieved",
+          "beamMood": "deadpan",
+          "sfx": "SNIFF!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "And the brioche? Has it revealed any state secrets regarding the strawberry preserves?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The brioche remained crusty to the end. Total diplomatic immunity.",
+          "grimMood": "smug",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-009-strip2-cheap-steam-dear-butter": {
+      "id": "issue-009-strip2-cheap-steam-dear-butter",
+      "issueId": "issue-009",
+      "title": "THE PARADOX OF THE CHEAP COAL AND THE IMPERIAL EGG",
+      "stageBanner": "BUDGET BARN CHECKOUT #4",
+      "propType": "cake",
+      "article": {
+        "deck": "Official inflation indices hold perfectly stable as plummeting paraffin costs offset astronomical leek valuations.",
+        "byline": "By Martha Muddle, Domestic Finance Analyst",
+        "dateline": "MARKET SQUARE —",
+        "category": "Cost of Living",
+        "paragraphs": [
+          "The Central Biscuit Reserve announced with great pride that household inflation held exactly flat this month, bringing immense comfort to citizens who can now afford to heat their ovens for pennies but cannot afford anything to place inside them.",
+          "According to official figures, kerosene, lamp oil, and heavy bunker coal experienced unprecedented price deflation, while eggs, porridge oats, and salted butter reached parity with mined emeralds. Shoppers at Budget Barn were seen driving vast steam tractors around the car park simply because it was cheaper than buying a cabbage.",
+          "'The economic basket is in sublime equilibrium,' insisted Director Beam. 'A family that dines purely on diesel fuel while shivering in the dark is statistically five percent richer than they were in November.'"
+        ],
+        "pullQuote": "“We are burning kerosene by the barrel to keep our single, heavily guarded turnip warm.”",
+        "cartoonCaption": "Episode 2 — A shopper pushes a wheelbarrow of silver coins to pay for one carton of dairy milk while coal falls freely from the sky."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Explain to me how inflation is zero when a single turnip costs twelve sovereigns!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "BANG!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Because, Minister, coal oil is down forty percent! If you boil the turnip in cheap lamp fluid, your net outlay is neutral.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "CLICK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Lamp fluid soup? Have you gone mad?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The Treasury calls it 'Modern Flavor Optimization.' It has a brisk, kerosene finish.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "GULP!"
+        }
+      ]
+    },
+    "issue-009-strip3-the-infinite-docket": {
+      "id": "issue-009-strip3-the-infinite-docket",
+      "issueId": "issue-009",
+      "title": "HIGH BENCH ACCEPTS APPEAL NO. 9,414 CONCERNING A HAUGHTY COUGH",
+      "stageBanner": "TRIBUNAL OF PERMUTATIONS",
+      "propType": "phone",
+      "article": {
+        "deck": "Senior judges clear calendar to determine whether an alleged snicker across a crowded ballroom forty years ago can be settled with cash.",
+        "byline": "By Justin Quibble, Legal Antiquities Editor",
+        "dateline": "THE MARBLE DOCKET —",
+        "category": "Jurisprudence",
+        "paragraphs": [
+          "The High Tribunal of Last Resort has agreed to reopen the famously unending case of *Bumbleton v. Fopsbury*, centering on whether Lord Fopsbury's theatrical clearance of his throat during an 1982 cotillion irreparably diminished the commercial value of Lady Bumbleton's bonnet.",
+          "Lower courts have previously awarded forty thousand guineas, overturned the sum on a technicality involving teacup placement, reinstated half the damages in poultry futures, and referred the remaining question of emotional drafts to the Skyway Authority.",
+          "The Tiny Mouse Lawyer, appearing for both appellant and respondent to minimize procedural friction, argued that justice must not only be done, but must also be re-litigated until all original witnesses have turned to marble. The justices noddingly adjourned until autumn."
+        ],
+        "pullQuote": "“The law does not forget a slight; it merely compounds the interest on the paperwork.”",
+        "cartoonCaption": "Episode 3 — Five elderly judges in towering powdered wigs inspect an ancient, moth-eaten lace cravat through giant magnifying glasses."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is this trial still proceeding? The defendant passed away during the reign of Queen Clarissa!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "His great-grand-nephew's estate executor is very passionate about clearing the family's respiratory record.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "COUGH!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "And the cost of today's court session?",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Eighty-four barrels of butter. Luckily, coal oil is cheap enough to keep the courthouse warm.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CHING!",
+          "sfxTone": "ding"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-009-laugh-1",
+      "rubric": "Skyway Dispatches",
+      "category": "aviation",
+      "title": "Altitude Adjustments",
+      "setting": "Aboard Dirigible Flight 402 to Upper Snodgrass.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Ladies and gentlemen, we are entering an area of mild atmospheric disagreement."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Does that mean turbulence, Captain?"
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "It means the clouds have filed a jurisdictional grievance against our starboard propeller.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by O. Pendelton, Cloud Bureau"
+    },
+    {
+      "id": "issue-009-laugh-2",
+      "rubric": "Skyway Dispatches",
+      "category": "aviation",
+      "title": "Excess Baggage",
+      "setting": "At the Skyway Authority Weigh-In Gate.",
+      "dialogue": [
+        {
+          "speaker": "AGENT",
+          "line": "Sir, this blue five-gallon plastic bucket exceeds our cabin personal item dimensions by two centimeters."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "It's not luggage. It is my emotional support cylindrical sanctuary."
+        },
+        {
+          "speaker": "AGENT",
+          "line": "In that case, please ensure it has a window seat and refuses the roasted nuts.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by V. Cask, Terminal 3"
+    },
+    {
+      "id": "issue-009-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Agenda Overload",
+      "setting": "Sub-Basement 4, Bureau of Perpetual Reviews.",
+      "dialogue": [
+        {
+          "speaker": "SUPERVISOR",
+          "line": "I see you scheduled a meeting to discuss why we haven't resolved last week's meeting action items."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Yes, but I must cancel it due to a scheduling clash."
+        },
+        {
+          "speaker": "SUPERVISOR",
+          "line": "With what?"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "The pre-meeting to draft the apology memo for the rescheduled review.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Tallow, Docket Registry"
+    },
+    {
+      "id": "issue-009-laugh-4",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The New Line Item",
+      "setting": "Auditing Dept., Central Biscuit Reserve.",
+      "dialogue": [
+        {
+          "speaker": "AUDITOR",
+          "line": "Why does this expense report list six hundred pounds for 'ambient contemplation'?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "That was when the elevator was stuck between floors three and four."
+        },
+        {
+          "speaker": "AUDITOR",
+          "line": "Approved. Excellent use of statutory drift.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Miss Prim, Ledger Division"
+    },
+    {
+      "id": "issue-009-laugh-5",
+      "rubric": "Life in the Kingdom",
+      "category": "everyday",
+      "title": "Market Mathematics",
+      "setting": "Fancy Fresh Marketplace vegetable counter.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "How much for this bunch of wild mountain scallions?"
+        },
+        {
+          "speaker": "GROCER",
+          "line": "That will be nine gold sovereigns, Madam."
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "Nine sovereigns? But the fuel truck outside is dispensing kerosene for six farthings!"
+        },
+        {
+          "speaker": "GROCER",
+          "line": "Then I suggest you sauté your thoughts in kerosene and leave my luxury onions in peace.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Crump, Turnip Row"
+    },
+    {
+      "id": "issue-009-laugh-6",
+      "rubric": "Life in the Kingdom",
+      "category": "everyday",
+      "title": "Ghost Town Etiquette",
+      "setting": "A scenic overlook above Upper Crag.",
+      "dialogue": [
+        {
+          "speaker": "TOURIST",
+          "line": "Pardon me, Constable, why are all the front doors in this mountain hamlet wide open?"
+        },
+        {
+          "speaker": "CONSTABLE",
+          "line": "To let the silence circulate freely, sir."
+        },
+        {
+          "speaker": "TOURIST",
+          "line": "Aren't you worried about trespassers?"
+        },
+        {
+          "speaker": "CONSTABLE",
+          "line": "If anyone enters, they risk being elected parish treasurer by default, so nobody dares.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by E. Fogg, High Ridge"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Uninspected Hardware",
+      "headline": "A cobalt plastic vision beckons.",
+      "forecast": "You will be strongly tempted to purchase an industrial bucket you do not need simply to gaze upon its flawless rim. Resist the urge to fill it with unfiled memoranda.",
+      "luckyItem": "Reinforced wire bail handle",
+      "threatLevel": "Moderate (Hardware Fever)",
+      "avoid": "Over-explaining your tool storage solutions to polite neighbors"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Jam Surplus",
+      "headline": "Dairy products demand absolute collateral.",
+      "forecast": "Your butter consumption will outpace your sovereign reserves before lunchtime. Consider spreading cheap paraffin on your toast for purely fiscal reasons.",
+      "luckyItem": "Cold ceramic crock",
+      "threatLevel": "High (Margarine Substitution)",
+      "avoid": "Looking directly at the price tag on double-churned goods"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Dual Gavels",
+      "headline": "You will debate both sides of a revolving door.",
+      "forecast": "A deadlock in your domestic schedule will produce complete harmony as long as you refuse to choose between laundry and despair. Both can wait until fiscal 2027.",
+      "luckyItem": "Reversible sign reading 'OPEN/SHUT'",
+      "threatLevel": "Mild (Indecision Loops)",
+      "avoid": "Bipartisan discussions regarding tea temperature"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "Moon & Unswaddled Accounts",
+      "headline": "Birth certificates may carry handling fees.",
+      "forecast": "Someone will attempt to invoice you for breathing in their vicinity today. Keep your receipts close and your yawns thoroughly muffled.",
+      "luckyItem": "Pre-stamped waiver form",
+      "threatLevel": "Elevated (Ledger Creep)",
+      "avoid": "Hospitality professionals holding clipboards with ninety-day payment terms"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "Sun & Historic Appeals",
+      "headline": "A slight from 1993 resurfaces with compound interest.",
+      "forecast": "You will remember an aunt who failed to praise your tap-dancing routine forty years ago. Consult the tiny mouse lawyer before seeking formal restitution.",
+      "luckyItem": "Wig powder and quill pen",
+      "threatLevel": "Severe (Litigious Daydreams)",
+      "avoid": "Re-reading old salon guestbooks looking for insolence"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Lichen Inventories",
+      "headline": "The mountains are quiet, perhaps too quiet.",
+      "forecast": "You will dream of moving to a completely abandoned stone hamlet where nobody asks you to proofread the minutes. Unfortunately, the local goat is already chair of the audit committee.",
+      "luckyItem": "Wooden cottage latch",
+      "threatLevel": "Low (Daydreaming of Solitude)",
+      "avoid": "Volunteer census forms that ask about spiritual acreage"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Neutral Cloches",
+      "headline": "A delicate diplomatic pastry trade is indicated.",
+      "forecast": "Exchange baked goods across your office boundary with extreme caution. Ensure all scones are accounted for before signing the morning treaty.",
+      "luckyItem": "Tongs with felt-lined tips",
+      "threatLevel": "Moderate (Crumb Espionage)",
+      "avoid": "Unbuttered breakfast rolls crossing the demarcation rug"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Stifled Inquiries",
+      "headline": "Gridlock suits your mysterious countenance.",
+      "forecast": "When asked for an administrative decision today, stare ahead blankly until the requester assumes you have entered a higher statutory state. It will save thousands in stationery.",
+      "luckyItem": "Unsigned rubber stamp",
+      "threatLevel": "Negligible (Passive Resistance)",
+      "avoid": "Taking the steering wheel when both wheels are off the ground"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Cheap Kerosene",
+      "headline": "Your travel plans are inexpensive but pungent.",
+      "forecast": "You can journey three hundred leagues for fourpence, provided you are willing to smell like a Victorian coal-tender. Bring an umbrella for the soot showers.",
+      "luckyItem": "Brass lantern wick",
+      "threatLevel": "Medium (Oily Cuffs)",
+      "avoid": "Striking matches near your economic spreadsheets"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Grand Seals",
+      "headline": "A five-gallon utility vessel mirrors your soul.",
+      "forecast": "Durable, stackable, and slightly blue, your productivity will impress superiors even though you are completely empty inside. Celebrate with dry toast.",
+      "luckyItem": "Recycled plastic resin",
+      "threatLevel": "Low (Sturdy Stoicism)",
+      "avoid": "Decorating plain surfaces with frivolous stickers"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & The Skyway Toll",
+      "headline": "Atmospheric grievances cloud your afternoon.",
+      "forecast": "The weather bureau will attempt to levy a cloud-viewing surcharge while you wait for the omnibus. Keep your eyes firmly fixed on the gravel.",
+      "luckyItem": "Opaque spectacles",
+      "threatLevel": "Mild (Meteorological Levies)",
+      "avoid": "Pointing at cumulus formations without a viewing license"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Infinite Replays",
+      "headline": "Your best conversations of 2026 replay endlessly.",
+      "forecast": "You will revisit your top three witty retorts from February and conclude you should have emphasized the subjunctive mood. Let it go; the clerk has already retired.",
+      "luckyItem": "Brass phonograph needle",
+      "threatLevel": "High (Nostalgia Traps)",
+      "avoid": "Listening to archived radio interviews regarding discontinued biscuits"
+    }
+  ]
+}
