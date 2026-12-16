@@ -19,5 +19,12 @@
     "emailId": "em_7stxwremmx832rfv0nw7da6n4d",
     "subject": "🗞️ The Daily Absurd: Minister Grim Swears Solemnly to Remember Absolutely Nothing",
     "idempotencyKey": "daily-absurd-newsletter-issue-008"
+  },
+  "issue-009": {
+    "status": "sent",
+    "sentAt": "2026-12-16T21:31:13.823Z",
+    "emailId": "em_32q5wazwxy97cvcgw6ecnawpkm",
+    "subject": "🗞️ The Daily Absurd: THE SACRED BLUE PAIL: FIVE GALLONS OF PURE CIVIC HYSTERIA",
+    "idempotencyKey": "daily-absurd-newsletter-issue-009"
   }
 }
