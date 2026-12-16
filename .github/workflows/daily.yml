@@ -98,6 +98,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          # Set repository variable GEMINI_TEXT_MODEL=gemini-4-neon to opt into paid Neon.
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
 
       - name: Verify Vite production build
         if: steps.guard.outputs.proceed == 'true' && inputs.newsletter_only != true
