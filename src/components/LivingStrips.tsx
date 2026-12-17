@@ -3,7 +3,6 @@ import { ALL_ISSUES, ALL_SKETCH_SCRIPTS } from '../data/issueRegistry';
 import { getProceduralScene, shouldUseProceduralArt } from '../data/proceduralScenes';
 import type { ProceduralScene } from '../data/proceduralArt';
 import { IssueId, LivingStripItem, SketchId } from '../data/sketches';
-import { ButtonCrisisArtwork, DispatchCard } from './ButtonCrisisArtwork';
 import { ResilientImage, ResilientVideo } from './ResilientMedia';
 import { SceneBackdrop } from './SceneBackdrop';
 import { ShareButton } from './ShareButton';
@@ -272,7 +271,6 @@ function StripRow({
 
 export function LivingStrips({ activeIssueId, proceduralPreview = false, onOpenSketch }: LivingStripsProps) {
   const currentStrips = ALL_ISSUES[activeIssueId]?.livingStrips ?? [];
-  const originalIssue = ALL_ISSUES['issue-001'];
 
   return (
     <section className="mt-10" id="stories" aria-labelledby="living-strips-heading">
@@ -289,47 +287,6 @@ export function LivingStrips({ activeIssueId, proceduralPreview = false, onOpenS
         onOpenSketch={onOpenSketch}
       />
 
-      {activeIssueId !== 'issue-001' && originalIssue && (
-        <div className="mt-12" id="original-cast">
-          <div className="mb-4">
-            <h2 className="flex items-center gap-4 font-serif text-[24px] sm:text-[28px] font-black tracking-[-0.035em] uppercase mb-1 after:content-[''] after:h-[3px] after:bg-[#251a20] after:flex-1">
-              Original Cast · Minister Grim &amp; Director Beam
-            </h2>
-            <p className="font-sans text-xs text-[#5c4a40] m-0">
-              Our founding cartoon duo returns below with the original interactive red button &amp; classic strips.
-            </p>
-          </div>
-
-          {/* Live animated Original Main Cartoon alongside its 2 companion cards */}
-          <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1.25fr)_minmax(240px,0.95fr)] gap-[17px] mb-[17px]">
-            <ButtonCrisisArtwork
-              tag={originalIssue.coverTag}
-              caption={originalIssue.coverCaption}
-              badgeText="★ CLASSIC CAST ENCORE ★"
-              compact
-              onOpenSketch={onOpenSketch}
-            />
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 md:grid-rows-2 gap-[17px]">
-              {originalIssue.sidebarStories.map((card) => (
-                <DispatchCard
-                  key={card.id}
-                  card={card}
-                  compact
-                  className="min-h-[210px] md:min-h-[251px]"
-                  onOpenSketch={onOpenSketch}
-                />
-              ))}
-            </div>
-          </div>
-
-          <StripRow
-            strips={originalIssue.livingStrips}
-            useProcedural={shouldUseProceduralArt('issue-001', proceduralPreview)}
-            onOpenSketch={onOpenSketch}
-          />
-        </div>
-      )}
     </section>
   );
 }

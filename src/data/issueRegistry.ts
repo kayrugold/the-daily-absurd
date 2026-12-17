@@ -1,3 +1,5 @@
+import type { ComicStripIssue } from '../components/SimpleComicStrip';
+import { ADVICE_LETTERS, type AdviceLetter } from './adviceColumn';
 import { DAILY_LAUGHTER_SCRIPTS, DailyLaughterItem } from './dailyLaughter';
 import { HOROSCOPES, HoroscopeEntry } from './horoscopes';
 import { ISSUES as STATIC_ISSUES, IssueConfig, IssueId, SKETCH_SCRIPTS as STATIC_SKETCHES, SketchId, SketchScript } from './sketches';
@@ -6,6 +8,8 @@ export interface DynamicIssueBundle {
   schemaVersion: 1;
   issue: IssueConfig;
   sketches: Record<SketchId, SketchScript>;
+  dailyComic?: ComicStripIssue;
+  adviceLetters?: AdviceLetter[];
   dailyLaughter?: DailyLaughterItem[];
   horoscopes?: HoroscopeEntry[];
 }
@@ -32,6 +36,8 @@ const rawIssueModules = import.meta.glob('./issues/*.json', { eager: true });
 
 const dynamicIssues: Record<IssueId, IssueConfig> = {};
 const dynamicSketches: Record<SketchId, SketchScript> = {};
+const issueComics: Record<IssueId, ComicStripIssue> = {};
+const issueAdvice: Record<IssueId, AdviceLetter[]> = {};
 const issueDailyLaughter: Record<IssueId, DailyLaughterItem[]> = {};
 const issueHoroscopes: Record<IssueId, HoroscopeEntry[]> = {};
 
@@ -39,8 +45,10 @@ for (const mod of Object.values(rawIssueModules)) {
   const candidate = (mod as { default?: unknown })?.default ?? mod;
   if (!isValidDynamicBundle(candidate)) continue;
 
-  const { issue, sketches, dailyLaughter, horoscopes } = candidate;
+  const { issue, sketches, dailyLaughter, horoscopes, adviceLetters, dailyComic } = candidate;
   dynamicIssues[issue.id] = issue;
+  if (dailyComic?.panels?.length === 3) issueComics[issue.id] = dailyComic;
+  if (Array.isArray(adviceLetters) && adviceLetters.length > 0) issueAdvice[issue.id] = adviceLetters;
   for (const [sketchId, script] of Object.entries(sketches)) {
     dynamicSketches[sketchId] = script;
   }
@@ -86,4 +94,14 @@ export function getIssueDailyLaughter(issueId: IssueId): DailyLaughterItem[] {
 
 export function getIssueHoroscopes(issueId: IssueId): HoroscopeEntry[] {
   return issueHoroscopes[issueId] ?? HOROSCOPES;
+}
+
+export function getIssueAdvice(issueId: IssueId): AdviceLetter[] {
+  if (issueAdvice[issueId]) return issueAdvice[issueId];
+  const offset = (parseIssueNumber(issueId) - 1) % ADVICE_LETTERS.length;
+  return [...ADVICE_LETTERS.slice(offset), ...ADVICE_LETTERS.slice(0, offset)];
+}
+
+export function getIssueComic(issueId: IssueId): ComicStripIssue | undefined {
+  return issueComics[issueId];
 }

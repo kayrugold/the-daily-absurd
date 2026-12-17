@@ -24,6 +24,8 @@ import {
   ALL_SKETCH_SCRIPTS,
   LATEST_ISSUE_ID,
   ORDERED_ISSUE_IDS,
+  getIssueAdvice,
+  getIssueComic,
   getIssueDailyLaughter,
   getIssueHoroscopes,
 } from './data/issueRegistry';
@@ -288,10 +290,10 @@ export default function App() {
                   {isFirst && (
                     <>
                       {/* Satirical Advice Column: Letters to the Ministry */}
-                      <AdviceColumn />
+                      <AdviceColumn key={currentIssue.id} letters={getIssueAdvice(currentIssue.id)} />
 
                       {/* 3-Panel Comic Strip */}
-                      <SimpleComicStrip />
+                      <SimpleComicStrip key={currentIssue.id} issueNumber={Number(currentIssue.id.replace('issue-', ''))} dailyComic={getIssueComic(currentIssue.id)} />
 
                       {/* Readers Digest Dialogue Laughter */}
                       <DailyLaughter items={getIssueDailyLaughter(currentIssue.id)} />

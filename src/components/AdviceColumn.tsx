@@ -3,22 +3,22 @@ import { useState } from 'react';
 import { ADVICE_LETTERS, AdviceLetter, INSTANT_DECREES } from '../data/adviceColumn';
 import { playComicSfx } from '../utils/comicSfx';
 
-export function AdviceColumn() {
+export function AdviceColumn({ letters = ADVICE_LETTERS }: { letters?: AdviceLetter[] }) {
   const [activeIdx, setActiveIdx] = useState(0);
   const [isPetitionOpen, setIsPetitionOpen] = useState(false);
   const [userQuestion, setUserQuestion] = useState('');
   const [submittedDecree, setSubmittedDecree] = useState<string | null>(null);
 
-  const activeLetter: AdviceLetter = ADVICE_LETTERS[activeIdx] ?? ADVICE_LETTERS[0];
+  const activeLetter: AdviceLetter = letters[activeIdx] ?? letters[0];
 
   const handleNext = () => {
     playComicSfx('ding');
-    setActiveIdx((prev) => (prev + 1) % ADVICE_LETTERS.length);
+    setActiveIdx((prev) => (prev + 1) % letters.length);
   };
 
   const handlePrev = () => {
     playComicSfx('ding');
-    setActiveIdx((prev) => (prev - 1 + ADVICE_LETTERS.length) % ADVICE_LETTERS.length);
+    setActiveIdx((prev) => (prev - 1 + letters.length) % letters.length);
   };
 
   const handlePetitionSubmit = (e: React.FormEvent) => {
@@ -63,9 +63,9 @@ export function AdviceColumn() {
           </p>
         </div>
 
-        <div className="flex items-center gap-2 self-stretch sm:self-auto justify-between sm:justify-end shrink-0">
+        <div className="flex flex-wrap items-center gap-2 self-stretch sm:self-auto justify-between sm:justify-end min-w-0">
           <div className="font-sans text-[11px] font-bold text-[#493d37] pr-1">
-            Dispatch {activeIdx + 1} of {ADVICE_LETTERS.length}
+            Dispatch {activeIdx + 1} of {letters.length}
           </div>
           <div className="flex items-center gap-1.5">
             <button
@@ -92,7 +92,7 @@ export function AdviceColumn() {
               setIsPetitionOpen(true);
               setSubmittedDecree(null);
             }}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#bf302e] text-[#fff8e6] hover:bg-[#251a20] border-2 border-[#251a20] font-sans text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_#24131c] transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#bf302e] text-[#fff8e6] hover:bg-[#251a20] border-2 border-[#251a20] font-sans text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_#24131c] transition-colors max-w-full whitespace-normal"
           >
             <Feather className="w-3.5 h-3.5" aria-hidden="true" />
             Petition the Bureau

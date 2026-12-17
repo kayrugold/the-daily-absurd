@@ -1,4 +1,4 @@
-import { Film, Maximize2, Play, Sparkles, Volume2, VolumeX } from 'lucide-react';
+import { Film, Maximize2, Play, Sparkles, Volume2, VolumeX, Radar, Briefcase, Phone, Plane, StickyNote, Tv, CircleDot, ToggleLeft, Clipboard, Vote, Cake, Users } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { IssueConfig, SketchScript } from '../data/sketches';
 import { getProceduralScene, shouldUseProceduralArt } from '../data/proceduralScenes';
@@ -33,6 +33,7 @@ export function LivingEditorialCartoon({
     !hasVideo && !hasImage && shouldUseProceduralArt(issue.id, proceduralPreview)
       ? getProceduralScene(script.id)
       : null;
+  const PropIcon = ({ radar: Radar, suitcase: Briefcase, phone: Phone, airplane: Plane, postit: StickyNote, 'tv-globe': Tv, button: CircleDot, switch: ToggleLeft, clipboard: Clipboard, ballot: Vote, cake: Cake, committee: Users } as Record<string, typeof Clipboard>)[script.propType ?? 'clipboard'] ?? Clipboard;
   const palette = scene?.palette;
   const grimPose = scene?.grimPose ?? 'upright';
   const beamPose = scene?.beamPose ?? 'upright';
@@ -237,10 +238,10 @@ export function LivingEditorialCartoon({
                   className="w-14 sm:w-20 max-w-full aspect-square rounded-full border-3 sm:border-4 border-[#251a20] flex items-center justify-center shadow-[3px_3px_0_#24131c] animate-bounce"
                   style={{ backgroundColor: palette?.accent ?? '#f6ba36' }}
                 >
-                  <Sparkles className="w-7 sm:w-10 h-7 sm:h-10" style={{ color: palette?.ink ?? '#bf302e' }} />
+                  <PropIcon className="w-7 sm:w-10 h-7 sm:h-10" style={{ color: palette?.ink ?? '#bf302e' }} />
                 </div>
                 <div
-                  className="font-sans text-[9px] sm:text-[11px] font-black uppercase tracking-normal sm:tracking-widest text-[#fff8e6] px-1 sm:px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] max-w-full text-center whitespace-normal break-words"
+                  className="font-sans text-[clamp(7px,2vw,11px)] font-black uppercase tracking-normal text-[#fff8e6] px-1 sm:px-2.5 py-0.5 mt-2 border border-[#251a20] shadow-[2px_2px_0_#000] max-w-full text-center whitespace-normal break-words"
                   style={{ backgroundColor: palette?.accentAlt ?? '#bf302e' }}
                 >
                   {scene?.propLabel ?? script.propType?.toUpperCase() ?? 'EVIDENCE'}
