@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-010",
+    "editionDate": "2026-12-17",
+    "shortLabel": "Issue 010 · MIGRATION AND BISCUITS",
+    "issueBadge": "Issue No. 010 · December 17, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CIVIL EXODUS",
+    "coverTag": "Civics · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to bribe young villagers with single-origin jam while they pack their suitcases for greener pastures.",
+    "coverSketchId": "issue-010-cover-villagers-flee-south",
+    "tickerHeadlines": [
+      "INTEREST RATES STUCK AT FOUR PERCENT IN DRAMATIC TOSS OF A SLANTED COIN",
+      "CENTRAL BISCUIT RESERVE RESCUES BUDGET BARN WITH EMERGENCY CRUMB INFUSION",
+      "TICK-TOCK SOCIAL CLOCK FINED TWO BILLION MARKS FOR EXCESSIVE CHIRPING"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-010-side1-budget-barn-rescue",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "RETAIL RESCUE",
+        "title": "Bargain Emporium Saved by Heroic Cartload of Sticky Ribbons",
+        "summary": "Budget Barn Supermarket saves ten thousand jobs with a last-minute shipment of discounted adhesive tape.",
+        "ctaLabel": "Inspect the deal"
+      },
+      {
+        "id": "issue-010-side2-social-clock-fine",
+        "theme": "gold",
+        "eyebrow": "DIGITAL DETOX",
+        "title": "Virtual Tapestry App Fined Two Billion Marks for Excessive Finger-Swiping",
+        "summary": "Social video app hit with massive fine for making its short clips entirely too mesmerizing.",
+        "ctaLabel": "Read the fine"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-010-strip1-cloud-navigation",
+        "episode": "Episode 01",
+        "category": "Aviation",
+        "title": "Pilots Advised to Avoid Cumulus Piles Resembling Angry Badgers",
+        "summary": "Skyway Authority grapples with confusing cloud formations.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-010-strip2-the-missing-stapler",
+        "episode": "Episode 02",
+        "category": "Workplace",
+        "title": "Bureaucratic Emergency Declared Over Disappeared Office Hardware",
+        "summary": "The Bureau of Perpetual Reviews loses its favorite red stapler.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-010-strip3-philosophical-sheep",
+        "episode": "Episode 03",
+        "category": "Everyday",
+        "title": "Traffic Halted as Woolly Thinkers Ponder the Meaning of Green Lights",
+        "summary": "Morning commute disrupted by wandering flock of philosophical sheep.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-010-cover-villagers-flee-south": {
+      "id": "issue-010-cover-villagers-flee-south",
+      "issueId": "issue-010",
+      "title": "Seventeen Hamlets Report Fewer Hats as Citizens Pack for Neighboring Shires",
+      "stageBanner": "DEPARTMENT OF DEMOGRAPHIC DRIFT",
+      "propType": "suitcase",
+      "article": {
+        "deck": "Local authorities in the sunny southern peninsula offer three copper coins per month to anyone willing to unpack their bags.",
+        "byline": "By Barnaby P. Quirk, Chief Demographic Snoop",
+        "dateline": "PROVINCIA DI LIMONE —",
+        "category": "Civics & Movement",
+        "paragraphs": [
+          "In a frantic bid to stop the youth from trading their olive groves for damp urban skyscrapers, regional councils have launched a lavish stipend scheme. Any citizen under the age of ninety who promises to stay put and wave cheerfully at tourists will receive a monthly voucher for gelato and postage stamps.",
+          "Critics from the Bureau of Perpetual Reviews note that seventeen northern shires have simultaneously reported a sudden shortage of footsteps on cobblestone streets. Experts suggest that carrier pigeons are now outnumbering toddlers in multiple municipal districts, causing mild alarm among local bakeries.",
+          "Meanwhile, the tiny mouse lawyer in a three-piece suit has filed a class-action petition on behalf of local lizards who claim the vacant houses belong to them by right of squatting and tail-wagging. Negotiations are currently stalled over cheese tariffs."
+        ],
+        "pullQuote": "“We offered them free parsley and an extra nap hour, yet they still booked seats on the midnight zeppelin.”",
+        "cartoonCaption": "Editorial Cartoon — A confused mayor handing out pocket watches to departing youth."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Where are they all going with those enormous leather trunks?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They heard the neighboring province has slightly softer moss on the riverbanks, sir.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Draft a royal decree outlawing horizontal travel immediately!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Already done, Minister. We replaced all the roads with decorative trampolines.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-010-spread-the-great-interest-rate-wobble": {
+      "id": "issue-010-spread-the-great-interest-rate-wobble",
+      "issueId": "issue-010",
+      "title": "Central Bank Holds Cost of Borrowing at Four Percent After Dramatic Coin Toss",
+      "stageBanner": "CENTRAL BISCUIT RESERVE",
+      "propType": "ballot",
+      "article": {
+        "deck": "Financial markets hold their breath as economists debate whether to raise borrowing costs in February or simply take a very long nap.",
+        "byline": "By Barnaby P. Quirk, Senior Ledger Inspector",
+        "dateline": "MONETARIA —",
+        "category": "Economy",
+        "paragraphs": [
+          "In a knife-edge decision that required three different pocket watches and a very serious-looking abacus, the monetary committee voted to keep interest rates locked firmly at four percent. Committee members spent four hours arguing over whether a February hike would cause the national currency to sprout wings and fly away.",
+          "While homeowners breathed a collective sigh of relief, shopkeepers at the Fancy Fresh Marketplace reported minor panic buying of canned sardines and luxury teacups. Economists warned that if inflation so much as sneezes, borrowing costs could be subjected to severe tickling.",
+          "The tiny mouse lawyer submitted a brief arguing that four percent is an uncomfortably even number and suggested shifting everything to three point nine nine nine percent for aesthetic balance."
+        ],
+        "pullQuote": "“When in doubt, flip a slightly dented copper coin and blame the weather vane.”",
+        "cartoonCaption": "Editorial Cartoon — Bankers staring intently at a spinning sixpence on a mahogany desk."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is the coin still spinning on heads or tails?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPIN!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It has wedged itself vertically in the floorboards, sir. Indeccision reigns supreme.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "THUD!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Brilliant. Announce that February holds boundless mystery.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-010-side1-budget-barn-rescue": {
+      "id": "issue-010-side1-budget-barn-rescue",
+      "issueId": "issue-010",
+      "title": "Bargain Emporium Saved by Heroic Cartload of Sticky Ribbons",
+      "stageBanner": "BUDGET BARN WAREHOUSE",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Ten thousand cashiers cheer as emergency merger keeps discount aisles stocked with off-brand biscuits.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "BARGAIN TOWN —",
+        "category": "Commerce",
+        "paragraphs": [
+          "Shelves that once stood empty are now groaning under the weight of three-for-one plastic buckets.",
+          "Workers celebrated by wearing their paper hats at a jaunty forty-five-degree angle.",
+          "The tiny mouse lawyer negotiated a severance package consisting entirely of cheese-flavored crisps."
+        ],
+        "pullQuote": "“Nothing heals corporate balance sheets quite like adhesive tape and optimism.”",
+        "cartoonCaption": "Store managers hugging a pallet of discounted sponges."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We secured the discount aisles just in the nick of time!",
+          "grimMood": "relieved",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did anyone remember to order the bargain-bin custard?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-010-side2-social-clock-fine": {
+      "id": "issue-010-side2-social-clock-fine",
+      "issueId": "issue-010",
+      "title": "Virtual Tapestry App Fined Two Billion Marks for Excessive Finger-Swiping",
+      "stageBanner": "REGULATORY TRIBUNAL",
+      "propType": "phone",
+      "article": {
+        "deck": "Regulators demand the removal of addictive features such as dancing hamsters and infinite scroll traps.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CYBERVILLE —",
+        "category": "Technology",
+        "paragraphs": [
+          "Citizens found themselves trapped in recursive loops of cat videos lasting up to fourteen consecutive hours.",
+          "The Department of Common Sense has ordered all screens to display a stern parental scowl every three minutes.",
+          "The tiny mouse lawyer represents the hamsters, demanding full royalties for their viral dance moves."
+        ],
+        "pullQuote": "“One does not simply scroll past a cat wearing a miniature top hat.”",
+        "cartoonCaption": "Smartphones locked behind tiny wooden jail cells."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My thumb has been scrolling through accordion tutorials for three days straight!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Just drop the device into a bucket of custard, sir. It breaks the spell.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-010-strip1-cloud-navigation": {
+      "id": "issue-010-strip1-cloud-navigation",
+      "issueId": "issue-010",
+      "title": "Pilots Advised to Avoid Cumulus Piles Resembling Angry Badgers",
+      "stageBanner": "SKYWAY CONTROL",
+      "propType": "airplane",
+      "article": {
+        "deck": "Air traffic controllers issue warnings over suspicious meteorological fauna.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CLOUD NINE —",
+        "category": "Aviation",
+        "paragraphs": [
+          "A heavy fog of bureaucratic confusion rolled over the main runway this morning.",
+          "Planes were instructed to circle gently until the weather forms agreed to cooperate.",
+          "Passengers were served lukewarm tea and historical pamphlets."
+        ],
+        "pullQuote": "“Always yield to oncoming zeppelins.”",
+        "cartoonCaption": "Pilot squinting at a cloud shaped like a teapot."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Flight Four is circling the wrong cumulus cloud again.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-010-strip2-the-missing-stapler": {
+      "id": "issue-010-strip2-the-missing-stapler",
+      "issueId": "issue-010",
+      "title": "Bureaucratic Emergency Declared Over Disappeared Office Hardware",
+      "stageBanner": "ROOM 404",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Senior analysts search every desk drawer for the elusive red stapler of authority.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "HEADQUARTERS —",
+        "category": "Work",
+        "paragraphs": [
+          "Work ground to a complete halt as all memos remained unclipped.",
+          "Suspicion immediately fell upon the tiny mouse lawyer.",
+          "An emergency committee was formed to draft a report on the missing implement."
+        ],
+        "pullQuote": "“Without the red stapler, civilization as we staple it is doomed.”",
+        "cartoonCaption": "Inspectors shining a flashlight under a filing cabinet."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Have we searched inside the biscuit tin?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-010-strip3-philosophical-sheep": {
+      "id": "issue-010-strip3-philosophical-sheep",
+      "issueId": "issue-010",
+      "title": "Traffic Halted as Woolly Thinkers Ponder the Meaning of Green Lights",
+      "stageBanner": "MAIN STREET",
+      "propType": "button",
+      "article": {
+        "deck": "Commuters forced to contemplate existence while waiting for flock to reach consensus.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CROSSROADS —",
+        "category": "Everyday",
+        "paragraphs": [
+          "The leading ram refused to cross until he understood the theoretical basis of asphalt.",
+          "Drivers used the delay to practice their accordion scales.",
+          "Police offered tufts of clover as a gentle bribe."
+        ],
+        "pullQuote": "“To graze or not to graze, that is the intersectional question.”",
+        "cartoonCaption": "Sheep blocking a tram while reading a leather-bound journal."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They are staging a sit-in across the trolley tracks.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-010-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Can we circle back to our previous circular discussion?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Only if we first schedule a pre-meeting to prep for the recap."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Splendid. Let's pencil it in for the year 2045.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-010-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Promotion",
+      "setting": "The Bureau of Perpetual Reviews.",
+      "dialogue": [
+        {
+          "speaker": "DIRECTOR",
+          "line": "We are promoting you to Senior Staple Inspector."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Does this come with a window or just a better magnifying glass?"
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "A picture of a window taped inside your locker.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Higgins, Bath"
+    },
+    {
+      "id": "issue-010-laugh-3",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "Turbulence Management",
+      "setting": "Cockpit of Skyway Flight 104.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "We are experiencing slight turbulence due to passing thoughts."
+        },
+        {
+          "speaker": "COPILOT",
+          "line": "Should I fasten my seatbelt or pour another cup of tea?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Pour the tea, but hold the saucer at a forty-five-degree angle.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Cloud, Bristol"
+    },
+    {
+      "id": "issue-010-laugh-4",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "Luggage Labyrinth",
+      "setting": "Terminal Four Baggage Claim.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "My suitcase has been circling this carousel since Tuesday."
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "Ah, yes, it has achieved permanent diplomatic immunity."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Can I at least pay rent to live inside it?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Pilot, Oxford"
+    },
+    {
+      "id": "issue-010-laugh-5",
+      "rubric": "Streetwise Smiles",
+      "category": "everyday",
+      "title": "The Marketplace Stroll",
+      "setting": "Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "VENDOR",
+          "line": "Try our organic, locally sourced philosophical apples!"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "Do they answer existential questions when bitten?"
+        },
+        {
+          "speaker": "VENDOR",
+          "line": "They mostly just bruise with profound melancholy.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Mouse, London"
+    },
+    {
+      "id": "issue-010-laugh-6",
+      "rubric": "Streetwise Smiles",
+      "category": "everyday",
+      "title": "Queue Etiquette",
+      "setting": "Post Office Window Three.",
+      "dialogue": [
+        {
+          "speaker": "CITIZEN",
+          "line": "Excuse me, is this the queue for complaining about queues?"
+        },
+        {
+          "speaker": "PATRON",
+          "line": "No, that queue is two doors down and much more orderly."
+        },
+        {
+          "speaker": "CITIZEN",
+          "line": "Marvellous, I shall go join both simultaneously.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by A. Paws, York"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "Charge Forth Into Walls of Red Tape",
+      "forecast": "Your boundless enthusiasm will successfully knock over a filing cabinet. Expect minor paper cuts of destiny.",
+      "luckyItem": "A shiny brass thimble",
+      "threatLevel": "Moderate (Staple Jam)",
+      "avoid": "Sudden urges to reorganize alphabet."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Biscuits",
+      "headline": "Stand Firm Like a Stubborn Ox in a Bakery",
+      "forecast": "You will achieve great peace of mind by refusing to move your favorite armchair an inch to the left.",
+      "luckyItem": "A warm butter tart",
+      "threatLevel": "Mild (Couch Cushion Sink)",
+      "avoid": "Fast-moving zeppelins."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Confused Pigeons",
+      "headline": "Talk Both Sides Out of a Paper Bag",
+      "forecast": "Your dual nature will help you argue with yourself and win. Both personalities agree tea is necessary.",
+      "luckyItem": "Two-headed coin",
+      "threatLevel": "High (Chatterbox Echo)",
+      "avoid": "Single-track thinking."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Damp Umbrellas",
+      "headline": "Retreat Safely Inside Your Shell of Cozy Blankets",
+      "forecast": "Emotional tides run high near the biscuit tin. Protect your shortbread from ravenous colleagues.",
+      "luckyItem": "A knitted tea cozy",
+      "threatLevel": "Low (Dripping Tap)",
+      "avoid": "Unannounced visitors."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Brass Trumpets",
+      "headline": "Roar Softly While Wearing an Imaginary Crown",
+      "forecast": "The spotlight finds you right when you are holding a plate of scones. Bask in the buttery glow.",
+      "luckyItem": "Pocket-sized scepter",
+      "threatLevel": "Moderate (Ego Inflation)",
+      "avoid": "Subtle humility."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Color-Coded Folders",
+      "headline": "Sort Your Socks by Philosophical Depth",
+      "forecast": "Perfection is within reach, provided you own enough paperclips. A misplaced decimal point causes mild giggles.",
+      "luckyItem": "An extra-sharp pencil",
+      "threatLevel": "Mild (Misplaced Eraser)",
+      "avoid": "Messy desks."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Teetering Scales",
+      "headline": "Weigh Every Choice Until Tea Time",
+      "forecast": "Balance is everything today, especially when carrying three cups of hot tea across a bumpy rug.",
+      "luckyItem": "A pocket balance scale",
+      "threatLevel": "Low (Wobbly Table Leg)",
+      "avoid": "Decisive commitments."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Mysterious Whispers",
+      "headline": "Uncover the Secret Origin of the Missing Teaspoons",
+      "forecast": "Your detective instincts will lead you straight to the staff room sink. The truth is quite murky.",
+      "luckyItem": "A trench coat for mice",
+      "threatLevel": "High (Suspicious Clatter)",
+      "avoid": "Bright lights."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Wandering Compass",
+      "headline": "Gallop Toward the Nearest Horizon with Snacks",
+      "forecast": "Wanderlust strikes, even if it is just a walk to the corner postbox. Pack an extra jam sandwich.",
+      "luckyItem": "A dented canteen",
+      "threatLevel": "Moderate (Wrong Train)",
+      "avoid": "Stationary habits."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Heavy Ledgers",
+      "headline": "Build Empires Out of Paperwork and Persistence",
+      "forecast": "Your sheer determination will impress the Bureau of Perpetual Reviews. Expect a gold star sticker.",
+      "luckyItem": "A leather briefcase",
+      "threatLevel": "Low (Ink Smudge)",
+      "avoid": "Spontaneous fun."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Eccentric Ideas",
+      "headline": "Invent a Wheel That Rolls Upwards",
+      "forecast": "Your quirky genius baffles the committee. Someone will offer you a biscuit just to stay quiet.",
+      "luckyItem": "A pair of wire spectacles",
+      "threatLevel": "Moderate (Brain Short-Circuit)",
+      "avoid": "Conventional wisdom."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Dreamy Fog",
+      "headline": "Swim Upstream in a Sea of Metaphors",
+      "forecast": "Daydreams provide excellent shelter from afternoon meetings. Bring an imaginary fishing rod.",
+      "luckyItem": "A glass of sparkling pond water",
+      "threatLevel": "Low (Daydream Drift)",
+      "avoid": "Sudden loud noises."
+    }
+  ]
+}
