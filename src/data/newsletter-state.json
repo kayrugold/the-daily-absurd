@@ -26,5 +26,12 @@
     "emailId": "em_32q5wazwxy97cvcgw6ecnawpkm",
     "subject": "🗞️ The Daily Absurd: THE SACRED BLUE PAIL: FIVE GALLONS OF PURE CIVIC HYSTERIA",
     "idempotencyKey": "daily-absurd-newsletter-issue-009"
+  },
+  "issue-010": {
+    "status": "sent",
+    "sentAt": "2026-12-17T18:17:05.795Z",
+    "emailId": "em_06w4mhy7tp92qa89jnkzat8v6t",
+    "subject": "🗞️ The Daily Absurd: Seventeen Hamlets Report Fewer Hats as Citizens Pack for Neighboring Shires",
+    "idempotencyKey": "daily-absurd-newsletter-issue-010"
   }
 }
