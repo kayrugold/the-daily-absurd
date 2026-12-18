@@ -33,5 +33,12 @@
     "emailId": "em_06w4mhy7tp92qa89jnkzat8v6t",
     "subject": "🗞️ The Daily Absurd: Seventeen Hamlets Report Fewer Hats as Citizens Pack for Neighboring Shires",
     "idempotencyKey": "daily-absurd-newsletter-issue-010"
+  },
+  "issue-011": {
+    "status": "sent",
+    "sentAt": "2026-12-18T17:59:59.088Z",
+    "emailId": "em_15ga0jyagg8t2bjs1q8cy6pmt4",
+    "subject": "🗞️ The Daily Absurd: SKYWAY ROLLS OUT STEAM-POWERED 'THINKING BRICK' TO DIRECT CLOUD TRAFFIC",
+    "idempotencyKey": "daily-absurd-newsletter-issue-011"
   }
 }
