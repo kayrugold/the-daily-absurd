@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-011",
+    "editionDate": "2026-12-18",
+    "shortLabel": "Issue 011 · GRAIN & GEARS",
+    "issueBadge": "Issue No. 011 · December 18, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / SKYWAY HYSTERIA",
+    "coverTag": "Aviation & Bureaucracy · Daily Ink Edition",
+    "coverCaption": "Minister Grim installs an electro-mechanical 'Thinking Abacus' to route cloud traffic, while Director Beam frantically looks for the emergency brake behind an oil radiator.",
+    "coverSketchId": "issue-011-cover-skyway-whistleblower-flight-brain",
+    "tickerHeadlines": [
+      "SKYWAY COMMISSION AUTOMATES AIR NAVIGATION WITH CLOCKWORK THINKING DEVICE",
+      "GRAND VELOCIPEDE PURSUIT VI DISK QUEUE EXTENDS INTO NEXT PARISH",
+      "PARLIAMENT MANDATES FIFTEEN PERCENT ROASTED CORN OIL IN ALL OMNIBUS BOILERS",
+      "TINY MOUSE LAWYER FILES EMERGENCY INJUNCTION AGAINST POCKETLESS TROUSERS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-011-side1-black-turtleneck-appeals-vapor-verdict",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "TRIBUNAL SQUABBLES",
+        "title": "DISGRACED VAPOR-DROP MAGNATE DEMANDS RETRIAL OVER 'CONCEALED HYPOTHETICALS'",
+        "summary": "Disgraced vial-maker appeals grand swindle conviction, insisting magistrates hid crucial imaginary data.",
+        "ctaLabel": "Inspect the Docket"
+      },
+      {
+        "id": "issue-011-side2-secret-ledger-squabble-parliament",
+        "theme": "gold",
+        "eyebrow": "ARCHIVAL SECRETS",
+        "title": "SOLONS WAGE INK-ROLLER WAR OVER ARCHIVAL PARLOUR GUESTBOOKS",
+        "summary": "Members of Parliament brawl with thick felt markers over the release of the dreaded Sealed Salon Registers.",
+        "ctaLabel": "Examine Ledger"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-011-strip1-papier-mache-masonry-conspiracy",
+        "episode": "Episode 01",
+        "category": "Civic Works",
+        "title": "BUILDERS CHARGED GOLD GUILDERS FOR HOLLOW PAPIER-MÂCHÉ ASYLUM WALLS",
+        "summary": "Building syndicate exposed for billing marble rates on hospital wards constructed of painted corrugated cartons.",
+        "ctaLabel": "Tap for Blueprint",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-011-strip2-grand-velocipede-frenzy-strikes",
+        "episode": "Episode 02",
+        "category": "Popular Follies",
+        "title": "FOUR-MILE QUEUE WRAPS CIVIC SQUARE AS 'VELOCIPEDE PURSUIT' HITS SHELVES",
+        "summary": "Citizens camp out across frozen sidewalks for four miles awaiting shipment of Grand Velocipede Pursuit VI.",
+        "ctaLabel": "Inspect Cartridge",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-011-strip3-inquiry-declares-more-gongs-useless",
+        "episode": "Episode 03",
+        "category": "State Inquiries",
+        "title": "ROYAL INQUIRY FINDS ELEVEN EXTRA BRASS GONGS INCAPABLE OF PREVENTING CHAOS",
+        "summary": "Special Commission discovers that no amount of additional brass gongs could prevent citizens from behaving foolishly.",
+        "ctaLabel": "Audit the Findings",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-011-cover-skyway-whistleblower-flight-brain": {
+      "id": "issue-011-cover-skyway-whistleblower-flight-brain",
+      "issueId": "issue-011",
+      "title": "SKYWAY ROLLS OUT STEAM-POWERED 'THINKING BRICK' TO DIRECT CLOUD TRAFFIC",
+      "stageBanner": "TERMINAL SEVEN FLIGHT TOWER",
+      "propType": "radar",
+      "article": {
+        "deck": "Inspectors warn that replacing veteran flight controllers with a humming brass kettle may cause mid-air conversational overlaps.",
+        "byline": "By Barnaby P. Quirk, Chief Cloud Correspondent",
+        "dateline": "NEW PUDDLETON —",
+        "category": "Skyway Inquiries",
+        "paragraphs": [
+          "Panic erupted across the municipal dirigible masts this morning after a senior mechanical inspector revealed that the Skyway Authority had quietly outsourced the kingdom’s entire landing grid to an experimental brass apparatus known as the 'Electro-Cognitive Logic Kettle.' The contraption, designed to replace thirty-two tea-drinking watch officers, currently directs inbound mail-copters by ringing a tiny bicycle bell.",
+          "According to whistleblowers inside the tower, the device recently mistook a flock of migrating Canadian geese for a formation of unregistered zeppelins, commanding the birds to circle Sector Nine until they produced valid landing permits. When flight coordinators attempted to pull the master power lever, they discovered it had been glued down to prevent 'human interference with progress.'",
+          "Minister Grim defended the hurried rollout before the Department of Common Sense, insisting that artificial reasoning is ninety percent cheaper than buttered scones. 'The machine has only suffered two philosophical crises today,' Grim noted, 'both of which were solved by kicking the condenser coil with an authorized government boot.'"
+        ],
+        "pullQuote": "“The device commanded thirty geese to file flight plans in triplicate.”",
+        "cartoonCaption": "Minister Grim assures the public that the smoking abacus knows precisely where the horizon went."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The Logic Kettle has reduced air traffic delays by forty percent! Admittedly, by routing seventy cargo kites through an active thunderhead, but the paperwork was immaculate!",
+          "grimMood": "smug",
+          "beamMood": "panicked",
+          "sfx": "CLATTER!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Grim, the contraption just informed the Royal Air Mail that altitude is a social construct and refused to clear the runway until someone recited a limerick!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "PING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Progress requires rhyme, Beam! Simply hum something in anapestic meter into the boiler pipe and take your seat.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I am grounding every balloon until this thinking toaster learns the difference between a cumulus cloud and a church steeple!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "WHISTLE!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-011-spread-corn-syrup-octane-compromise": {
+      "id": "issue-011-spread-corn-syrup-octane-compromise",
+      "issueId": "issue-011",
+      "title": "PARLIAMENT MANDATES 15% CORN MASH IN ALL MOTORCARS TO SAVE PUMPKIN HARVEST",
+      "stageBanner": "THE CENTRAL PUMPING STATION",
+      "propType": "button",
+      "article": {
+        "deck": "Omnibus engines will now run year-round on high-fructose porridge, producing exhaust that smells delightfully like County Fair flapjacks.",
+        "byline": "By Penelope Gristle, Agricultural Agronomist",
+        "dateline": "GREATER COBSTOWN —",
+        "category": "Rural Commerce",
+        "paragraphs": [
+          "In a sweeping compromise between the League of Silo Keepers and the Horseless Carriage Syndicate, legislators have formally authorized 'E-15 Porridge Blend' for year-round combustion in municipal engines. While the measure aims to depress fuel tarrifs by four pence per hogshead, early trials suggest carburetors must now be scraped clean with a butter knife after every twelve furlongs.",
+          "Under the same omnibus agricultural treaty, anticipated reductions to the Central Biscuit Reserve have been deferred for two entire solar cycles. This ensures that citizens who rely on emergency shortbread rations will continue to receive their weekly tin, provided they swear an affidavit confirming their pantry possesses no unauthorized strawberry jam.",
+          "Critics warn that corn-powered transport produces an intoxicating vapor of kettle corn that causes pedestrians to chase omnibus exhaust pipes with empty paper bags. The Board of Public Decency has cautioned motor-cab drivers against idling near schoolyards, lest children demand maple syrup directly from the tailpipes."
+        ],
+        "pullQuote": "“Our carriages may stall on steep grades, but the boulevard smells like breakfast.”",
+        "cartoonCaption": "Director Beam tests the viscosity of seventy barrels of legislative sweet-grain sludge."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Look upon our golden triumph, Grim! We poured twenty tons of polenta into the tramway fuel reservoir, and the carriages are gliding like greased lightning!",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "GLUG!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Gliding? Beam, the Number Four tram stopped at the square and spontaneously baked an eleven-foot cornbread loaf across the tracks!",
+          "grimMood": "panicked",
+          "beamMood": "shocked",
+          "sfx": "CRACKLE!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Which was distributed to hungry commuters at zero cost to the Treasury! It is a transportation policy and a luncheon program combined!",
+          "grimMood": "relieved",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The crows have organized a blockade around the engine shed, Beam. They are demanding a five-cent toll in salted butter.",
+          "grimMood": "deadpan",
+          "beamMood": "panicked",
+          "sfx": "CAW!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-011-side1-black-turtleneck-appeals-vapor-verdict": {
+      "id": "issue-011-side1-black-turtleneck-appeals-vapor-verdict",
+      "issueId": "issue-011",
+      "title": "DISGRACED VAPOR-DROP MAGNATE DEMANDS RETRIAL OVER 'CONCEALED HYPOTHETICALS'",
+      "stageBanner": "COURT OF QUEEN’S BENCH",
+      "propType": "postit",
+      "article": {
+        "deck": "Counsel asserts that if the jury had inspected the machine's inner spirit rather than its empty gears, no crime would exist.",
+        "byline": "By Thaddeus Quill, Senior Court Scribe",
+        "dateline": "OLD BAILEY BENCH —",
+        "category": "Judicial Shenanigans",
+        "paragraphs": [
+          "Lawyers for the infamous black-turtleneck alchemist who raised forty million sovereigns on the promise of diagnosing eighty plagues from a single droplet of thumb-sweat have filed an emergency appeal. They allege that key evidence—specifically, thirty notebooks full of very inspiring decorative diagrams—was maliciously hidden in an unlocked credenza during her trial.",
+          "The Crown Prosecutor noted that the contraption in question was merely a sewing machine motor glued to a brass tea-strainer that made loud humming noises while an orderly stamped 'HEALTHY' on every third parchment. The defense maintained that the machine functioned on quantum enthusiasm, which cannot be observed in the presence of unsmiling accountants.",
+          "The presiding magistrate reserved judgment until Tuesday, noting he must first consult his pocket watch to determine whether time itself is currently admissible as physical evidence."
+        ],
+        "pullQuote": "“The device was entirely operational on Tuesdays that did not exist.”",
+        "cartoonCaption": "The defendant demonstrates that a thumbprick vial filled with warm tea produces magnificent stock dividends."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "She insists her wooden box could cure gout, dropsy, and bad penmanship using a single hair from a badger!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Grim, the only thing that box ever cured was her venture syndicate of excess gold bullion.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "TAP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Yet she wears a high-necked wool sweater with such commanding posture that half the bench wants to invest another fortnight's salary!",
+          "grimMood": "deadpan",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Send for the mouse lawyer. One sniff of her balance sheet will dissolve her turtleneck into lint.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "SQUEAK!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-011-side2-secret-ledger-squabble-parliament": {
+      "id": "issue-011-side2-secret-ledger-squabble-parliament",
+      "issueId": "issue-011",
+      "title": "SOLONS WAGE INK-ROLLER WAR OVER ARCHIVAL PARLOUR GUESTBOOKS",
+      "stageBanner": "HOUSE OF PARCHMENTS",
+      "propType": "clipboard",
+      "article": {
+        "deck": "A ten-month quarrel over redacted footnotes concludes with both factions thoroughly coated in indelible sepia paste.",
+        "byline": "By Honoria Plink, Parliamentary Sniffer",
+        "dateline": "WEST PALACE HALLS —",
+        "category": "Cabinet Intrigues",
+        "paragraphs": [
+          "Order disintegrated in the House of Parchments late Wednesday as rival factions fought for custody of the infamous 'Gilded Island Registers,' a leather-bound folio containing the names of high officials who allegedly attended lavish yachting galas on private sandbars. While backbenchers demanded every paragraph be read aloud through a megaphone, leadership insistently applied heavy coats of black shoe polish over every surname.",
+          "The scuffle reached its climax when a radical member from Upper Whistling managed to tear Page Forty-Seven away from the clerk, only to discover the entire page had already been eaten by the Chief Archivist’s pet ferret. The ferret has been summoned to testify under oath before the Committee on Public Propriety.",
+          "Minister Grim denied that any embarrassing names appeared in the book, claiming the registers merely recorded an annual seminar on nautical knot-tying. 'Any mention of cavorting on silk hammocks was purely metaphorical,' Grim sputtered while hiding a brass compass in his trousers."
+        ],
+        "pullQuote": "“The ferret has been subpoenaed as the sole surviving repository of Page Forty-Seven.”",
+        "cartoonCaption": "Two distinguished peers tussle over a five-gallon bucket of blacking fluid."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Release the unblemished registry and the entire peerage will be forced to explain why they were chartered on a schooner called 'The Discreet Flamingo'!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late, Grim. Representative Snodgrass just held Page Twelve up to the lantern! It lists seventeen dukes and a bishop under 'Conga Line Participants'!",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Quickly, Beam! Spill your E-15 corn mash across the docket! Blame the smudges on agricultural exuberance!",
+          "grimMood": "deadpan",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Even the ink won't stick to that paper, Grim. It is lubricated entirely by aristocratic panic.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "SLAM!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-011-strip1-papier-mache-masonry-conspiracy": {
+      "id": "issue-011-strip1-papier-mache-masonry-conspiracy",
+      "issueId": "issue-011",
+      "title": "BUILDERS CHARGED GOLD GUILDERS FOR HOLLOW PAPIER-MÂCHÉ ASYLUM WALLS",
+      "stageBanner": "GUILD OF STONE-SHIFTERS",
+      "propType": "cake",
+      "article": {
+        "deck": "An audit reveals seventy-four new primary schools were fortified using egg crates and hardened potato starch.",
+        "byline": "By Silas Chisel, Civic Surveyor",
+        "dateline": "LOWER MORTARVILLE —",
+        "category": "Guild Shenanigans",
+        "paragraphs": [
+          "The Grand Inquest into municipal procurement published a stinging 400-page indictment today, accusing a cartel of eleven master stone-carvers of billing the municipality for hand-cut Carrara marble while actually constructing elementary academies out of soaked egg cartons and dry oatmeal.",
+          "Inspectors became suspicious when the exterior facade of the St. Jude Infirmary began to warp significantly during a light drizzle, eventually collapsing into an enormous bowl of warm paper porridge that was promptly consumed by local hogs. The cartel had charged thirty-eight thousand gold florins for the masonry, citing 'unforeseen granite inflation.'",
+          "The Master of the Guild defended the workmanship, arguing that paper walls provide superior acoustic resonance for children learning their multiplication tables. 'If a pupil throws a tantrum, the wall merely develops a polite dimple instead of bruising the infant,' he stated before fleeing on an outbound steamer."
+        ],
+        "pullQuote": "“The East Wing was certified structurally sound until Tuesday’s shower of rain.”",
+        "cartoonCaption": "A civic surveyor pokes his finger clean through what was invoiced as eight feet of solid bedrock."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "You assured me the new orphanage was built upon bedrock, Beam! The headmistress leaned against the mantelpiece and fell through to the basement!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "CRUMPLE!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The contractor insists it is 'flexible organic masonry.' It breathes with the changing tides, Grim!",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It is papier-mâché, you lunatic! The third-grade geography class ate their eastern perimeter wall with raspberry jam!",
+          "grimMood": "deadpan",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Think of the savings on demolition costs, Grim. In twenty years, we simply turn on the lawn sprinklers and collect the insurance.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "THUMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-011-strip2-grand-velocipede-frenzy-strikes": {
+      "id": "issue-011-strip2-grand-velocipede-frenzy-strikes",
+      "issueId": "issue-011",
+      "title": "FOUR-MILE QUEUE WRAPS CIVIC SQUARE AS 'VELOCIPEDE PURSUIT' HITS SHELVES",
+      "stageBanner": "CORNER PARLOUR ENTERTAINMENTS",
+      "propType": "switch",
+      "article": {
+        "deck": "Youths trade gold pocket watches and family heirlooms for punched-card reels depicting virtual carriage heists.",
+        "byline": "By Titus Wobble, Cultural Examiner",
+        "dateline": "ARCADE ROW —",
+        "category": "Diversions",
+        "paragraphs": [
+          "Commercial trade across the capital ground to a complete standstill at dawn as an estimated forty thousand citizens formed an orderly, shivering line outside the Master Mechanician's arcade shop. The occasion was the long-delayed release of 'Grand Velocipede Pursuit VI,' an interactive parlor illusion played on thirty-six wooden punched-paper cylinders.",
+          "The diversion allows players to assume the role of an unlicensed penny-farthing bandit who evades bobbies by pedaling down narrow cobblestone alleys, kicking over apple carts, and hijacking horse-drawn hearses. Retailers reported that desperate patrons were trading wedding silver and ancestral land deeds for a guaranteed first-day wooden crank handle.",
+          "The Department of Labor issued a stern warning after half the civil service called in afflicted with 'Sudden Bilious Pedal Fever.' Minister Grim ordered the police to disperse the line, only to discover the entire precinct was already waiting in queue at position two hundred and twelve."
+        ],
+        "pullQuote": "“I traded my grandmother’s davenport for cylinder number four.”",
+        "cartoonCaption": "A line of citizens wrapped in wool rugs waits through a blizzard to pretend they are bicycle outlaws."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Grim, we have a total civic paralysis. The Treasury cannot open because the Chancellor is camped on a milk crate outside the toy merchant's!",
+          "grimMood": "deadpan",
+          "beamMood": "panicked"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can you blame him, Beam? In the new edition, you can customize your bicycle mudguards with hand-painted racing stripes!",
+          "grimMood": "smug",
+          "beamMood": "shocked",
+          "sfx": "DING-DONG!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "You're in the queue right now, aren't you? Why are you speaking to me through a brass ear-trumpet from inside a sleeping sack?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Hold my place in line, Beam! If someone tries to cut in front with an unauthorized camp stool, engage the emergency whistle!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "TOOT!",
+          "sfxTone": "gavel",
+          "shake": true
+        }
+      ]
+    },
+    "issue-011-strip3-inquiry-declares-more-gongs-useless": {
+      "id": "issue-011-strip3-inquiry-declares-more-gongs-useless",
+      "issueId": "issue-011",
+      "title": "ROYAL INQUIRY FINDS ELEVEN EXTRA BRASS GONGS INCAPABLE OF PREVENTING CHAOS",
+      "stageBanner": "COMMITTEE ROOM D-FOUR",
+      "propType": "committee",
+      "article": {
+        "deck": "A four-year commission into seaside boardwalk scuffles concludes that human nature remains distressingly immune to loud clanging.",
+        "byline": "By Dame Agatha Pouch, Royal Auditor",
+        "dateline": "PORT WHISTLE —",
+        "category": "Bureaucratic Revelations",
+        "paragraphs": [
+          "Following the infamous seaside umbrella riot of 2024, Parliament spent seven hundred thousand florins dispatching an expert tribunal to investigate whether additional security equipment could have deterred the fracas. The Commission’s final 900-page finding, tabled this morning, concluded concisely: 'Alas, no. Men with deckchairs will do as they please.'",
+          "The report dismissed the Minister’s proposal to install seventy-two steam-powered alarm sirens along the pier, noting that when humans are determined to quarrel over the last scoop of peppermint ice, the sound of a foghorn merely provides a dramatic musical tempo for the brawl.",
+          "Furthermore, researchers demonstrated that hiring forty extra constables to stand around looking stern caused onlookers to stop and gawk, thereby creating an even denser crowd in which more toes were inevitably trodden upon."
+        ],
+        "pullQuote": "“A foghorn does not persuade an angry man with a parasol; it merely inspires him.”",
+        "cartoonCaption": "A solemn inspector measures the decibel level of a gentleman shouting about a dropped sardine."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We allocated twelve thousand pounds for warning whistles, Beam! How could the inquiry conclude that people simply ignore loud noises?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GONG!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Because when you blow a whistle at an agitated mob, Grim, they do not disperse. They demand to know who made you the choir director.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then we shall purchase larger gongs! Gongs the size of carriage wheels! Gongs that rattle their very teeth!",
+          "grimMood": "shocked",
+          "beamMood": "panicked",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid idea, Minister. Then we can have chaos with orchestral accompaniment.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "CLANG!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-011-laugh-1",
+      "rubric": "Skyway Chuckles",
+      "category": "aviation",
+      "title": "Compass Confusion",
+      "setting": "Overheard in the Flight Despatch Shack.",
+      "dialogue": [
+        {
+          "speaker": "NAVIGATOR",
+          "line": "Sir, the experimental automatic flight compass is pointing strictly toward the tea kettle."
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Is the kettle currently boiling?"
+        },
+        {
+          "speaker": "NAVIGATOR",
+          "line": "It is, sir."
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Then maintain this heading. The apparatus has its priorities in order.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Puddle, Outer Hebrides"
+    },
+    {
+      "id": "issue-011-laugh-2",
+      "rubric": "Cloud Manners",
+      "category": "aviation",
+      "title": "Altitude Etiquette",
+      "setting": "Dirigible Mooring Mast Three.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Tower, we have an unidentified airborne shape off our starboard gondola!"
+        },
+        {
+          "speaker": "TOWER CONTROLLER",
+          "line": "Can you describe its markings?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "It appears to be Minister Grim on an oversized bicycle with canvas wings, screaming about budget cuts.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Feather, Upper Bristol"
+    },
+    {
+      "id": "issue-011-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Subcommittee Math",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "We have nineteen members present and twenty-one opinions on the stationery color."
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Shall I call for a blind vote by show of handkerchiefs?"
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "No, let us form a sub-panel to determine whether mauve is an existential threat to government neutrality.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-011-laugh-4",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Filing Crisis",
+      "setting": "Basement Archives of Perpetual Reviews.",
+      "dialogue": [
+        {
+          "speaker": "JUNIOR CLERK",
+          "line": "Sir, I have alphabetized all thirty crates of obsolete memoranda."
+        },
+        {
+          "speaker": "ARCHIVIST",
+          "line": "By author or by department?"
+        },
+        {
+          "speaker": "JUNIOR CLERK",
+          "line": "By how severely they made me sigh when reading them."
+        },
+        {
+          "speaker": "ARCHIVIST",
+          "line": "Brilliant. File them under 'Deep Melancholy' behind Section Four.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by E. Girdle, Manchester"
+    },
+    {
+      "id": "issue-011-laugh-5",
+      "rubric": "Civic Curiosities",
+      "category": "everyday",
+      "title": "The Cobbler's Warranty",
+      "setting": "Old Cobblestone Lane.",
+      "dialogue": [
+        {
+          "speaker": "PATRON",
+          "line": "These boots you made me squeak terribly on marble floors!"
+        },
+        {
+          "speaker": "COBBLER",
+          "line": "That is not a defect, madam; that is an audible notification of your social arrival."
+        },
+        {
+          "speaker": "PATRON",
+          "line": "And when the sole fell off in the puddle?"
+        },
+        {
+          "speaker": "COBBLER",
+          "line": "A rapid-drainage feature designed specifically for monsoon season.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Sump, Bath"
+    },
+    {
+      "id": "issue-011-laugh-6",
+      "rubric": "Civic Curiosities",
+      "category": "everyday",
+      "title": "Breakfast Economics",
+      "setting": "At the Fancy Fresh Fruit Stall.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "Why are these ordinary pears priced at three silver shillings each?"
+        },
+        {
+          "speaker": "GROCER",
+          "line": "They were harvested while being serenaded by an authentic German brass band, sir."
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "Do they taste any sweeter for it?"
+        },
+        {
+          "speaker": "GROCER",
+          "line": "No, but they stand at strict attention on the fruit plate.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Trudge, York"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Boiling Corn Mash",
+      "headline": "Watch your exhaust manifold.",
+      "forecast": "An aggressive attempt to bypass municipal red tape will result in your top hat becoming wedged in an intake valve. Embrace humility and carry extra butter.",
+      "luckyItem": "Wrench with wooden handle",
+      "threatLevel": "Moderate (Carburetor Splutter)",
+      "avoid": "Conversing with automated navigation kettles"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Biscuit Reserve",
+      "headline": "Stash your shortbread under the floorboards.",
+      "forecast": "The stars indicate an unexpected audit of your private pantry preserves. If questioned by officials, claim all ginger snaps are medicinal compresses.",
+      "luckyItem": "Tins of expired preserves",
+      "threatLevel": "Mild (Crumby Bureaucracy)",
+      "avoid": "Over-sweetened bio-fuel"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Dual Velocipede Wheels",
+      "headline": "Two lines are forming in your life.",
+      "forecast": "You will be sorely tempted to queue for twenty hours for an item you do not understand. Yield to the urge; the waiting is ninety percent of the entertainment.",
+      "luckyItem": "Folding camp stool",
+      "threatLevel": "Low (Frozen Toes)",
+      "avoid": "Cutting in front of elderly haberdashers"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Papier-Mâché Foundations",
+      "headline": "Do not lean heavily upon civil architecture.",
+      "forecast": "The walls of your workplace may prove more decorative than structural today. If a doorframe wiggles, pretend you didn't notice and slide out quietly.",
+      "luckyItem": "Roll of bookbinder's twine",
+      "threatLevel": "Elevated (Soggy Plaster)",
+      "avoid": "Slamming municipal gates"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Black Turtlenecks",
+      "headline": "Grand gestures will require tangible proof.",
+      "forecast": "Your magnetic personality will draw investors to your latest whimsical scheme until someone actually opens the box. Keep the velvet curtain drawn.",
+      "luckyItem": "Polished empty brass vial",
+      "threatLevel": "High (Auditors with Spectacles)",
+      "avoid": "Speaking in an octave lower than natural"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Thick Black Ink-Rollers",
+      "headline": "Redaction is your true spiritual calling.",
+      "forecast": "Someone will present you with an inconvenient list of facts. Simply apply two coats of chimney soot and declare the problem thoroughly investigated.",
+      "luckyItem": "Broad hog-bristle brush",
+      "threatLevel": "Moderate (Ferret Intervention)",
+      "avoid": "Holding sensitive correspondence near open windows"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & The Department Scales",
+      "headline": "Perfect balance requires ignoring both sides.",
+      "forecast": "When asked to settle a furious parliamentary dispute over soup rations, choose the third option: declare an immediate three-hour tea recess.",
+      "luckyItem": "Pewter sugar tongs",
+      "threatLevel": "Negligible (Drowsiness)",
+      "avoid": "Volunteering for subcommittees"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Subpoenaed Ferrets",
+      "headline": "Your secrets are safe inside a small mammal.",
+      "forecast": "Confidential papers will vanish under mysterious circumstances, much to your profound relief. Send a saucer of cream to the archive cellar as tribute.",
+      "luckyItem": "Leather gloves with claw guards",
+      "threatLevel": "Mild (Nibbled Corners)",
+      "avoid": "Signing documents with squid ink"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & High-Altitude Pigeons",
+      "headline": "Aim high, but watch for overhead contraptions.",
+      "forecast": "The Skyway Authority’s new mechanical thinking kettle has targeted your neighborhood as a scenic turnaround loop. Keep an umbrella raised indoors.",
+      "luckyItem": "Brass ear-trumpet",
+      "threatLevel": "Moderate (Low-Flying Mail Packets)",
+      "avoid": "Singing off-key within earshot of radar masts"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & The Cartel Ledger",
+      "headline": "Check the price of bricks before building castles.",
+      "forecast": "A vendor will offer you genuine Scottish granite at an astonishing discount. Bite the brick first; if it tastes of cardboard, demand half off.",
+      "luckyItem": "Pocket ruler with brass corners",
+      "threatLevel": "Elevated (Structural Porridge)",
+      "avoid": "Handshakes with smiling contractors"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Twelve Extra Gongs",
+      "headline": "Noise will not solve the underlying predicament.",
+      "forecast": "When your household appliances make terrifying clanging noises, banging on them with a coal shovel will only improve their rhythm. Try turning the gas tap.",
+      "luckyItem": "Felt-padded mallet",
+      "threatLevel": "Loud (Reverberations)",
+      "avoid": "Boardwalk inquiries"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Sea of Porridge",
+      "headline": "Swim with the syrup, not against it.",
+      "forecast": "The city’s new corn-mash fuel mandate will make the canals smell remarkably like breakfast pancakes. Bring a fork to your afternoon gondola ride.",
+      "luckyItem": "Maple syrup dispenser",
+      "threatLevel": "Mild (Sticky Sleeves)",
+      "avoid": "Inhaling tram fumes on an empty stomach"
+    }
+  ]
+}
