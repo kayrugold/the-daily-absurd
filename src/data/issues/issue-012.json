@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-012",
+    "editionDate": "2026-12-19",
+    "shortLabel": "Issue 012 · BUREAUCRACY CARNIVAL",
+    "issueBadge": "Issue No. 012 · December 19, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / METROPOLITAN FOLLIES",
+    "coverTag": "Satire · Daily Ink Edition",
+    "coverCaption": "Minister Grim discovers that his thermal trousers cost more than the entire municipal heating grid.",
+    "coverSketchId": "issue-012-cover-heating-bill-crisis",
+    "tickerHeadlines": [
+      "LOCAL WIDOWS INHERIT TWENTY-SEVEN PIECES OF REAL ESTATE AND ZERO TIME TO WEEP",
+      "FUEL COSTS SOAR AS MUNICIPAL BUSES RUN ENTIRELY ON EXPENSIVE OPTIMISM",
+      "FANCY FRESH MARKETPLACE WARDS OFF CARTEL OF OVERCHARGING ARCHITECTS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-012-side1-ai-race-panic",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "SAFETY FIRST",
+        "title": "The Algorithmic Sprint",
+        "summary": "AI labs prioritize winning the trophy over basic operational safety.",
+        "ctaLabel": "Inspect the code"
+      },
+      {
+        "id": "issue-012-side2-virtual-crime-sales",
+        "theme": "gold",
+        "eyebrow": "SHOPPING FRENZY",
+        "title": "Virtual Heists, Real Receipts",
+        "summary": "Grand theft digital carts drive retail stores into chaotic joy.",
+        "ctaLabel": "Read the receipt"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-012-strip1-weather-grievance",
+        "episode": "Episode 01",
+        "category": "Bureaucracy",
+        "title": "Cloudy With a Chance of Forms",
+        "summary": "Minister Grim attempts to file a grievance about the weather.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-012-strip2-bus-momentum",
+        "episode": "Episode 02",
+        "category": "Transit",
+        "title": "The Slow Lane Express",
+        "summary": "The municipal bus network discovers the concept of forward momentum.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-012-strip3-edible-tags",
+        "episode": "Episode 03",
+        "category": "Marketplace",
+        "title": "Inflation You Can Taste",
+        "summary": "Fancy Fresh Marketplace introduces edible price tags.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-012-cover-heating-bill-crisis": {
+      "id": "issue-012-cover-heating-bill-crisis",
+      "issueId": "issue-012",
+      "title": "The Great Municipal Warmth Deficit",
+      "stageBanner": "CENTRAL HEATING DISTRICT",
+      "propType": "clipboard",
+      "article": {
+        "deck": "High fuel costs eat deeply into city coffers, leaving little room for actual governance.",
+        "byline": "By Barnaby P. Quirk, Chief Thermal Correspondent",
+        "dateline": "THE METROPOLIS —",
+        "category": "Municipal Economy",
+        "paragraphs": [
+          "As winter breezes sweep across the cobblestones, the Department of Common Sense has released its annual report on municipal warmth. To the utter shock of taxpayers, keeping the town hall comfortably lukewarm has consumed nearly ninety percent of the public works budget, leaving roads, parks, and bridges entirely exposed to the elements.",
+          "Minister Grim defended the expenditure, arguing that a warm bureaucrat is a productive bureaucrat. However, critics note that productivity currently consists entirely of drafting lengthy memos about why nobody can afford coffee in the breakroom anymore. Citizens have begun knitting their own woolen coats out of old parking tickets.",
+          "Meanwhile, Director Beam announced a bold new initiative to offset costs by charging pedestrians a nominal fee for breathing metropolitan air. The tiny mouse lawyer representing the local union of stray cats has already filed an injunction, citing the ancient charter of pneumatic freedoms."
+        ],
+        "pullQuote": "“A warm desk is worth two in the audit pile.”",
+        "cartoonCaption": "Minister Grim attempting to negotiate with an inflated heating bill."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is our heating bill larger than the entire municipal transit network?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Because we left the metaphorical window open during the budget debate, sir.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Well, close it immediately! Use an emergency subcommittee report!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The subcommittee is currently out to lunch, sir.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-012-spread-the-blueprint-cartel": {
+      "id": "issue-012-spread-the-blueprint-cartel",
+      "issueId": "issue-012",
+      "title": "When Builders Build Castles of Debt",
+      "stageBanner": "REGULATORY HEADQUARTERS",
+      "propType": "suitcase",
+      "article": {
+        "deck": "A clandestine cartel of bricklayers has been caught overcharging schools and hospitals for imaginary golden door knobs.",
+        "byline": "By Barnaby P. Quirk, Chief Investigative Sleuth",
+        "dateline": "THE SUBURBS —",
+        "category": "Infrastructure Scandals",
+        "paragraphs": [
+          "In a stunning revelation that shocked nobody who has ever renovated a kitchen, the Bureau of Perpetual Reviews has uncovered a shadowy network of construction magnates who routinely billed public institutions for luxury masonry that turned out to be painted cardboard.",
+          "The investigation began when a local elementary school attempted to open its new science wing, only to discover that the walls were entirely composed of stacked biscuit tins from the Central Biscuit Reserve. Regulators immediately moved in, brandishing slide rules and stern expressions.",
+          "Defense attorneys for the builders argued that cardboard provides superior acoustic qualities for geography lessons. The tiny mouse lawyer representing the affected school children countered that paper walls offer zero defense against flying spitballs."
+        ],
+        "pullQuote": "“A school made of biscuit tins is delicious, but structurally deficient.”",
+        "cartoonCaption": "Inspectors tapping suspiciously crumbly school walls with rubber mallets."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Explain why this hospital wing tastes faintly of butter and shortbread.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It was cheaper than drywall, Director Beam! And morale is high!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "High blood pressure perhaps. The operating theater just collapsed into crumbs.",
+          "grimMood": "shocked",
+          "beamMood": "relieved",
+          "sfx": "PLOP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Send for the tiny mouse lawyer. We need a zoning variance for crumbs.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-012-side1-ai-race-panic": {
+      "id": "issue-012-side1-ai-race-panic",
+      "issueId": "issue-012",
+      "title": "The Algorithmic Sprint",
+      "stageBanner": "LABORATORY 404",
+      "propType": "phone",
+      "article": {
+        "deck": "Researchers rush to train giant digital brains without checking if they understand doors.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "SILICON VALLEY —",
+        "category": "Technology",
+        "paragraphs": [
+          "Former researchers at top digital think-tanks have revealed an unsettling corporate philosophy: winning the quarterly trophy is far more important than ensuring the synthetic brain doesn't accidentally order ten thousand rubber ducks.",
+          "Documents leaked to the Department of Common Sense show engineers cheering wildly as their creations generate poetry in ancient dialects, while ignoring minor glitches like doors opening inward into solid concrete.",
+          "Minister Grim has proposed a mandatory safety seminar featuring colorful charts and polite stern warnings."
+        ],
+        "pullQuote": "“We won the race, but nobody knows how to exit the building.”",
+        "cartoonCaption": "Engineers celebrating around a smoking computer terminal."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did the artificial brain solve world peace yet?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "No, but it generated a lovely spreadsheet about pigeon migration.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is that safe?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Extremely safe for the pigeons, sir.",
+          "grimMood": "smug",
+          "beamMood": "smug",
+          "sfx": "COOT!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-012-side2-virtual-crime-sales": {
+      "id": "issue-012-side2-virtual-crime-sales",
+      "issueId": "issue-012",
+      "title": "Virtual Heists, Real Receipts",
+      "stageBanner": "BUDGET BARN",
+      "propType": "radar",
+      "article": {
+        "deck": "Shoppers line up around the block to purchase simulation cartridges of grand vehicular chaos.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "HIGH STREET —",
+        "category": "Commerce",
+        "paragraphs": [
+          "At Budget Barn Supermarket and Fancy Fresh Marketplace, shelves have emptied faster than free biscuit samples on a Tuesday morning. The culprit is a new interactive digital simulator involving colorful cars and imaginary misunderstandings.",
+          "Store managers report customers sleeping in tents outside the automatic doors just to secure a shiny plastic disc that lets them virtual-drive past digital police officers.",
+          "The Bureau of Perpetual Reviews has opened an inquiry into why citizens prefer virtual car chases over actual municipal transit."
+        ],
+        "pullQuote": "“Why drive a bus in real life when you can crash a digital sports car?”",
+        "cartoonCaption": "Queue of enthusiastic citizens waiting outside the electronics aisle."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Sales records are through the roof, Minister Grim!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are people buying groceries or just pixelated automobiles?",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Mostly pixelated automobiles and snack crackers.",
+          "grimMood": "relieved",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Make sure the crackers are taxed as vehicles.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "KA-CHING!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-012-strip1-weather-grievance": {
+      "id": "issue-012-strip1-weather-grievance",
+      "issueId": "issue-012",
+      "title": "Cloudy With a Chance of Forms",
+      "stageBanner": "ROOM 302",
+      "propType": "postit",
+      "article": {
+        "deck": "Forms must be submitted in triplicate before any rainstorm is permitted.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "METROPOLIS —",
+        "category": "Daily Life",
+        "paragraphs": [
+          "Citizens wishing to experience sunshine on a Tuesday must now fill out Form 88-B at least fourteen business days in advance. Unregistered precipitation is subject to immediate confiscation by the Skyway Authority.",
+          "Minister Grim was caught standing in an unauthorized drizzle without a proper permit, sparking an emergency review by the Department of Common Sense.",
+          "The tiny mouse lawyer defended him by proving the rain was accidental."
+        ],
+        "pullQuote": "“Rain without a permit is just wet rebellion.”",
+        "cartoonCaption": "Grim holding a soggy clipboard under a thundercloud."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "This rain wasn't approved by the committee!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It rolled in from an adjacent district without a visa.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Deport the clouds immediately!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The wind union is striking in solidarity with the cumulus.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "WHOOSH!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-012-strip2-bus-momentum": {
+      "id": "issue-012-strip2-bus-momentum",
+      "issueId": "issue-012",
+      "title": "The Slow Lane Express",
+      "stageBanner": "TERMINAL B",
+      "propType": "airplane",
+      "article": {
+        "deck": "Buses now arrive precisely five minutes after they have already departed.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CENTRAL STATION —",
+        "category": "Transit",
+        "paragraphs": [
+          "Commuters at Central Station were treated to a rare spectacle: a bus actually moving while passengers were inside. The Skyway Authority praised the breakthrough as a triumph of modern engineering.",
+          "Previously, vehicles remained stationary while commuters simply imagined their destinations.",
+          "Director Beam suggested installing treadmill floors inside buses to increase perceived velocity."
+        ],
+        "pullQuote": "“Speed is merely an administrative suggestion.”",
+        "cartoonCaption": "Commuters pushing a stationary bus decorated with painted flames."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The buses are finally moving!",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are they on schedule?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They are ahead of schedule by arriving yesterday.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "That violates causality! Call the mouse lawyer!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "RING!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-012-strip3-edible-tags": {
+      "id": "issue-012-strip3-edible-tags",
+      "issueId": "issue-012",
+      "title": "Inflation You Can Taste",
+      "stageBanner": "FANCY FRESH",
+      "propType": "cake",
+      "article": {
+        "deck": "Shoppers can now snack on their grocery bills while walking down the cereal aisle.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "MARKET SQUARE —",
+        "category": "Retail",
+        "paragraphs": [
+          "In an effort to soften the blow of rising grocery costs, Fancy Fresh Marketplace has begun printing price tags on flavored rice paper.",
+          "Customers report that the apple-cinnamon price tag on organic turnips tastes remarkably pleasant, even if the turnips themselves taste like cardboard.",
+          "Budget Barn Supermarket has threatened to retaliate with butterscotch receipts."
+        ],
+        "pullQuote": "“The receipt is delicious, but the milk is astronomical.”",
+        "cartoonCaption": "Shopper munching thoughtfully on a grocery bill."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is the grocery receipt flavored like peppermint?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "To make the high totals easier to swallow, sir.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Brilliant! Do we have tax forms flavored like chocolate?",
+          "grimMood": "relieved",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Only the audit notices, and they taste bitter.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "MUNCH!",
+          "sfxTone": "clunk"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-012-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Endless Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Is everyone clear on the objective?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Which objective, sir? The one we discussed or the one we forgot?"
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Let's schedule a meeting to determine which one we are forgetting.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-012-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Filing Cabinet Logic",
+      "setting": "Department of Archives.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "Where should I file this urgent memo?"
+        },
+        {
+          "speaker": "SUPERVISOR",
+          "line": "Under 'U' for urgent."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "We already filled the 'U' drawer with unbaked pastries.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Sourdough, Leeds"
+    },
+    {
+      "id": "issue-012-laugh-3",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "The Flight Plan",
+      "setting": "Skyway Control Tower.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Tower, we have reached cruising altitude and lost all our luggage."
+        },
+        {
+          "speaker": "TOWER",
+          "line": "Was it insured?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Only against existential dread.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Propeller, Chicago"
+    },
+    {
+      "id": "issue-012-laugh-4",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "Turbulence Protocol",
+      "setting": "Aisle Three at 30,000 Feet.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Why are the oxygen masks dropping little bags of peanuts?"
+        },
+        {
+          "speaker": "STEWARD",
+          "line": "To keep your morale elevated during the plunge."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "They are salted peanuts! I'm allergic to optimism!",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by B. Wing, Seattle"
+    },
+    {
+      "id": "issue-012-laugh-5",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "The Grocery Queue",
+      "setting": "Fancy Fresh Marketplace Checkout.",
+      "dialogue": [
+        {
+          "speaker": "CASHIER",
+          "line": "Paper or plastic or edible biscuit box?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "Just put the groceries directly into my tax bracket."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Certainly, that will require three forms and a notarized smile.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Basket, London"
+    },
+    {
+      "id": "issue-012-laugh-6",
+      "rubric": "Everyday Absurdities",
+      "category": "everyday",
+      "title": "The Morning Commute",
+      "setting": "Central Tram Stop.",
+      "dialogue": [
+        {
+          "speaker": "COMMUTER",
+          "line": "Is this tram going downtown?"
+        },
+        {
+          "speaker": "CONDUCTOR",
+          "line": "Physically, no. Emotionally, absolutely."
+        },
+        {
+          "speaker": "COMMUTER",
+          "line": "That explains why we've been sitting in this coffee shop for an hour.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Rails, Vienna"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A fiery burst of paperwork awaits.",
+      "forecast": "You will conquer three filing cabinets before lunch. Watch out for rogue paperclips.",
+      "luckyItem": "Red Highlighter",
+      "threatLevel": "Mild (Papercut)",
+      "avoid": "Direct eye contact with printers"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Biscuit Crumbs",
+      "headline": "Comfort food is your true North.",
+      "forecast": "The Central Biscuit Reserve smiles upon your pantry today. Enjoy a buttery snack.",
+      "luckyItem": "Shortbread Square",
+      "threatLevel": "Low (Stomach Rumble)",
+      "avoid": "Dietary resolutions"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Duplicate Forms",
+      "headline": "Two minds are better than one form.",
+      "forecast": "You will argue with yourself about whether to file in triplicate or quadruplicate.",
+      "luckyItem": "Carbon Paper",
+      "threatLevel": "Moderate (Confusion)",
+      "avoid": "Talking to mirrors"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Cozy Slippers",
+      "headline": "Shell up against the cold economic winds.",
+      "forecast": "High fuel costs make staying under a woolen blanket the most logical municipal strategy.",
+      "luckyItem": "Woolen Sock",
+      "threatLevel": "Mild (Drafty Room)",
+      "avoid": "Opening windows"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Shiny Trophies",
+      "headline": "You deserve a medal for showing up.",
+      "forecast": "Minister Grim may offer you a glowing review, or at least a polite nod near the water cooler.",
+      "luckyItem": "Gold Star Sticker",
+      "threatLevel": "Low (Ego Inflation)",
+      "avoid": "Modesty"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Pallas & Audit Schedules",
+      "headline": "Every spreadsheet falls into place.",
+      "forecast": "Your meticulous attention to detail will uncover an extra biscuit in the breakroom.",
+      "luckyItem": "Sharpened Pencil",
+      "threatLevel": "None",
+      "avoid": "Messy desks"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "The Scales & Zoning Laws",
+      "headline": "Balance is found in compromise.",
+      "forecast": "You will mediate a fierce dispute between the tiny mouse lawyer and a pigeon.",
+      "luckyItem": "Miniature Gavel",
+      "threatLevel": "Mild (Squeaking)",
+      "avoid": "Taking sides in cheese debates"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Archives",
+      "headline": "Hidden mysteries reveal themselves.",
+      "forecast": "You will discover where all the missing paperclips go when nobody is watching.",
+      "luckyItem": "Magnifying Glass",
+      "threatLevel": "Moderate (Curiosity)",
+      "avoid": "Basement archives after dark"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Virtual Highways",
+      "headline": "Adventure calls from the digital screen.",
+      "forecast": "A virtual car chase will distract you from an actual meeting about municipal budgets.",
+      "luckyItem": "Game Controller",
+      "threatLevel": "High (Lost Time)",
+      "avoid": "Real traffic"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Pension Funds",
+      "headline": "Solid foundations prevent crumbly walls.",
+      "forecast": "Ensure your office building is made of actual brick rather than stacked shortbread.",
+      "luckyItem": "Concrete Brick",
+      "threatLevel": "Severe (Structural Crumble)",
+      "avoid": "Edible architecture"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Eccentric Blueprints",
+      "headline": "Invention is your middle name.",
+      "forecast": "You will invent a device that turns heating bills into paper airplanes.",
+      "luckyItem": "Origami Swan",
+      "threatLevel": "Mild (Wind Resistance)",
+      "avoid": "Conventional logic"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Unauthorized Drizzle",
+      "headline": "Swim through the sea of paperwork.",
+      "forecast": "Rain without a permit will test your patience. Carry a very small umbrella.",
+      "luckyItem": "Paper Umbrella",
+      "threatLevel": "Mild (Soggy Shoes)",
+      "avoid": "Puddles with official seals"
+    }
+  ]
+}
