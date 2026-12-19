@@ -40,5 +40,12 @@
     "emailId": "em_15ga0jyagg8t2bjs1q8cy6pmt4",
     "subject": "🗞️ The Daily Absurd: SKYWAY ROLLS OUT STEAM-POWERED 'THINKING BRICK' TO DIRECT CLOUD TRAFFIC",
     "idempotencyKey": "daily-absurd-newsletter-issue-011"
+  },
+  "issue-012": {
+    "status": "sent",
+    "sentAt": "2026-12-19T17:29:21.997Z",
+    "emailId": "em_6s1kfhg9xj92wtxn3t1nj0338y",
+    "subject": "🗞️ The Daily Absurd: The Great Municipal Warmth Deficit",
+    "idempotencyKey": "daily-absurd-newsletter-issue-012"
   }
 }
