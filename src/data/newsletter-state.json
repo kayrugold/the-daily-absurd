@@ -47,5 +47,12 @@
     "emailId": "em_6s1kfhg9xj92wtxn3t1nj0338y",
     "subject": "🗞️ The Daily Absurd: The Great Municipal Warmth Deficit",
     "idempotencyKey": "daily-absurd-newsletter-issue-012"
+  },
+  "issue-013": {
+    "status": "sent",
+    "sentAt": "2026-12-20T17:38:54.650Z",
+    "emailId": "em_08v3d64jm19t5r6wfp6ywb5q36",
+    "subject": "🗞️ The Daily Absurd: Parliament Burns 4,000 Tallow Candles in Last-Gasp Midnight Scramble to Legalize Tuesday",
+    "idempotencyKey": "daily-absurd-newsletter-issue-013"
   }
 }
