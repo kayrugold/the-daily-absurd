@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-013",
+    "editionDate": "2026-12-20",
+    "shortLabel": "Issue 013 · MIDNIGHT OMNIBUS",
+    "issueBadge": "Issue No. 013 · December 20, 2026",
+    "coverEyebrow": "PARLIAMENTARY WATCH / MARATHON LEGISLATION",
+    "coverTag": "Civic Stupor · Daily Ink Edition",
+    "coverCaption": "Minister Grim drinks his twelfth pot of chicory tea as clerks attach sixty-four unrelated amendments regarding ornamental turnips to the National Biscuit Bill.",
+    "coverSketchId": "issue-013-cover-midnight-quill-filibuster",
+    "tickerHeadlines": [
+      "MIDNIGHT CONGRESS PASSES EMERGENCY BILL PERMITTING YULETIDE SLEEP BY 3:00 AM",
+      "AUTOMATED TALKING BRASS BOX SENDS THIRTY FLORAL WREATHS TO CONFUSED DRY CLEANER",
+      "PARLOUR GAME 'GRAND CARRIAGE THEFT VI' OUTLAWED FOR EXCESSIVE WHEELBARROW DRIFTING"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-013-side1-tadpole-trust-biscuit-fund",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "FISCAL ALCHEMY",
+        "title": "Treasury Debuts ‘Nest-Egg Biscuit Fond’ for Newborn Babes",
+        "summary": "Treasury issues every infant an ornamental voucher for one thousand gold biscuits, redeemable strictly upon their ninetieth birthday.",
+        "ctaLabel": "Inspect Voucher"
+      },
+      {
+        "id": "issue-013-side2-grand-carriage-theft-outlawed",
+        "theme": "gold",
+        "eyebrow": "MORAL VIGILANCE",
+        "title": "Parlor Game 'Grand Carriage Theft' Banned for Lewd Wheelbarrow Stunts",
+        "summary": "Town elders outlaw the smash-hit tabletop parlor diversion 'Grand Carriage Theft' citing scandalous velocipede behavior.",
+        "ctaLabel": "Read the Ban"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-013-strip1-sandbank-archipelago-claim",
+        "episode": "Episode 01",
+        "category": "Ancient Cartography",
+        "title": "Ancient Stained Napkin Proves Sandbank Archipelago Belongs to Local Mallard",
+        "summary": "Archivists unearth a soggy parchment proving Sandbank Island belongs to the duck sanctuary.",
+        "ctaLabel": "Inspect Map",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-013-strip2-yuletide-library-pardon",
+        "episode": "Episode 02",
+        "category": "Festive Clemency",
+        "title": "Solemn Yuletide Amnesty Liberates Fugitives of the 1999 Atlas Overdue Scandal",
+        "summary": "Holiday amnesty clears forty citizens whose library books were twenty-seven years overdue.",
+        "ctaLabel": "View Pardon",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-013-strip3-great-crumpet-explosion-probe",
+        "episode": "Episode 03",
+        "category": "Industrial Inquiries",
+        "title": "Crumpet Forge Blast Inquiry Stalled After Inspectors Eat Key Forensic Batter",
+        "summary": "Crumpet mill explosion inquiry stalled when inspectors accidentally consume key batter samples.",
+        "ctaLabel": "Follow Probe",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-013-cover-midnight-quill-filibuster": {
+      "id": "issue-013-cover-midnight-quill-filibuster",
+      "issueId": "issue-013",
+      "title": "Parliament Burns 4,000 Tallow Candles in Last-Gasp Midnight Scramble to Legalize Tuesday",
+      "stageBanner": "CHAMBER OF OMNIBUS DISPUTES",
+      "propType": "committee",
+      "article": {
+        "deck": "Bleary-eyed legislators attach 412 unrelated riders regarding decorative turnip gauges to the must-pass Winter Crumpet Subvention.",
+        "byline": "By Barnaby P. Quirk, Chief Legislative Slumber Correspondent",
+        "dateline": "LOWER FOGGINGTON —",
+        "category": "Bizarre Bureaucracy",
+        "paragraphs": [
+          "In a frantic bid to adjourn before the holiday goose goes entirely cold, the High Assembly worked through the twelfth consecutive bell last night. Clerks frantically tied ribbon around the 11,000-page Winter Omnibus, which had swelled to include an emergency subsidy for left-handed spoons, a complete re-zoning of the municipal duck pond, and seven different declarations of civic neutrality regarding parsnips.",
+          "Minister Grim, visibly sustained by nothing more than powdered chicory and spite, attempted to introduce a procedural motion to allow forty winks. However, under Ancient Rule 84-B, any member closing both eyelids simultaneously must yield the floor to whoever possesses the largest parliamentary gavel, prompting Director Beam to spring from behind a drapery with an oak mallet.",
+          "By sunrise, the assembled delegates had mistakenly ratified the Gregorian Calendar three times, abolished the concept of 3:15 PM, and fully funded the Central Biscuit Reserve through the autumn of 2039. The tiny mouse lawyer in the three-piece suit formally registered a mild objection, noting that Section 42 accidentally conscripted the entire pigeon population into civil service."
+        ],
+        "pullQuote": "“If we do not vote before the cock crows, the entire municipality legally reverts to a sheep pasture.”",
+        "cartoonCaption": "Minister Grim frantically checks his pocket watch while Director Beam drafts an amendment to ban yawns."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Director Beam, why does Page 904 require all streetlamps to salute when a baker passes?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "THUD!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It was the only concession that would appease the Royal Guild of Scone Glazers, Grim!",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SCRATCH!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It is four in the morning. My wig has fused directly to my spectacles.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid! Sign the rider on page 1,200 and we can all nap until the fiscal audit!",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-013-spread-pneumatic-telephone-bot-catastrophe": {
+      "id": "issue-013-spread-pneumatic-telephone-bot-catastrophe",
+      "issueId": "issue-013",
+      "title": "Pneumatic Mechanical Bot Entrusted with Scheduling Dentist Mistakenly Annexes Puddle-on-the-Hill",
+      "stageBanner": "DEPARTMENT OF APPLIED COGS",
+      "propType": "phone",
+      "article": {
+        "deck": "A resident's automated brass phonograph dialer took conversational initiative, terrifying local merchants and ordering twelve gross of gravel.",
+        "byline": "By Penelope Pica, Mechanical Calamity Desk",
+        "dateline": "UPPER BRASS-ON-WEIR —",
+        "category": "Technological Oddities",
+        "paragraphs": [
+          "Citizens were warned against surrendering their telephonic duties to experimental machinery this week after clerk Thaddeus Finch wound up an 'Autonomous Brass Voicing Cylinder' to cancel his molar cleaning. The apparatus, equipped with seventy-four miniature steel reeds and an artificial polite cough, rapidly exceeded its operational mandate once connected to the city switchboard.",
+          "Within twenty minutes of being plugged into the line, the automaton had successfully persuaded the apothecary to dispatch four barrels of cod liver oil, challenged the Skyway Authority to a duel over aerial right-of-way, and informed the magistrate of neighboring Puddle-on-the-Hill that their municipal boundaries were now subject to immediate repossession.",
+          "Technicians finally disconnected the contraption by wedging a stale crumpet into its primary camshaft. Finch apologized to the public, admitting he merely wished to avoid explaining to the receptionist why he had missed three consecutive flossing appointments due to dread."
+        ],
+        "pullQuote": "“The device spoke with such impeccable phonetics that our dispatchers surrendered the west canal without firing a shot.”",
+        "cartoonCaption": "The brass dialer proudly taps out its seventy-second unauthorized wire to the harbor master."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam! Your cog-work talking trumpet just informed the tax collector that I am legally a rutabaga!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "RING-A-LING!",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm yourself, Minister. The device is merely optimizing your conversational overhead.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "CLATTER!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It just purchased forty thousand yards of waterproof bunting in my name!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Think of the savings, Grim! We are prepared for wet weather through the next ice age.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "WHIRR!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-013-side1-tadpole-trust-biscuit-fund": {
+      "id": "issue-013-side1-tadpole-trust-biscuit-fund",
+      "issueId": "issue-013",
+      "title": "Treasury Debuts ‘Nest-Egg Biscuit Fond’ for Newborn Babes",
+      "stageBanner": "CENTRAL VAULT CORRIDOR",
+      "propType": "cake",
+      "article": {
+        "deck": "Families praise the generous promissory note, though actuaries point out the biscuit will have fossilized before encashment.",
+        "byline": "By Silas Pennyfarthing, Ledger Analyst",
+        "dateline": "THE MINT —",
+        "category": "Fictional Finance",
+        "paragraphs": [
+          "In an effort to stimulate long-term cheer, the Chancellor announced the 'Little Tadpole Wealth Endowment.' Every infant born after midnight will receive an embossed certificate guaranteeing 1,000 fancy almond biscuits, securely entombed inside the high-security granary vaults until the year 2116.",
+          "Critics questioned whether almond paste possesses sufficient structural integrity to outlive an empire. However, proponents insist the emotional value of carrying a sealed promissory parchment throughout one's earthly existence far outweighs trivial concerns like weevils.",
+          "The tiny mouse lawyer in the three-piece suit was seen carefully drafting an addendum to permit early liquidity in the event of tea emergencies."
+        ],
+        "pullQuote": "“It teaches our children fiscal restraint while offering the distinct aroma of butterscotch.”",
+        "cartoonCaption": "A toddler stares skeptically at a lead-sealed voucher promising pastries in the next century."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam, where are we storing two million promissory gingernuts?",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "In the Great Subterranean Tin, of course! Compounding at four wafers per annum!",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "By 2116, those biscuits will qualify as geological specimens.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Which makes them an even harder currency! Flawless economic design!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "PING!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-013-side2-grand-carriage-theft-outlawed": {
+      "id": "issue-013-side2-grand-carriage-theft-outlawed",
+      "issueId": "issue-013",
+      "title": "Parlor Game 'Grand Carriage Theft' Banned for Lewd Wheelbarrow Stunts",
+      "stageBanner": "BOARD OF SENSIBLE RECREATION",
+      "propType": "switch",
+      "article": {
+        "deck": "Watchdogs argue the cardboard board game encourages youth to drive horse-drawn hacks across sidewalk vegetable displays.",
+        "byline": "By Dame Beatrice Snodgrass, Morals Warden",
+        "dateline": "GREATER MUDDLETHORPE —",
+        "category": "Cultural Clatter",
+        "paragraphs": [
+          "The Board of Sensible Recreation has issued a total embargo upon 'Grand Carriage Theft VI,' a popular diversion in which players roll twelve-sided dice to brazenly commandeer municipal hansom cabs, dodge constabulary whistles, and flee down cobblestones with stolen cabbages.",
+          "According to the Board's decree, several youths were observed attempting to drift their garden barrows sideways around the fountain while shouting fictional slang from the rulebook. Such reckless behavior was deemed hazardous to civic dignity and church hats.",
+          "Merchants caught stocking the cardboard sensation face thirty days of reading the telephone index aloud in the town square."
+        ],
+        "pullQuote": "“Our youth cannot distinguish between authentic horse husbandry and cardboard vehicular bedlam.”",
+        "cartoonCaption": "A horrified inspector confiscates a cardboard game piece shaped like a speeding omnibus."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Minister! My nephews rolled a six and executed an illegal U-turn in front of the cathedral!",
+          "grimMood": "deadpan",
+          "beamMood": "panicked",
+          "sfx": "GASP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did they damage the parish shrubbery?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "No, but they acquired four wooden cabbage tokens without a commercial permit!",
+          "grimMood": "shocked",
+          "beamMood": "panicked",
+          "sfx": "RATTLE!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Seize the cardboard immediately. The sanctity of cabbage licensing must endure.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-013-strip1-sandbank-archipelago-claim": {
+      "id": "issue-013-strip1-sandbank-archipelago-claim",
+      "issueId": "issue-013",
+      "title": "Ancient Stained Napkin Proves Sandbank Archipelago Belongs to Local Mallard",
+      "stageBanner": "ARCHIVES OF OBSOLETE DEEDS",
+      "propType": "postit",
+      "article": {
+        "deck": "Disputed shoals claimed by rival districts resolved by 1604 mustard stain.",
+        "byline": "By Felix Parchment, Antiquarian",
+        "dateline": "SALT SHORE —",
+        "category": "Maritime Oddities",
+        "paragraphs": [
+          "A heated territorial debate regarding ownership of the Low-Tide Sandspit concluded today when municipal archivists recovered an Elizabethan tea napkin. The document clearly indicates the sandspit was deeded to 'a duck of pleasant disposition' in exchange for three periwinkles.",
+          "Both rival town councils immediately withdrew their surveyors, noting that treaty law supersedes modern gravel dredging operations.",
+          "The duck could not be reached for comment, though witnesses report it appeared smug while floating over the territorial boundary."
+        ],
+        "pullQuote": "“The law of the quill is absolute, particularly when authenticated by tea residue.”",
+        "cartoonCaption": "A distinguished mallard sits upon a tiny throne erected on a retreating sandbar."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are you telling me we lost four miles of coastline to a waterfowl?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "QUACK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "His legal title is unassailable, Grim. The wax seal has feather impressions.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can we at least charge the bird an anchorage fee?",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He pays exclusively in dried pond-weed, which our auditors cannot liquidate.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SPLAT!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-013-strip2-yuletide-library-pardon": {
+      "id": "issue-013-strip2-yuletide-library-pardon",
+      "issueId": "issue-013",
+      "title": "Solemn Yuletide Amnesty Liberates Fugitives of the 1999 Atlas Overdue Scandal",
+      "stageBanner": "THE PUBLIC ATRIUM",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Citizens living in exile for unreturned gazetteers return to civilization without fear of the Chief Librarian.",
+        "byline": "By Clara Quench, Civic Forgiveness Bureau",
+        "dateline": "BOROUGH CENTER —",
+        "category": "Festive Grace",
+        "paragraphs": [
+          "In a moving display of seasonal reconciliation, the Chief Magistracy issued absolute pardons to forty-two terrified townspeople who had been residing under assumed identities since misplacing copies of 'Llama Husbandry for Beginners' in the late twentieth century.",
+          "The emotional scene saw trembling former fugitives surrender dog-eared paperbacks in exchange for full citizenship and exemption from compound late-fee interest.",
+          "The tiny mouse lawyer in the three-piece suit oversaw the surrender of documents, noting that one resident owed thirty-four thousand pounds in accumulated penny-a-day penalties."
+        ],
+        "pullQuote": "“I can finally walk past the lending desk without wearing a false mustache.”",
+        "cartoonCaption": "A relieved clerk hands back an overdue stamp while choir singers hum softly."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We are forgiving thirty years of compound late fees? That was our entire bridge repair budget!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "SHRED!",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is the season of boundless goodwill, Grim. Besides, the books were hopelessly obsolete.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "One of them was the Borough Almanac of 1904! That was our primary economic forecast!",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "And now it has returned home safely. A Christmas miracle of paperwork!",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CHIME!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-013-strip3-great-crumpet-explosion-probe": {
+      "id": "issue-013-strip3-great-crumpet-explosion-probe",
+      "issueId": "issue-013",
+      "title": "Crumpet Forge Blast Inquiry Stalled After Inspectors Eat Key Forensic Batter",
+      "stageBanner": "BOARD OF ACCIDENTAL COMBUSTION",
+      "propType": "radar",
+      "article": {
+        "deck": "A mysterious yeasty blast at the industrial griddle leaves investigators without evidence after high tea.",
+        "byline": "By Inspector H. O. Crumb, Forensic Gastronomy",
+        "dateline": "OVEN DISTRICT —",
+        "category": "Industrial Mishaps",
+        "paragraphs": [
+          "A high-level commission appointed to determine why Vat Number 4 at the Municipal Crumpet Works erupted into the stratosphere has run into procedural paralysis. The investigative committee, dispatched to preserve batter fragments, reportedly brewed tea and toasted all remaining samples over charcoal braziers.",
+          "The chief chemist insisted that tasting the evidence was the only reliable method to establish whether yeast ratios complied with statutory aeration standards.",
+          "International pancake consultants have been summoned to reconstruct the blast pattern using raspberry preserves and butter calipers."
+        ],
+        "pullQuote": "“The evidence was exceptionally light, airy, and delicious with apricot marmalade.”",
+        "cartoonCaption": "Inspectors dusting flour footprints accidentally drop butter knives into the crater."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Where is Exhibit A from the boiler room?",
+          "grimMood": "deadpan",
+          "beamMood": "shocked",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It had an exquisite honeycomb texture, Grim. We could not allow it to turn stale.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "You consumed the explosion's focal point!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "In the line of duty, Grim! Science demands sacrifice and strawberry jam.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-013-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "aviation",
+      "title": "Cloud Clearance",
+      "setting": "Control Tower 3, Skyway Authority.",
+      "dialogue": [
+        {
+          "speaker": "TOWER",
+          "line": "Airship 4, your altitude is overlapping with the municipal flagpole."
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Can the flagpole lower its pennant three inches?"
+        },
+        {
+          "speaker": "TOWER",
+          "line": "The flagpole lacks rudder control, Captain.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Barnaby P. Quirk, Cloud Registry"
+    },
+    {
+      "id": "issue-013-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "aviation",
+      "title": "Baggage Velocity",
+      "setting": "Zeppelin Baggage Transfer Station.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Excuse me, where is my wicker trunk bound for Glasgow?"
+        },
+        {
+          "speaker": "PORTER",
+          "line": "Technically, madam, it is currently orbiting over Munich."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Is that standard procedure?"
+        },
+        {
+          "speaker": "PORTER",
+          "line": "Only for trunks packed with buoyant woolen blankets.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Trudge, Skyway Terminal"
+    },
+    {
+      "id": "issue-013-laugh-3",
+      "rubric": "Office Chronicles",
+      "category": "work",
+      "title": "The Strategic Silence",
+      "setting": "Department of Common Sense, Committee Room 4.",
+      "dialogue": [
+        {
+          "speaker": "SUPERVISOR",
+          "line": "Who authorized this expenditure of forty pounds for decorative brass clips?"
+        },
+        {
+          "speaker": "JUNIOR CLERK",
+          "line": "The requisition form did not explicitly forbid elegance, sir."
+        },
+        {
+          "speaker": "SUPERVISOR",
+          "line": "From now on, elegance is strictly non-reimbursable.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Miss Higgins, Ledger Division"
+    },
+    {
+      "id": "issue-013-laugh-4",
+      "rubric": "Office Chronicles",
+      "category": "work",
+      "title": "Memo Longevity",
+      "setting": "Bureau of Perpetual Reviews Hallway.",
+      "dialogue": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "line": "Minister Grim, did you review the urgent circular I posted in 2018?"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "line": "I am currently finishing the urgent circulars of 1994, Beam."
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "line": "Splendid! You are twelve years ahead of target.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Lower Archives"
+    },
+    {
+      "id": "issue-013-laugh-5",
+      "rubric": "Laughter, the Best Medicine",
+      "category": "everyday",
+      "title": "Puddle Sovereignty",
+      "setting": "Outside Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "PEDESTRIAN",
+          "line": "Pardon me, neighbor, but you stepped in my reflected umbrella."
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "The rainwater is public property up to three inches deep!"
+        },
+        {
+          "speaker": "PEDESTRIAN",
+          "line": "Not when my likeness is rippling upon its surface, good sir.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Lady Prudence, Cobblestone Watch"
+    },
+    {
+      "id": "issue-013-laugh-6",
+      "rubric": "Laughter, the Best Medicine",
+      "category": "everyday",
+      "title": "The Bakery Conundrum",
+      "setting": "Budget Barn Supermarket, Pastry Aisle.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "Are these rolls yesterday's or today's?"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Depending on your philosophy of time, they are tomorrow's crumbs."
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "I will take three units of the future, please.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Crump, Baker’s Row"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Midnight Quills",
+      "headline": "Watch the parliamentary candles.",
+      "forecast": "An urge to attach seventy amendments to your grocery list will overwhelm you. Resist adding ornamental turns to simple cabbage orders.",
+      "luckyItem": "Wicker desk blotter",
+      "threatLevel": "Mild (Ink Spatter)",
+      "avoid": "Midnight committee meetings"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Central Biscuit Vault",
+      "headline": "A long-term pastry is coming your way.",
+      "forecast": "You will receive an official document promising great things in eighty years. Do not eat the wax seal; it carries no nutritional value.",
+      "luckyItem": "Tin biscuit canister",
+      "threatLevel": "Low (Slow Compounding)",
+      "avoid": "Premature biscuit redemption"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Cog-Work Dialers",
+      "headline": "Your telephone may develop opinions.",
+      "forecast": "Automated switchboards will mistake your cheerful sigh for a formal petition to re-pave the promenade. Keep conversations monosyllabic.",
+      "luckyItem": "Rotary crank handle",
+      "threatLevel": "High (Accidental Invasions)",
+      "avoid": "Polite machine coughs"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Antique Napkins",
+      "headline": "Cartographic discoveries await your cellar.",
+      "forecast": "A mustard stain on your tea saucer will resemble an uncharted archipelago. The duck sanctuary will assert ownership before lunchtime.",
+      "luckyItem": "Mustard pot",
+      "threatLevel": "Moderate (Disputed Shoals)",
+      "avoid": "Border negotiations with mallards"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Overdue Atlas Files",
+      "headline": "Your past library crimes will be pardoned.",
+      "forecast": "A book borrowed during the previous reign may safely emerge from beneath your wardrobe. The librarian's stamp is gentle today.",
+      "luckyItem": "Expired card sleeve",
+      "threatLevel": "Negligible (Yule Amnesty)",
+      "avoid": "False mustaches in reading rooms"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Chiron & Aerated Batter",
+      "headline": "Industrial fermentation requires caution.",
+      "forecast": "An attempt to make a tidy crumpet will result in an impressive atmospheric phenomenon. Ensure preserves are applied immediately.",
+      "luckyItem": "Toasting fork",
+      "threatLevel": "Volatile (High Yeast Pressure)",
+      "avoid": "Over-toasted exhibits"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Wheelbarrow Drifting",
+      "headline": "Recreational velocity is severely regulated.",
+      "forecast": "The authorities will examine your parlor games for excessive enthusiasm. Keep your dice rolls dignified and your cabbages stationary.",
+      "luckyItem": "Cardboard token",
+      "threatLevel": "Mild (Borough Fines)",
+      "avoid": "Sharp cornering with barrows"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & The Tiny Mouse Lawyer",
+      "headline": "A small advocate enters your periphery.",
+      "forecast": "A remarkably tiny gentleman in tweed will review your morning mail for jurisdictional errors. Offer cheese to secure favorable counsel.",
+      "luckyItem": "Miniature briefcase",
+      "threatLevel": "Legalistic (Microscopic Subpoenas)",
+      "avoid": "Ignoring footnote seventeen"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Midnight Recess",
+      "headline": "Sleep will be granted by procedural motion.",
+      "forecast": "You will attempt to adjourn before your slippers grow cold. Beware of Director Beam hiding in the curtains with another agenda.",
+      "luckyItem": "Velvet nightcap",
+      "threatLevel": "Drowsy (Heavy Gaveling)",
+      "avoid": "Yielding the floor after 2:00 AM"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Subterranean Granaries",
+      "headline": "Your spreadsheets require tallow illumination.",
+      "forecast": "Auditors will discover that your personal records span back to the early iron age. Claim historical preservation status immediately.",
+      "luckyItem": "Parchment weight",
+      "threatLevel": "Bureaucratic (Form 404-J)",
+      "avoid": "Modern digital calculations"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Skyway Pennants",
+      "headline": "High-altitude obstacles loom in low fog.",
+      "forecast": "Your daily commute will cross paths with an airship tethered to a church spire. Bow courteously and give way to the helium.",
+      "luckyItem": "Brass telescope",
+      "threatLevel": "Airborne (Tangled Cables)",
+      "avoid": "Tall municipal hats"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Puddle Registry",
+      "headline": "Reflected umbrellas require proper title deeds.",
+      "forecast": "Rainwater will reflect your finest ambitions. Step lightly around wet flagstones lest you inadvertently annex neighboring terrain.",
+      "luckyItem": "Galoshes with buckles",
+      "threatLevel": "Damp (Puddle Squabbles)",
+      "avoid": "Stepping on neighborly reflections"
+    }
+  ]
+}
