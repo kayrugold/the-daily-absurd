@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-014",
+    "editionDate": "2026-12-21",
+    "shortLabel": "Issue 014 · CHIP EMBARGO",
+    "issueBadge": "Issue No. 014 · December 21, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / DIPLOMATIC DOUGH",
+    "coverTag": "Silicon Diplomacy · Daily Ink Edition",
+    "coverCaption": "Minister Grim inspects a microscopic calculating biscuit with a brass loupe, while Director Beam debates whether it was baked in the Northern Territories or the Far Archipelago.",
+    "coverSketchId": "issue-014-cover-silicon-biscuit-jurisdiction",
+    "tickerHeadlines": [
+      "BUREAU DECLARES CRUMPET-SIZED MICROPROCESSORS SUBJECT TO MARITIME PASTRY TARIFFS",
+      "GIFT RE-SELLING COMMENCED AT 6:00 AM BEFORE WRAPPING PAPER TOUCHES GROUND",
+      "ANCIENT MOSAIC UNEARTHED BENEATH PARKING LOT CONFIRMS ANCESTORS ALSO HATED COMMITTEE MEETINGS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-014-side1-ancient-detention-mosaic",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "ARCHAEOLOGICAL INQUIRY",
+        "title": "Ancient Mosaic Proves Ancestral Lecturers Were Equally Tedious",
+        "summary": "Excavators beneath the municipal grammar school uncover an ancient stone mosaic depicting a philosopher scolding a sleeping apprentice.",
+        "ctaLabel": "Inspect mosaic"
+      },
+      {
+        "id": "issue-014-side2-continental-foot-ball-strategist",
+        "theme": "gold",
+        "eyebrow": "TACTICAL OVERHAUL",
+        "title": "Ministry Appoints Foreign Tactician to Teach Squad Existential Kicking",
+        "summary": "The National Foot-Ball Committee hires an enigmatic continental grandmaster who pledges to introduce philosophical passing drills.",
+        "ctaLabel": "View play"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-014-strip1-the-compute-calorie-tax",
+        "episode": "Episode 01",
+        "category": "Energy Crisis",
+        "title": "Grand Calculating Engines Demand Entire Coal Basin to Draft Three-Line Memo",
+        "summary": "Tech barons complain that thinking machines require more steam than fifty textile mills.",
+        "ctaLabel": "Calculate steam",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-014-strip2-the-redacted-gala-ledger",
+        "episode": "Episode 02",
+        "category": "Secrets & Spatulas",
+        "title": "Town Braces as Court Orders Unsealing of the High Society Faux Pas Ledger",
+        "summary": "The Grand Archivist is sued over the unsealing of the notorious Black Book of Gala Blunders.",
+        "ctaLabel": "Inspect ledger",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-014-strip3-frost-bears-in-the-fountain",
+        "episode": "Episode 03",
+        "category": "Wildlife Affairs",
+        "title": "Two Polar Bears Arrive via Drifting Ice, Demand Immediate Residency Papers",
+        "summary": "Two stray glacial frost-bears wander into the town ornamental pond, causing immediate zoning friction.",
+        "ctaLabel": "Follow tracks",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-014-cover-silicon-biscuit-jurisdiction": {
+      "id": "issue-014-cover-silicon-biscuit-jurisdiction",
+      "issueId": "issue-014",
+      "title": "Grand Dispute Over Calculating Biscuit Borders Shakes Ministry",
+      "stageBanner": "DEPARTMENT OF ECONOMIC CONFUSION",
+      "propType": "button",
+      "article": {
+        "deck": "Whitehall officials plunge into cartographic paralysis after determining that microscopic memory wafers baked offshore may technically count as domestic shortbread.",
+        "byline": "By Barnaby P. Quirk, Chief Pastry & Semiconductor Correspondent",
+        "dateline": "LOWER PUDDLEBURY —",
+        "category": "Diplomatic Tangles",
+        "paragraphs": [
+          "A fierce geopolitical storm broke out this morning inside the Department of Economic Confusion after Minister Grim announced that high-speed calculating wafers, previously believed to hail from the sovereign archipelago of Scone-on-the-Reef, are geographically identical to mainland shortbread. The declaration instantly upended three decades of maritime biscuit jurisprudence and stranded ninety cargo crates of micro-circuitry at the docks.",
+          "Director Beam countered that to treat a sub-atomic silicon wafer as a baked confection violates the Sugar Protocol of 1884, particularly since these specific wafers do not crumble when dunked in Earl Grey tea. 'If it can calculate twenty quadrillion long-division equations per second,' Beam argued, tapping his clipboard, 'it is either a clerk with very small spectacles or a foreign contraband engine.'",
+          "At press time, a tiny mouse lawyer representing the United Association of Wafer Bakers had filed an injunction, demanding that all computational chips be seasoned with ginger before crossing the territorial waters, thereby securing their status as dessert."
+        ],
+        "pullQuote": "“If we allow thinking wafers to cross without jam, the entire border becomes a tea party.”",
+        "cartoonCaption": "Editorial Cartoon — Minister Grim insists that if a microchip fits in a teacup, it belongs to the Crown."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Look at this silicon wafer, Beam! It was baked on an offshore sandbar. That makes it legally a muffin!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Muffins do not perform matrix multiplication at five gigahertz, Minister. It is an unlicensed thinking engine.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then we slap a seventy percent butter excise on it and pray the continentals don't notice!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late. The tiny mouse lawyer has already registered the wafer as an emotional support crumpet.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-014-spread-the-pre-unwrapping-arbitrage": {
+      "id": "issue-014-spread-the-pre-unwrapping-arbitrage",
+      "issueId": "issue-014",
+      "title": "Town Opens Secondary Futures Market for Unopened Festive Gifts",
+      "stageBanner": "BUDGET BARN CLEARING HOUSE",
+      "propType": "postit",
+      "article": {
+        "deck": "Citizens bypass holiday joy entirely, trading untouched boxes of woollen mittens for hard currency based purely on barcode acoustics and box weight.",
+        "byline": "By Penelope Plink, Market Arbitrage Specialist",
+        "dateline": "GREATER CHILLINGTON —",
+        "category": "Festive Commerce",
+        "paragraphs": [
+          "In what economists are heralding as the most efficient holiday season since the Victorian coal barter, residents of Greater Chillington have established a formal secondary exchange for gifts before the decorative ribbon has even been snipped. Under strict municipal guidelines, presents must retain their original manufacturer tags to trade at spot market value.",
+          "The operation, centered in the frozen car park behind Budget Barn, allows recipients of novelty socks and artisanal pear chutneys to exchange parcel tickets directly for winter heating credits. 'Why wait until Boxing Day to discover your aunt purchased you an ultrasonic garlic peeler?' remarked floor trader Barnaby Quirk. 'By trading on cubic displacement alone, we realize maximum liquidity.'",
+          "The Department of Common Sense warned, however, that unvetted speculative trading on cylindrical packages has led to a run on suspected shortbread tins, many of which later turned out to contain nothing more than scented decorative sawdust."
+        ],
+        "pullQuote": "“The purest gift is the one whose tape was never violated by human curiosity.”",
+        "cartoonCaption": "Sunday Spread — The frantic floor of the Unopened Knitwear Exchange."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam, they are trading unopened rectangular parcels like sovereign treasury bonds!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "RUSTLE!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It preserves the manufacturer's warranty, Minister. Joy depreciates by forty percent the moment wrapping paper tears.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "CH-CHING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Someone just swapped an unopened fondue set for two cords of birch firewood and a goose!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "An exceptional hedge. The goose produces heat immediately; fondue merely causes civic regret.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-014-side1-ancient-detention-mosaic": {
+      "id": "issue-014-side1-ancient-detention-mosaic",
+      "issueId": "issue-014",
+      "title": "Ancient Mosaic Proves Ancestral Lecturers Were Equally Tedious",
+      "stageBanner": "EXCAVATION PIT FOUR",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Trowel-wielding scholars unearth proof that ancient academies suffered from identical three-hour afternoon syllabi.",
+        "byline": "By Dr. Hesperus Vane, Relic Appraiser",
+        "dateline": "OLD PERIPATETICA —",
+        "category": "Antiquities",
+        "paragraphs": [
+          "Archaeologists digging beneath the gymnasium tarmac have revealed a sprawling second-century mosaic depicting what appears to be the legendary philosopher Epictetus the Verbose pointing an accusatory finger at a young conqueror carving crude graffiti into an olive-wood bench.",
+          "The stone tiles, preserved beneath layers of chalk and crushed gravel, render with startling fidelity the universal expression of youth enduring a mandatory discourse on metaphysics. 'The craftsmanship is sublime,' noted lead excavator Barnaby P. Quirk. 'You can clearly see the pupil rolling his eyes in Greek marble.'",
+          "The Ministry has already declared the mosaic a protected historical monument, thereby indefinitely halting construction on the new staff bicycle shed."
+        ],
+        "pullQuote": "“Three thousand years of human progress, and the posture of boredom remains identical.”",
+        "cartoonCaption": "Editorial Sketch — Stone tiles capture ancient youth daydreaming about catapults."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Quirk, did you find treasure under the gym floor or merely more historical dust?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "A sixty-foot mosaic of an ancient schoolmaster explaining fractions, Minister. It is terrifyingly vivid.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "CLINK!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can we pave over it before the Department of Heritage demands we wear felt slippers?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late. The tiny mouse lawyer has declared it an ancestral sacred lecture hall.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-014-side2-continental-foot-ball-strategist": {
+      "id": "issue-014-side2-continental-foot-ball-strategist",
+      "issueId": "issue-014",
+      "title": "Ministry Appoints Foreign Tactician to Teach Squad Existential Kicking",
+      "stageBanner": "MUNICIPAL STADIUM DRESSING ROOM",
+      "propType": "ballot",
+      "article": {
+        "deck": "New head coach forbids all forward scoring until players fully contemplate the moral burden of the leather sphere.",
+        "byline": "By Nigel Cleats, Athletic Grievance Reporter",
+        "dateline": "MUDDY-ON-THE-PITCH —",
+        "category": "Sporting Reform",
+        "paragraphs": [
+          "In a desperate bid to qualify for the Pan-Continental Cup, the National Foot-Ball Board has appointed renowned Iberian tactician Maestro Roberto de la Spongia. Known for his immaculately tailored trench coats, the Maestro immediately abolished traditional running drills in favor of silent meditation beside the corner flag.",
+          "'We do not kick the ball to score,' the Maestro announced through an interpreter. 'We pass the ball sideways to interrogate space itself. When space confesses its emptiness, only then do we permit a gentle nudge toward the goalkeeper.'",
+          "Longtime supporters expressed bewilderment after Tuesday's open training session consisted of forty-five minutes of defender posture inspection, followed by a lecture on maritime cartography."
+        ],
+        "pullQuote": "“A goal is merely an aggressive conclusion to what should have been a polite debate.”",
+        "cartoonCaption": "Editorial Sketch — The new coach diagrams an infinite defensive triangle."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Our foot-ballers haven't touched a ball in four days! They are sketching rectangles in the mud!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is high European tactics, Minister. He is tiring the opposition through sheer philosophical exhaustion.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "WHISTLE!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They lost three-nil to a team of off-duty railway porters yesterday afternoon!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Yes, but our possession of the moral high ground was upwards of eighty-two percent.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUMP!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-014-strip1-the-compute-calorie-tax": {
+      "id": "issue-014-strip1-the-compute-calorie-tax",
+      "issueId": "issue-014",
+      "title": "Grand Calculating Engines Demand Entire Coal Basin to Draft Three-Line Memo",
+      "stageBanner": "BOILER ROOM OF PROGRESS",
+      "propType": "switch",
+      "article": {
+        "deck": "The Skyway Authority proposes an emergency electricity tariff on automated brains writing rhyming couplets.",
+        "byline": "By Silas Watt, Mechanical Oversight",
+        "dateline": "UPPER COGVALE —",
+        "category": "Steam & Circuits",
+        "paragraphs": [
+          "Industrial chiefs sounded the alarm this morning after the Grand Municipal Calculating Machine consumed three thousand tonnes of anthracite coal solely to generate a polite apology for a delayed train.",
+          "Director Beam warned that the 'compute calorie consumption' of modern automated scribes now exceeds the caloric intake of the entire northern railway system. 'We are boiling lakes to teach a brass cabinet how to sound mildly sympathetic,' he argued.",
+          "The Board of Perpetual Reviews has proposed a chimney surcharge on every rhetorical flourish produced by artificial minds, sparking an immediate protest from mechanical poets across the county."
+        ],
+        "pullQuote": "“Never has so much steam been discharged for so little substance.”",
+        "cartoonCaption": "Strip Cartoon — A brass thinking engine belches black smoke to spell 'HELLO'."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The brass brain just boiled three municipal reservoirs to summarize our lunch menu!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "HISS!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Yes, Minister, but it described the boiled turnip with magnificent poetic cadence.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CLANK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We cannot run an empire on turnip sonnets while the streetlamps go dark!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I shall draft a memo restricting its vocabulary to eight monosyllabic grunts.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-014-strip2-the-redacted-gala-ledger": {
+      "id": "issue-014-strip2-the-redacted-gala-ledger",
+      "issueId": "issue-014",
+      "title": "Town Braces as Court Orders Unsealing of the High Society Faux Pas Ledger",
+      "stageBanner": "HIGH REGISTRY OF SCANDALS",
+      "propType": "committee",
+      "article": {
+        "deck": "Socialites flee to the countryside as judges threaten to publish names of those who spilled gravy on the Duchess's velvet cushion.",
+        "byline": "By Lady Prudence Clatter, High Society Watch",
+        "dateline": "UPPER CRUMBLE —",
+        "category": "Civic Intrigue",
+        "paragraphs": [
+          "Panic swept through the fashionable salons of Upper Crumble today after the Magistrates of Perpetual Reviews ordered the unsealing of the Infamous 2018 Dinner Party Dossier.",
+          "The volume, bound in black morocco leather and kept under double lock, contains verbatim transcripts of unseemly toasts, counterfeit aristocrats, and the identity of the person who hid smoked salmon behind the upright piano.",
+          "The Tiny Mouse Lawyer, acting on behalf of several prominent aldermen, appeared in court waving an inkpot, arguing that releasing the names would irrevocably damage the nation's fragile cheese-dip stability."
+        ],
+        "pullQuote": "“The truth must come out, provided it does not implicate anyone with a yacht.”",
+        "cartoonCaption": "Strip Cartoon — Aristocrats desperately attempt to eat pages from an oversized ledger."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Beam! If that dossier opens, everyone will know who took the golden punch ladle!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GASP!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I have already applied three coats of black archival lacquer over your signature, Minister.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "What about the second page detailing the midnight trifle incident?",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "A moth conveniently consumed that entire paragraph this morning at dawn.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SNIP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-014-strip3-frost-bears-in-the-fountain": {
+      "id": "issue-014-strip3-frost-bears-in-the-fountain",
+      "issueId": "issue-014",
+      "title": "Two Polar Bears Arrive via Drifting Ice, Demand Immediate Residency Papers",
+      "stageBanner": "MUNICIPAL WATERWORKS",
+      "propType": "radar",
+      "article": {
+        "deck": "Municipal rangers attempt to classify nine-foot arctic apex carnivores under standard duck pond regulations.",
+        "byline": "By Jasper Drift, Northern Corrals",
+        "dateline": "ICETHORPE-ON-SEA —",
+        "category": "Fauna & Flounder",
+        "paragraphs": [
+          "Local authorities were thrown into administrative turmoil at dawn when two fully grown glacial bears drifted into the harbour atop a rogue ice floe and took up residence in the ornamental fountain.",
+          "Zoning inspectors initially issued a citation for unauthorized bathing outside posted hours, but abandoned the effort when the larger beast gently chewed the clipboard into splinters. 'Under Bylaw 44,' stated Ranger Quirk, 'any visitor possessing white fur and claws longer than teacups must register as an oversized swan.'",
+          "The Ministry has authorized a shipment of salted herring to coax the dignitaries back toward the Arctic Circle before the annual Boxing Day regatta commences."
+        ],
+        "pullQuote": "“They are either majestic northern sovereigns or extremely aggressive waterfowl.”",
+        "cartoonCaption": "Strip Cartoon — A municipal clerk attempts to measure a polar bear with a wooden yardstick."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why are there nine-hundred-pound snow beasts sitting on the mayor's ornamental fountain?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "GROWL!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They sailed in on a berg, Minister. They are claiming squatter rights under the Maritime Flotsam Act.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Offer them frozen cod and a free rail pass to the Greenland ferry immediately!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They rejected the rail pass. They found the second-class carriages insufficiently refrigerated.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-014-laugh-1",
+      "rubric": "Skyway Dispatch",
+      "category": "aviation",
+      "title": "Unscheduled Baggage Sorting",
+      "setting": "Overheard on the Zeppelin gantry at Aerodrome 4.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Excuse me, captain, but why is my valise tied to the exterior rudder?"
+        },
+        {
+          "speaker": "NAVIGATOR",
+          "line": "Weight distribution protocol, sir. It perfectly balances the chief steward's fruitcake."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "And if it falls over the channel?"
+        },
+        {
+          "speaker": "NAVIGATOR",
+          "line": "Then your socks will achieve supersonic velocity three minutes before the rest of us.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Featherstone, Upper Hangar"
+    },
+    {
+      "id": "issue-014-laugh-2",
+      "rubric": "Aviation Grievances",
+      "category": "aviation",
+      "title": "The Flight Plan Variance",
+      "setting": "Control Tower B during light mist.",
+      "dialogue": [
+        {
+          "speaker": "CONTROLLER",
+          "line": "Sky-Coach Seven, you are three degrees south of your designated cloud corridor."
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Understood, Tower. We were attempting to avoid a particularly gloomy flock of geese."
+        },
+        {
+          "speaker": "CONTROLLER",
+          "line": "Were the geese aggressive?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "No, but they were honking in a minor key and depressing the co-pilot.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Flap, South Perch"
+    },
+    {
+      "id": "issue-014-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Sub-Committee Logistics",
+      "setting": "Basement Meeting Room of the Bureau of Redundant Re-filing.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "We cannot adjourn until we approve the minutes from the previous meeting on approving minutes."
+        },
+        {
+          "speaker": "SECRETARY",
+          "line": "Alas, Mr. Chairman, the transcriber took down the minutes in shorthand, and the shorthand manual is sealed inside the evidence locker."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Splendid! We shall form a committee to locate the key to the shorthand manual locker.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Puddle, Clerk of Stacks"
+    },
+    {
+      "id": "issue-014-laugh-4",
+      "rubric": "The Corporate Grind",
+      "category": "work",
+      "title": "Calculating the Cost",
+      "setting": "The central accountancy desk at Budget Barn HQ.",
+      "dialogue": [
+        {
+          "speaker": "AUDITOR",
+          "line": "Why does this line item show five hundred pounds spent on 'Cognitive Friction'?"
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "That is the expense of convincing the third-floor staff to use the new brass stapler."
+        },
+        {
+          "speaker": "AUDITOR",
+          "line": "Did the friction produce any result?"
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "Yes, we are back to using twisted wire and mutual suspicion.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by L. Spindle, Ledger Row"
+    },
+    {
+      "id": "issue-014-laugh-5",
+      "rubric": "Civic Oddities",
+      "category": "everyday",
+      "title": "The Barcode Dilemma",
+      "setting": "Counter 3 at Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "Why are you weighing my jar of strawberry preserves with a set of jeweler's calipers?"
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "The label has a slight wrinkle, madam. If the scanner misses the third digit, the till treats it as an unexploded torpedo."
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "It's merely fruit and sugar!"
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Tell that to the naval reserve squad waiting behind the biscuit aisle.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Boffin, Kettle Street"
+    },
+    {
+      "id": "issue-014-laugh-6",
+      "rubric": "Pavement Chronicles",
+      "category": "everyday",
+      "title": "Winter Coat Logistics",
+      "setting": "The tram stop on High Holborn.",
+      "dialogue": [
+        {
+          "speaker": "STRANGER",
+          "line": "Pardon me, sir, but you have left the cardboard price tag dangling from your overcoat shoulder."
+        },
+        {
+          "speaker": "COMMUTER",
+          "line": "Deliberate policy, friend. If the tram heater fails, I'm returning this coat at the next stop as defective."
+        },
+        {
+          "speaker": "STRANGER",
+          "line": "And if the tram heater works?"
+        },
+        {
+          "speaker": "COMMUTER",
+          "line": "Then I trade it to the conductor for three stops' worth of dignity.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Snood, Turnstile Green"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "Tariffs Loom Over Your Pastry Selection",
+      "forecast": "An unlabelled biscuit will arrive on your tea tray under dubious sovereign pretenses. Do not attempt to compute its density; swallow it before the inspectors demand duties.",
+      "luckyItem": "A three-inch brass caliper",
+      "threatLevel": "Mild (Crumbs on Felt)",
+      "avoid": "Declaring offshore status for your lunch box"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Central Biscuit Reserve",
+      "headline": "Secondary Markets Await Your Woollen Scarf",
+      "forecast": "The stars urge you not to remove the cardboard price tag from that knitted gift. By three o'clock this afternoon, it will be worth two sacks of parsnips on the kerb exchange.",
+      "luckyItem": "Unopened cellophane wrapping",
+      "threatLevel": "Moderate (Moth Ambush)",
+      "avoid": "Untying ribbons prematurely"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Misfiled Dispatch Tubes",
+      "headline": "Dual Identities for Microscopic Components",
+      "forecast": "You will argue both sides of a zoning dispute concerning whether a turnip is legally an anchor. Both arguments will be approved by separate sub-committees simultaneously.",
+      "luckyItem": "A two-headed rubber stamp",
+      "threatLevel": "Elevated (Circular Filing)",
+      "avoid": "Signing documents in blue ink"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Municipal Fountains",
+      "headline": "Arctic Visitors Covet Your Paddock",
+      "forecast": "A sudden drop in temperature will bring strange frosty creatures to your perimeter. Greet them with smoked haddock rather than bureaucratic citations to preserve your fence.",
+      "luckyItem": "An extra-large woolen mitten",
+      "threatLevel": "Chilly (Glacial Drift)",
+      "avoid": "Arguing with beings over eight feet tall"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Society Guestlists",
+      "headline": "Redacted Records Favor Your Reputation",
+      "forecast": "The Grand Archivist will accidentally blot out your name from the List of Persons Who Sang Flat at the Mayor's Ball. Maintain an aloof, mysterious posture and accept compliments.",
+      "luckyItem": "A bottle of opaque black ink",
+      "threatLevel": "Low (Social Amnesia)",
+      "avoid": "Confessing to the dropped punch bowl"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Ceres & Ancient Mosaic Tiles",
+      "headline": "Sub-Tarmac Wisdom Disrupts Your Day",
+      "forecast": "Excavations in your immediate vicinity will uncover proof that ancient civilizations also hated Friday afternoon dispatches. Use this historical precedent to abandon work at noon.",
+      "luckyItem": "A chipped terracotta shard",
+      "threatLevel": "Persistent (Archaeological Delay)",
+      "avoid": "Sweeping floors without a trowel"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "The Scales & Barcode Scanners",
+      "headline": "Equilibrium Depends Upon Packing Peanuts",
+      "forecast": "Your internal balance will be severely tested by an unevenly wrapped cylindrical present. Weigh it against a tin of cocoa before making any binding declarations of gratitude.",
+      "luckyItem": "A jeweler's brass counterbalance",
+      "threatLevel": "Neutral (Tilt Hazard)",
+      "avoid": "Shaking boxes containing glass"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Locked Safes",
+      "headline": "The Black Book Calls for Silence",
+      "forecast": "A document marked 'Do Not Open Until 2099' will slide under your door. Slide it back out immediately, unless it includes the recipe for the Ministry's lemon shortbread.",
+      "luckyItem": "A heavy cast-iron paperweight",
+      "threatLevel": "High (Subpoena Risk)",
+      "avoid": "Looking through keyholes in Room B"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Continental Whistles",
+      "headline": "Philosophical Drills Replace Practical Action",
+      "forecast": "A foreign coach will attempt to reorganize your morning commute into an existential journey. Walk sideways across crosswalks to confuse the tram conductors.",
+      "luckyItem": "A whistle carved from pearwood",
+      "threatLevel": "Mild (Existential Fatigue)",
+      "avoid": "Kicking stationary objects with gusto"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Compute Boilers",
+      "headline": "Steam Consumption Surpasses Common Sense",
+      "forecast": "Your computational machines will demand enormous supplies of fuel to calculate simple sums. Revert to using dried beans and an abacus for all festive bookkeeping.",
+      "luckyItem": "A wooden counting frame",
+      "threatLevel": "Moderate (Boiler Scald)",
+      "avoid": "Letting automated minds write your greetings"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & High-Altitude Zeppelins",
+      "headline": "Unusual Freight Anchored to Your Horizon",
+      "forecast": "An airborne delivery will hover above your roof for three hours awaiting clearance from the Department of String. Do not wave; they will charge you landing fees.",
+      "luckyItem": "A roll of waxed hemp twine",
+      "threatLevel": "Drafty (Rudder Turbulence)",
+      "avoid": "Standing directly under ballast valves"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Salted Herring Reserves",
+      "headline": "Tides Bring Flotsam of High Value",
+      "forecast": "Something valuable but damp will wash ashore on your front step. If it has fur, feed it; if it has a barcode, list it immediately on the Chillington Exchange.",
+      "luckyItem": "A pocket guide to arctic navigation",
+      "threatLevel": "Damp (Puddle Overflow)",
+      "avoid": "Wearing slippers near maritime borders"
+    }
+  ]
+}
