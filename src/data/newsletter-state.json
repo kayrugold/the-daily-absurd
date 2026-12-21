@@ -54,5 +54,12 @@
     "emailId": "em_08v3d64jm19t5r6wfp6ywb5q36",
     "subject": "🗞️ The Daily Absurd: Parliament Burns 4,000 Tallow Candles in Last-Gasp Midnight Scramble to Legalize Tuesday",
     "idempotencyKey": "daily-absurd-newsletter-issue-013"
+  },
+  "issue-014": {
+    "status": "sent",
+    "sentAt": "2026-12-21T21:29:56.417Z",
+    "emailId": "em_19parb1t1y8nptp6g4tdge0914",
+    "subject": "🗞️ The Daily Absurd: Grand Dispute Over Calculating Biscuit Borders Shakes Ministry",
+    "idempotencyKey": "daily-absurd-newsletter-issue-014"
   }
 }
