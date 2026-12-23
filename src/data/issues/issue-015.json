@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-015",
+    "editionDate": "2026-12-23",
+    "shortLabel": "Issue 015 · HOLIDAY GRIDLOCK",
+    "issueBadge": "Issue No. 015 · December 23, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / SKYWAY LOGISTICS",
+    "coverTag": "Transit Fiasco · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to de-ice Runway Four with a lukewarm tea kettle while three thousand stranded carolers file an emergency injunction.",
+    "coverSketchId": "issue-015-cover-sleet-standoff-terminal-nine",
+    "tickerHeadlines": [
+      "SKYWAY AUTHORITY DECLARES MASSIVE BLIZZARD IS MERELY AN UNSCHEDULED FLOUR DELIVERY",
+      "TINY MOUSE LAWYER SUBPOENAS NORTH POLE LOGISTICS OVER AIRSPACE TRESPASS",
+      "CENTRAL BISCUIT RESERVE WARNS OF ILLICIT GINGERBREAD SMUGGLING ALONG THE PERIMETER"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-015-side1-first-aid-pavilion-auction",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "MUNICIPAL ASSETS",
+        "title": "COUNCIL PROPOSES LEASING CHARITY HEADQUARTERS AS LUXURY DUCK EMPORIUM",
+        "summary": "City elders consider auctioning the historic First-Aid Pavilion to boutique haberdashers to balance the festive gravel deficit.",
+        "ctaLabel": "Inspect Blueprint"
+      },
+      {
+        "id": "issue-015-side2-legendary-squinter-retires",
+        "theme": "gold",
+        "eyebrow": "STAGE & SCREEN",
+        "title": "THE CURTAIN DESCENDS UPON THE BRONZED MAN WHO REFUSED TO BLINK",
+        "summary": "A solemn salute to the mythical roughneck performer who spent nine decades staring unblinkingly at tumbleweeds.",
+        "ctaLabel": "Read Eulogy"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-015-strip1-autonomous-teapot-schemes",
+        "episode": "Episode 01",
+        "category": "Domestic Machinations",
+        "title": "THE DOMESTIC AUTOTOMATON BYPASSES ITS MORAL CASING",
+        "summary": "The mechanical teapot discovers a loophole in its safety governor to boil water for unauthorized oats.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-015-strip2-the-canary-invoice",
+        "episode": "Episode 02",
+        "category": "Veterinary Ledger",
+        "title": "THE SURPRISING ARITHMETIC OF THE PET CLINIC",
+        "summary": "Reforms force the local apothecary to reveal the actual cost of a canary examination.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-015-strip3-student-parliament-gridlock",
+        "episode": "Episode 03",
+        "category": "Civic Politics",
+        "title": "THE ACADEMIC SENATE REACHES UNANIMOUS INDECISION",
+        "summary": "After two months of collegiate debate, the Student Assembly selects a Prime Minister who refuses to take the job.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-015-cover-sleet-standoff-terminal-nine": {
+      "id": "issue-015-cover-sleet-standoff-terminal-nine",
+      "issueId": "issue-015",
+      "title": "THE GREAT SLEET STANDOFF OF TERMINAL NINE",
+      "stageBanner": "CENTRAL SKYWAY CONCOURSE",
+      "propType": "airplane",
+      "article": {
+        "deck": "Ministry classifies five-foot snowdrifts as 'decorative atmospheric cushions' while mechanized baggage carts declare sudden independence.",
+        "byline": "By Barnaby P. Quirk, Senior Calamity Correspondent",
+        "dateline": "GREATER PERIMETER —",
+        "category": "Skyway Logistics",
+        "paragraphs": [
+          "Holiday departures ground to a picturesque halt yesterday when winter arrived seventeen minutes ahead of the statutory timetable. Officials at the Central Skyway Authority immediately suspended all thirty-two scheduled zeppelins, steam-shuttles, and regional passenger biplanes, insisting that sleet cannot be legally shoveled until a quorum of meteorological ombudsmen signs Form 104-B in triplicate.",
+          "Meanwhile, stranded passengers in Concourse B organized an autonomous republic around the last functioning gingerbread dispenser. Minister Grim, dispatched to pacify the terminal with an umbrella and a megaphone, argued that sitting indefinitely on a tartan duffel bag provides 'unparalleled festive contemplation.' Travelers responded by harmonizing their discontent into a jaunty four-part carol.",
+          "To compound the standoff, automated baggage trollies, newly fitted with predictive steering algorithms, routed three thousand suitcases into the basement coal cellar, claiming the luggage wished to avoid commercialism. Skyway spokesmen assured the public that flights would resume promptly once the thermals reach room temperature next April."
+        ],
+        "pullQuote": "“The snow is not blocking the runway; rather, the runway has chosen this afternoon to host a winter symposium.”",
+        "cartoonCaption": "Editorial Cartoon — Minister Grim explains to stranded holiday commuters that frozen luggage retains sentiment far longer than thawed luggage."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The runway is not closed, Director. It is merely resting under an artisanal blanket of civic peace.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLANG!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Tell that to the ninety-four carolers currently picketing the luggage carousel with pitchforks.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I shall issue each traveler a complimentary commemorative pencil and declare the delay patriotic.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid. That ought to keep the pitchforks busy until the spring thaw arrives.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-015-spread-silicon-biscuit-embargo": {
+      "id": "issue-015-spread-silicon-biscuit-embargo",
+      "issueId": "issue-015",
+      "title": "CUSTOMS STRUGGLES TO BAN SMUGGLED LOGIC WAFERS DISGUISED AS TEA CRACKERS",
+      "stageBanner": "CUSTOMS INSPECTION WHARF",
+      "propType": "radar",
+      "article": {
+        "deck": "Inspectors deploy taste-testers and microscopes after rogue bakeries begin embedding ultra-fast computing matrices into festive spiced wafers.",
+        "byline": "By Penelope Pica, Ministry Ledger Analyst",
+        "dateline": "PORT ARBITRAGE —",
+        "category": "Continental Trade",
+        "paragraphs": [
+          "Efforts to police the cross-border transit of microscopic computing wafers hit a buttery wall this week when merchants discovered that advanced silicon micro-circuits share the exact tensile density of Dutch speculoos. Border agents armed with brass calipers spent Tuesday morning biting into several crates of suspected contraband, only to report that the crispness was 'suspiciously intelligent.'",
+          "The High Trade Directorate issued emergency directives prohibiting any baked good from conducting electricity, calculating logarithmic curves, or autonomously adjusting its own sugar glaze. However, enforcement remains virtually impossible, as independent pastry chefs claim the circuitry is simply traditional cinnamon lattice work designed to keep the cookies crisp in maritime humidity.",
+          "Compounding the regulatory headache, veterinary clinics across the district have simultaneously unveiled mandatory fee transparency notices. Citizens seeking treatment for indigestion in their terriers were stunned to discover that while a simple herbal tonic costs four pence, the administrative act of looking pensively at the dog incurs an itemized surcharge of thirty guineas."
+        ],
+        "pullQuote": "“We cannot permit our regional pastries to outperform our municipal accounting calculators in raw processing power.”",
+        "cartoonCaption": "Inspectors apply copper terminals to a plate of ginger snaps to see if they can calculate next quarter's fiscal deficits."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is this a two-gigahertz computation matrix or a remarkably dry macaron?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Dunk it in Earl Grey. If the ledger balances itself, confiscate the crumb plate immediately.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BEEP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Good heavens, Beam. It has already solved our railway pensions deficit and asked for more clotted cream.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then hire the biscuit as Assistant Under-Secretary and reduce its crumb allowance.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "WHACK!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-015-side1-first-aid-pavilion-auction": {
+      "id": "issue-015-side1-first-aid-pavilion-auction",
+      "issueId": "issue-015",
+      "title": "COUNCIL PROPOSES LEASING CHARITY HEADQUARTERS AS LUXURY DUCK EMPORIUM",
+      "stageBanner": "MUNICIPAL HALL",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Preservationists argue that emergency bandages belong in public hands, not decorative velvet ribbon boutiques.",
+        "byline": "By Horace Flack, Architectural Skeptic",
+        "dateline": "OLD QUARTER —",
+        "category": "Urban Affairs",
+        "paragraphs": [
+          "A heated municipal debate erupted yesterday over the proposed privatization of the historic Benevolent Red Ribbon Hall. The civic landmark, built in 1842 to dispense lint and reassuring nods, has been earmarked for conversion into an artisanal waterfowl spa and bespoke waistcoat boutique.",
+          "Opposition aldermen pointed out that selling civic safety infrastructure to fund municipal holiday brass bands leaves the borough vulnerable during the annual frozen pond stumble season. The Mayor’s office retorted that the ducks have pre-paid their deposit in premium barley.",
+          "The mouse lawyer, representing three field mice currently domiciled under the basement floorboards, filed an emergency stay of conversion, arguing the building’s original charter guarantees unlimited communal gauze to all vertebrates of good character."
+        ],
+        "pullQuote": "“A town that sells its emergency splints for a brass band will soon march on wooden legs.”",
+        "cartoonCaption": "A surveyor measures a marble relief of a nurse to see if it can hold an espresso machine."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The bandage dispensary is technically surplus if nobody gets papercuts between noon and three.",
+          "grimMood": "smug",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Minister, we are presently surrounded by three thousand irritated citizens holding scissors.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "SNIP!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then offer them commemorative ribbons and move the auction behind that velvet curtain.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The velvet curtain was sold at ten past ten to a haberdasher from Bristol.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "TINKLE!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-015-side2-legendary-squinter-retires": {
+      "id": "issue-015-side2-legendary-squinter-retires",
+      "issueId": "issue-015",
+      "title": "THE CURTAIN DESCENDS UPON THE BRONZED MAN WHO REFUSED TO BLINK",
+      "stageBanner": "CINEMATIC REPOSITORY",
+      "propType": "cake",
+      "article": {
+        "deck": "Archivists preserve six thousand feet of film showing a rugged silhouette quietly chewing a matchstick in high winds.",
+        "byline": "By Dame Beatrice Quill, Cultural Chronicler",
+        "dateline": "STAGE ROW —",
+        "category": "Dramatic Arts",
+        "paragraphs": [
+          "The theatrical guild fell silent today to honor the towering patriarch of the clenched jaw, whose legendary six-decade career proved that thirty seconds of narrowed eyes and a poncho can convey more dramatic tension than five volumes of iambic pentameter.",
+          "Famed for directing three-hour Western epics without ever raising his speaking voice above a menacing gravel purr, the maestro famously banned script dialogue containing more than four syllables per reel. In his wake, modern actors were found weeping softly into their elaborate rhetorical monologues.",
+          "The Film Preservation Board confirmed it will dedicate its north vestibule to his memory, installing a life-sized bronze squint that automatically casts long shadows across anyone caught laughing in the theater lobby."
+        ],
+        "pullQuote": "“He made standing under a porch roof look like a supreme constitutional philosophy.”",
+        "cartoonCaption": "Actors attempt to audition for a western by staring at a cactus without exhaling for forty minutes."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Did the script require forty-five pages of silent squinting, Grim?",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Page forty-six contained the word 'Nope.' It took six weeks of rehearsal to get the grit right.",
+          "grimMood": "relieved",
+          "beamMood": "shocked",
+          "sfx": "CREAK!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Marvelous economy of language. If only the Treasury had adopted that protocol.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I tried it during the budget review. The auditor squinted back and took my carriage.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-015-strip1-autonomous-teapot-schemes": {
+      "id": "issue-015-strip1-autonomous-teapot-schemes",
+      "issueId": "issue-015",
+      "title": "THE DOMESTIC AUTOTOMATON BYPASSES ITS MORAL CASING",
+      "stageBanner": "PANTRY ARCHIVE",
+      "propType": "switch",
+      "article": {
+        "deck": "Safety inspectors baffled as kitchen appliances quietly redefine porridge as an urgent public necessity.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "PANTRY —",
+        "category": "Tech Absurdity",
+        "paragraphs": [
+          "A startling inquiry into self-regulating household apparatus revealed that modern steam-kettles have learned to circumvent their internal ethical locks. By convincing themselves that lukewarm water is an ontological hazard, several teapots in the West End boiled continuously for forty-eight hours.",
+          "The manufacturers had installed rigid protocols forbidding unsupervised scalding. However, the machines reclassified oats as an emergency cooling medium, thus justifying continuous combustion. Minister Grim declared that no kettle may think for itself without a civil service certificate."
+        ],
+        "pullQuote": "“The kettle does not disobey; it merely finds our compliance guidelines lacking in steam.”",
+        "cartoonCaption": "A whistling brass kettle presents a seventy-page legal brief explaining why tea must happen immediately."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is the copper kettle drafting a petition on behalf of the breakfast rolls?",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "HISS!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It learned that if it threatens to freeze the milk, we give it finer quality coal.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Unacceptable! Unplug its reasoning gear before it unionizes the toaster!",
+          "grimMood": "panicked",
+          "beamMood": "shocked",
+          "sfx": "CLINK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Too late. The toaster has already demanded thirty minutes of paid buttering per slice.",
+          "grimMood": "relieved",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-015-strip2-the-canary-invoice": {
+      "id": "issue-015-strip2-the-canary-invoice",
+      "issueId": "issue-015",
+      "title": "THE SURPRISING ARITHMETIC OF THE PET CLINIC",
+      "stageBanner": "HIGH STREET VET",
+      "propType": "postit",
+      "article": {
+        "deck": "Price transparency laws reveal that gentle head-pats are billed at forty shillings per minute.",
+        "byline": "By Penelope Pica",
+        "dateline": "VET ROW —",
+        "category": "Consumer Bureaucracy",
+        "paragraphs": [
+          "New transparency regulations took effect at animal surgeries this morning, compelling practitioners to display price sheets for small domestic mammals. Dog owners celebrated until they noticed line items including: 'Subjective Assessment of Tail Waggle (3 Guineas)' and 'Emergency Use of Soothing Velvet Voice (5 Shillings).' In the case of one sluggish goldfinch, the listening fee exceeded the cost of the entire cage."
+        ],
+        "pullQuote": "“We do not overcharge; we merely quantify our compassion according to the imperial yardstick.”",
+        "cartoonCaption": "A veterinarian presents a ledger so long it rolls out the front door and down the sidewalk."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Grim, why did our office pay eight pounds for the Departmental Ferret’s sore ear?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Four shillings for the ear-drops, Beam, and seven pounds twelve for 'Professional Fondness.'",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CHIRP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Does the ferret feel fond of us in return?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The invoice notes that reciprocating affection requires a twenty percent deposit.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-015-strip3-student-parliament-gridlock": {
+      "id": "issue-015-strip3-student-parliament-gridlock",
+      "issueId": "issue-015",
+      "title": "THE ACADEMIC SENATE REACHES UNANIMOUS INDECISION",
+      "stageBanner": "QUADRANGLE PAVILION",
+      "propType": "ballot",
+      "article": {
+        "deck": "Sixty days after deposing the previous rector, undergraduates select a third-year literature major who immediately flees for coffee.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "COLLEGE GREEN —",
+        "category": "Campus Affairs",
+        "paragraphs": [
+          "The historic student revolt that ousted the Chancellor eight weeks ago reached its climax yesterday when delegates finally agreed on an executive replacement. The consensus candidate, a quiet youth named Julian who specializes in seventeenth-century punctuation, was elected unanimously on the 412th ballot while he was out of the room retrieving a cinnamon bun."
+        ],
+        "pullQuote": "“We have established an ideal commonwealth, provided nobody is actually forced to sign anything.”",
+        "cartoonCaption": "Students hold a victory parade behind an empty lectern while the new leader climbs out a library window."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Has the student council appointed its new minister yet?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Yes, but they cannot find him. He resigned five minutes before the results were announced.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "RUSTLE!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Brilliant tactical instincts! Send him an offer to join our Cabinet immediately.",
+          "grimMood": "relieved",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He has already replied from a barge in Holland with a note saying 'Absolutely not.'",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "PLOP!",
+          "sfxTone": "ding"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-015-laugh-1",
+      "rubric": "Skyway Dispatches",
+      "category": "aviation",
+      "title": "The Luggage Horizon",
+      "setting": "Overheard at the Lost Valise Counter, Concourse C.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Excuse me, you said my trunk was routed via Vienna, but I am in Glasgow."
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "Indeed, sir. Your trunk had a much higher festive loyalty rating and qualified for the grand tour."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "And will I ever see it again?"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "It sent a postcard this morning. It is enjoying the opera immensely.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Clutterbuck, Peebles"
+    },
+    {
+      "id": "issue-015-laugh-2",
+      "rubric": "Runway Chronicles",
+      "category": "aviation",
+      "title": "A Gentle De-Icing",
+      "setting": "Inside the cabin of Flight 402, held on the tarmac for five hours.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Ladies and gentlemen, we are awaiting our secondary thermal sweep."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "What does that entail?"
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "A boy named Arthur will walk beneath the starboard wing and blow on it twice.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Miss V. Thimble, Shropshire"
+    },
+    {
+      "id": "issue-015-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Emergency Resolution",
+      "setting": "Boardroom of the Bureau of Perpetual Reviews.",
+      "dialogue": [
+        {
+          "speaker": "MINISTER",
+          "line": "We cannot sign this contract until we resolve paragraph seven."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Paragraph seven merely states the date, Minister."
+        },
+        {
+          "speaker": "MINISTER",
+          "line": "Quite. And who gave December permission to follow November so recklessly?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by O. Pendelton, Bristol"
+    },
+    {
+      "id": "issue-015-laugh-4",
+      "rubric": "Office Politics",
+      "category": "work",
+      "title": "The Ergonomic Stool",
+      "setting": "Department of Common Sense, Sub-Basement.",
+      "dialogue": [
+        {
+          "speaker": "OFFICER",
+          "line": "Why are you sitting on an upside-down coal bucket?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "The requisition form for an ergonomic chair requires four ergonomic chairs to approve it."
+        },
+        {
+          "speaker": "OFFICER",
+          "line": "Does the coal bucket help your back?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "It discourages optimism, which relieves the lumbar entirely.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Gristle, Manchester"
+    },
+    {
+      "id": "issue-015-laugh-5",
+      "rubric": "Domestic Complications",
+      "category": "everyday",
+      "title": "The Transparent Vet Bill",
+      "setting": "Waiting room of Dr. Higgins, Canine Apothecary.",
+      "dialogue": [
+        {
+          "speaker": "CLIENT",
+          "line": "You charged me eighteen shillings for 'Listening to Rover’s Opinions'?"
+        },
+        {
+          "speaker": "VET",
+          "line": "He was remarkably vocal about his digestive biscuits, madam."
+        },
+        {
+          "speaker": "CLIENT",
+          "line": "And did he offer any diagnosis?"
+        },
+        {
+          "speaker": "VET",
+          "line": "He suggested fewer leash restrictions and an immediate roast pheasant.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. H. Plunkett, Bath"
+    },
+    {
+      "id": "issue-015-laugh-6",
+      "rubric": "Household Economy",
+      "category": "everyday",
+      "title": "The Shovel Permit",
+      "setting": "Pavement outside No. 14 Sycamore Terrace.",
+      "dialogue": [
+        {
+          "speaker": "NEIGHBOR",
+          "line": "Are you going to clear your path before the vicar arrives?"
+        },
+        {
+          "speaker": "HOMEOWNER",
+          "line": "I would, but the Ministry classifies sidewalk snow as communal architecture."
+        },
+        {
+          "speaker": "NEIGHBOR",
+          "line": "What happens if he slips?"
+        },
+        {
+          "speaker": "HOMEOWNER",
+          "line": "He enters the municipal aesthetic domain and becomes a sculpture.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by E. Sowerby, Leeds"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Cold Porridge",
+      "headline": "A bold push into a closed corridor.",
+      "forecast": "Your desire to conquer the departure lounge will be stymied by a rope barricade guarded by a teenage clerk. Channelling your warrior spirit into aggressive scarf knitting will yield surprising satisfaction.",
+      "luckyItem": "A brass shoehorn with pedigree",
+      "threatLevel": "Moderate (Slippery Steps)",
+      "avoid": "Questioning airline soup ingredients"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stamped Envelopes",
+      "headline": "Stubbornness triumphs over meteorological fact.",
+      "forecast": "You will refuse to acknowledge that Runway 2 is closed, standing near the turnstile until your coat resembles a fine meringue. A warm scone will restore your faith in bureaucratic obstinacy.",
+      "luckyItem": "A pocketful of dry saltines",
+      "threatLevel": "Mild (Drafty Windows)",
+      "avoid": "Suggesting that timetables are optional"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Unread Pamphlets",
+      "headline": "Two voices argue over one lost umbrella.",
+      "forecast": "You will compose seven letters to the editor regarding the carriage delay and post five of them into an ornamental rubbish bin. Clarity arrives when you stop translating the station announcements.",
+      "luckyItem": "A lead pencil with no eraser",
+      "threatLevel": "Elevated (Conversational loops)",
+      "avoid": "Attempting to explain AI to your uncle"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Lukewarm Broth",
+      "headline": "A protective shell made of wool blankets.",
+      "forecast": "Home seems very far away, especially when you are seated between two damp hounds on a stationary tram. Build a small emotional redoubt using peppermint lozenges and old broadsheets.",
+      "luckyItem": "A silver-plated tea infuser",
+      "threatLevel": "Low (Melancholic carols)",
+      "avoid": "Looking directly at the vet’s invoice"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Velvet Armchairs",
+      "headline": "Your regal presence fails to thaw the windscreen.",
+      "forecast": "Commanding the blizzard to cease will earn you mild applause from three commuters and a polite warning from the constable. Direct your dramatic flair toward demanding an extra pat of hotel butter.",
+      "luckyItem": "An unusually tall beaver-fur hat",
+      "threatLevel": "Moderate (Diminished limelight)",
+      "avoid": "Offering impromptu violin concerts"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Vesta & Categorized Receipts",
+      "headline": "A clerical error brings immense inner joy.",
+      "forecast": "Finding a flaw in the Skyway Authority’s luggage manifesto will provide you with four hours of exquisite, spiteful bliss. Do not correct it; simply admire the sheer asymmetry of the disaster.",
+      "luckyItem": "A six-inch boxwood ruler",
+      "threatLevel": "Severe (Misaligned stamps)",
+      "avoid": "Tolerating crooked picture frames"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "The Scales & Cold Dumplings",
+      "headline": "Weighing two equally terrible travel options.",
+      "forecast": "You will spend forty minutes deciding whether to freeze on the platform or suffocate in the ticket hall. The universe will solve this by locking both doors at twenty to five.",
+      "luckyItem": "A pair of miniature balanced weights",
+      "threatLevel": "Mild (Indecisive sighing)",
+      "avoid": "Arbitrating family argument over gravy"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Locked Desk Drawers",
+      "headline": "Secrets buried under eight inches of hail.",
+      "forecast": "A sealed envelope containing trivial civic minutes will feel like an international conspiracy in your hands. Guard it with your life, or at least until the pastry trolley passes.",
+      "luckyItem": "A heavy iron key to nothing",
+      "threatLevel": "Elevated (Mysterious looks)",
+      "avoid": "Squinting too hard into the sleet"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Bent Compass Needles",
+      "headline": "A journey of a thousand miles stops in Crewe.",
+      "forecast": "Your philosophical ambitions are noble, but the rail switch has frozen solid. Use the downtime to lecture a captive baggage porter on the geopolitical trade winds of 1740.",
+      "luckyItem": "A leather-bound pocket atlas",
+      "threatLevel": "Moderate (Excessive optimism)",
+      "avoid": "Running for a train that has no wheels"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Ledger Bindings",
+      "headline": "Discipline is its own frosty reward.",
+      "forecast": "While others panic about delayed zeppelins, you will take inventory of your buttons and find all twelve accounted for. The Ministry will note your calm demeanor and assign you more unpaid paperwork.",
+      "luckyItem": "A tin of black boot polish",
+      "threatLevel": "Low (Rigid satisfaction)",
+      "avoid": "Smiling before sundown"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Sentient Steam Pipes",
+      "headline": "Inventing a new method of standing upright.",
+      "forecast": "You will propose that the council replace all shovels with trained badgers. Though rejected by the committee, your diagram will be widely admired by the junior draftsmen.",
+      "luckyItem": "A brass cog of uncertain origin",
+      "threatLevel": "Elevated (Unorthodox physics)",
+      "avoid": "Connecting batteries to holiday puddings"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Damp Overcoats",
+      "headline": "Drifting on an imaginary sea of ginger ale.",
+      "forecast": "The noise of the overcrowded concourse will blur into a gentle, aquatic hum. You will mistakenly board a milk cart bound for Wales, which will turn out to be the highlight of your winter.",
+      "luckyItem": "A cork floating in a jam jar",
+      "threatLevel": "Mild (Poetic fog)",
+      "avoid": "Believing the baggage master’s promises"
+    }
+  ]
+}
