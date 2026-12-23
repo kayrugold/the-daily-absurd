@@ -61,5 +61,12 @@
     "emailId": "em_19parb1t1y8nptp6g4tdge0914",
     "subject": "🗞️ The Daily Absurd: Grand Dispute Over Calculating Biscuit Borders Shakes Ministry",
     "idempotencyKey": "daily-absurd-newsletter-issue-014"
+  },
+  "issue-015": {
+    "status": "sent",
+    "sentAt": "2026-12-23T19:29:14.720Z",
+    "emailId": "em_1t5da5xw899ebt8p819jqnk2zd",
+    "subject": "🗞️ The Daily Absurd: THE GREAT SLEET STANDOFF OF TERMINAL NINE",
+    "idempotencyKey": "daily-absurd-newsletter-issue-015"
   }
 }
