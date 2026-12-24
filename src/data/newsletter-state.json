@@ -68,5 +68,12 @@
     "emailId": "em_1t5da5xw899ebt8p819jqnk2zd",
     "subject": "🗞️ The Daily Absurd: THE GREAT SLEET STANDOFF OF TERMINAL NINE",
     "idempotencyKey": "daily-absurd-newsletter-issue-015"
+  },
+  "issue-016": {
+    "status": "sent",
+    "sentAt": "2026-12-24T19:25:45.654Z",
+    "emailId": "em_0g3w5dvtwb8jpsbp2gxby7zg29",
+    "subject": "🗞️ The Daily Absurd: The Great Festive Ceasefire Wobbles on Day Two",
+    "idempotencyKey": "daily-absurd-newsletter-issue-016"
   }
 }
