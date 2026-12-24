@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-016",
+    "editionDate": "2026-12-24",
+    "shortLabel": "Issue 016 · HOLIDAY TRUCE & CLOUD ",
+    "issueBadge": "Issue No. 016 · December 24, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / DIPLOMATIC FARCE",
+    "coverTag": "Foreign Affairs · Daily Ink Edition",
+    "coverCaption": "Minister Grim and Director Beam attempt to negotiate a peace treaty over a malfunctioning toaster while the sky fills with glowing cloud-servers.",
+    "coverSketchId": "issue-016-cover-holiday-truce-and-cloud-chaos",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE EXTENDS CRUMB TRUCE BY SIX MONTHS",
+      "SKYWAY AUTHORITY RESTRICTS FLIGHT SPEED OF REBELLIOUS DRONES",
+      "FANCY FRESH MARKETPLACE BANS SMART MONOCLES AMID PRIVACY PANIC"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-016-side1-smart-monocle-ban",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "POCKET MONOCLE BAN",
+        "title": "The Great Eyewear Rebellion",
+        "summary": "Smart spectacles outlawed after citizens realize they project unsolicited pop-up ads directly onto their retinas.",
+        "ctaLabel": "Inspect the lens"
+      },
+      {
+        "id": "issue-016-side2-tobacco-giant-exits",
+        "theme": "gold",
+        "eyebrow": "CORPORATE MIGRATION",
+        "title": "The Great Corporate Exodus",
+        "summary": "Tobacco giant packs up its velvet-lined smoking room and leaves the stock exchange in a staggering multibillion buyout.",
+        "ctaLabel": "Read takeover"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-016-strip1-underwater-paperwork",
+        "episode": "Episode 01",
+        "category": "Bureaucracy",
+        "title": "Submerged Red Tape",
+        "summary": "Minister Grim discovers that filing paperwork underwater requires a very specific aquatic stamp.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-016-strip2-teaching-ai-sarcasm",
+        "episode": "Episode 02",
+        "category": "Technology",
+        "title": "The Irony Circuit Failure",
+        "summary": "Director Beam tries to teach an artificial intelligence how to appreciate a sarcastic joke with disastrous results.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-016-strip3-metaphysical-train-delays",
+        "episode": "Episode 03",
+        "category": "Transit",
+        "title": "Trains Out of Time",
+        "summary": "The annual commuter train delay reaches metaphysical proportions, arriving yesterday afternoon.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-016-cover-holiday-truce-and-cloud-chaos": {
+      "id": "issue-016-cover-holiday-truce-and-cloud-chaos",
+      "issueId": "issue-016",
+      "title": "The Great Festive Ceasefire Wobbles on Day Two",
+      "stageBanner": "THE DEPARTMENT OF COMMON SENSE — WAR ROOM",
+      "propType": "button",
+      "article": {
+        "deck": "Both sides accuse each other of unauthorized carol-singing as the sky darkens with millions of floating data servers.",
+        "byline": "By Barnaby P. Quirk, Chief Truce Inspector",
+        "dateline": "THE GRAND BORDERLANDS —",
+        "category": "Diplomatic Absurdity",
+        "paragraphs": [
+          "Diplomatic channels were pushed to their absolute limits this week as the highly anticipated holiday truce ran squarely into a barrage of unexpected festive infractions. Representatives from both the Northern Ridge and the Southern Valley spent Tuesday morning frantically measuring the exact decibel levels of contested holiday carols, accusing one another of deploying aggressive jingle-bell frequencies designed to undermine moral stability.",
+          "Meanwhile, high above the diplomatic perimeter, the horizon underwent a radical aesthetic transformation. A fleet of one million AI cloud-processing towers drifted into the stratosphere, casting long digital shadows over traditional winter celebrations and threatening to replace the North Star with an automated spreadsheet generator. Citizens reported a sudden drop in ambient magic and an exponential spike in automated polite recommendations.",
+          "As the bickering continued behind closed velvet curtains, independent observers noted that the ceasefire was technically holding together largely due to universal exhaustion. The tiny mouse lawyer representing the independent pastry union successfully argued that all hostilities must pause immediately for mandatory tea time, averting a full-scale diplomatic collapse just in time for afternoon biscuits."
+        ],
+        "pullQuote": "“We agreed to halt all hostilities, but nobody said anything about aggressively cheerful tambourines.”",
+        "cartoonCaption": "Minister Grim frantically adjusting a giant clock while Director Beam calmly eats a crumpet."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They deployed unsanctioned festive cheer across the border at precisely 0800 hours!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Relax, Grim. That was just a rogue accordion player testing our acoustic resilience.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Our acoustic resilience is already hanging by a single tinsel thread, Beam!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Quiet everyone. The mouse lawyer is about to read the subsection on gingerbread liability.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-016-spread-the-great-data-sky-migration": {
+      "id": "issue-016-spread-the-great-data-sky-migration",
+      "issueId": "issue-016",
+      "title": "One Million AI Clouds Descend Upon the Realm",
+      "stageBanner": "BUREAU OF PERPETUAL REVIEWS — OBSERVATION DECK",
+      "propType": "tv-globe",
+      "article": {
+        "deck": "Local stargazers report that constellations have been entirely replaced by targeted advertising algorithms.",
+        "byline": "By Penelope Inkwell, Senior Cloud Critic",
+        "dateline": "CENTRAL OBSERVATORY —",
+        "category": "Technological Upheaval",
+        "paragraphs": [
+          "The night sky as humanity once knew it is officially undergoing a massive structural update. Engineers from the upper atmosphere division activated a staggering fleet of one million artificial intelligence data towers, transforming the serene celestial canopy into a blinking, humming corporate dashboard that insists on organizing constellations alphabetically.",
+          "Astronomers expressed profound dismay upon discovering they could no longer gaze at distant galaxies without being prompted to update their software licenses or rate their cosmic experience on a five-star scale. Traditionalists argue that the cosmos has lost its poetic mystery, replaced entirely by algorithmic efficiency and ambient background humming.",
+          "In response to public outcry, the Skyway Authority convened an emergency symposium to determine whether shooting stars now require proper filing permits and aerodynamic registration tags. Early drafts suggest that falling meteors will henceforth be classified as unauthorized high-speed parcel deliveries."
+        ],
+        "pullQuote": "“Look up at the heavens and behold the majesty of automated customer support.”",
+        "cartoonCaption": "Stargazers squinting at a constellation shaped like a giant corporate flowchart."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The Big Dipper has been rebranded as the Synergy Dip, effective immediately.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CLICK",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "What happened to the North Star? It's asking me to verify my identity via multi-factor authentication!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "BUZZ",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Progress waits for no one, Grim. Even the cosmos must optimize its profit margins.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I miss the old days when the universe was just dark and confusing without a spreadsheet.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-016-side1-smart-monocle-ban": {
+      "id": "issue-016-side1-smart-monocle-ban",
+      "issueId": "issue-016",
+      "title": "The Great Eyewear Rebellion",
+      "stageBanner": "FANCY FRESH MARKETPLACE",
+      "propType": "phone",
+      "article": {
+        "deck": "Authorities crack down on high-tech facial accessories.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "THE BAZAAR —",
+        "category": "Consumer Affairs",
+        "paragraphs": [
+          "Shoppers across the district were left blinking in sudden, unadulterated reality this morning following a sweeping legislative ban on smart spectacles. The wearable gadgets, which famously projected floating discount codes and holographic shopping lists directly into the wearer's field of view, were deemed an unacceptable hazard to public daydreaming.",
+          "Inspectors from the Department of Common Sense reported finding dozens of citizens wandering aimlessly into lampposts while trying to close invisible pop-up windows flashing above bakery displays.",
+          "Manufacturers vowed to appeal the ruling, insisting that humanity is entirely unequipped to experience the world without digital overlays and sponsored notifications."
+        ],
+        "pullQuote": "“My glasses tried to sell me toaster insurance while I was admiring a sunset.”",
+        "cartoonCaption": "A confused citizen attempting to swipe away a physical pigeon."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My spectacles just told me my left ear is overdue for a firmware update.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "PING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Consider it an opportunity for personal growth, Grim.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I cannot even blink without triggering an affiliate marketing agreement!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "WHIRR",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "That is the price of high-definition living.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-016-side2-tobacco-giant-exits": {
+      "id": "issue-016-side2-tobacco-giant-exits",
+      "issueId": "issue-016",
+      "title": "The Great Corporate Exodus",
+      "stageBanner": "BUDGET BARN BOARDROOM",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Investors scratch their heads as another heavyweight packs its golden briefcases.",
+        "byline": "By Penelope Inkwell",
+        "dateline": "FINANCIAL DISTRICT —",
+        "category": "Market Watch",
+        "paragraphs": [
+          "In a move that caught floor traders completely off guard, one of the nation's oldest purveyors of aromatic leaf products announced it is officially checking out of the public stock market in a monumental multibillion-pound buyout.",
+          "Executives were spotted wheeling out ornate mahogany humidors, velvet armchairs, and stacks of regulatory paperwork into a fleet of waiting horse-drawn carriages.",
+          "Analysts suggest the company plans to continue its operations in total privacy, far away from the judgmental gaze of quarterly shareholder meetings and moody market indices."
+        ],
+        "pullQuote": "“We are simply taking our smoke rings elsewhere.”",
+        "cartoonCaption": "Stockbrokers staring bewildered at an empty boardroom table filled with cigar ash."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They are taking their entire portfolio of vintage ash trays private.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "PUFF",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Where will the restless investors park their spare capital now?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "RATTL",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Probably in artisanal pebble futures, as per tradition.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Remarkable. Absolutely remarkable.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-016-strip1-underwater-paperwork": {
+      "id": "issue-016-strip1-underwater-paperwork",
+      "issueId": "issue-016",
+      "title": "Submerged Red Tape",
+      "stageBanner": "DEPARTMENT OF WET ARCHIVES",
+      "propType": "switch",
+      "article": {
+        "deck": "Bureaucrats take the plunge into aquatic compliance.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "THE BASEMENT —",
+        "category": "Office Life",
+        "paragraphs": [
+          "Sub-basement filing operations faced unexpected dampness yesterday when the main sprinkler system malfunctioned during a routine audit.",
+          "Staff members quickly adapted by wearing waterproof diving helmets while meticulously rubber-stamping soggy requisition forms.",
+          "The tiny mouse lawyer successfully argued that any document rendered entirely illegible by water damage is legally exempt from taxation."
+        ],
+        "pullQuote": "“The ink may run, but bureaucracy never stops.”",
+        "cartoonCaption": "A bureaucrat wearing a snorkel while reviewing a soggy pie chart."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My filing cabinet has successfully converted itself into an aquarium.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GLUB",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Consider it enhanced humidity control for your memos.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The goldfish are currently auditing my travel expenses!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "SPLASH",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Just pay them in fish flakes and keep moving.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-016-strip2-teaching-ai-sarcasm": {
+      "id": "issue-016-strip2-teaching-ai-sarcasm",
+      "issueId": "issue-016",
+      "title": "The Irony Circuit Failure",
+      "stageBanner": "CENTRAL LAB",
+      "propType": "radar",
+      "article": {
+        "deck": "Computers struggle immensely with human wit.",
+        "byline": "By Penelope Inkwell",
+        "dateline": "LAB B —",
+        "category": "Tech Humor",
+        "paragraphs": [
+          "Researchers attempted to install a sense of irony into the main departmental supercomputer this morning, resulting in a system-wide meltdown of epic proportions.",
+          "When fed the phrase 'What a lovely day for a paperwork audit,' the machine promptly generated ten thousand contradictory spreadsheets and burst into a fit of synthetic chuckling.",
+          "Experts warn that machines are still centuries away from mastering gentle sarcasm without overheating."
+        ],
+        "pullQuote": "“Error 404: Sarcasm not found in database.”",
+        "cartoonCaption": "A glowing supercomputer displaying a confused emoji."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The computer just replied with a winking face emoji to our tax deficit warning.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "BEEP",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "That is entirely unprofessional behavior for a mainframe!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "WHIRR",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is simply developing personality traits, Grim. Embrace the future.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Unplug it before it learns how to tell knock-knock jokes!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SNAP!",
+          "sfxTone": "gavel",
+          "shake": true
+        }
+      ]
+    },
+    "issue-016-strip3-metaphysical-train-delays": {
+      "id": "issue-016-strip3-metaphysical-train-delays",
+      "issueId": "issue-016",
+      "title": "Trains Out of Time",
+      "stageBanner": "PLATFORM 4",
+      "propType": "airplane",
+      "article": {
+        "deck": "Commuters discover that public transit operates on a purely theoretical timeline.",
+        "byline": "By Barnaby P. Quirk",
+        "dateline": "CENTRAL STATION —",
+        "category": "Commuter Woes",
+        "paragraphs": [
+          "Commuters at Platform 4 experienced a profound philosophical breakthrough yesterday when the 8:15 express train arrived precisely yesterday afternoon.",
+          "Station masters explained that due to unexpected friction in the space-time continuum, the locomotive had successfully bypassed the present entirely.",
+          "Passengers expressed mild annoyance, noting that their morning coffee had grown lukewarm across several distinct epochs."
+        ],
+        "pullQuote": "“Your train is delayed by approximately three dimensions.”",
+        "cartoonCaption": "Commuters checking pocket watches that are spinning wildly backwards."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The 8:15 train hasn't just arrived late; it arrived yesterday!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "WHOOSH",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "That means you can skip today's meetings entirely.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "That is surprisingly convenient, though highly irregular.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Never question a schedule that works in your favor.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-016-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Memo",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Did everyone read the eighty-page summary regarding paperclip optimization?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "I read the first three pages and concluded we need more paperclips."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Splendid! We shall form a committee to verify your findings.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-016-laugh-2",
+      "rubric": "Office Chatter",
+      "category": "work",
+      "title": "The Coffee Machine Oracle",
+      "setting": "Beside the bubbling water cooler.",
+      "dialogue": [
+        {
+          "speaker": "INTERN",
+          "line": "The coffee machine just flashed a cryptic warning symbol at me."
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "Did you offer it a polite compliment before pressing the brew button?"
+        },
+        {
+          "speaker": "INTERN",
+          "line": "I whispered sweet poetry, and now it's dispensing hot chocolate.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Vance, Boston"
+    },
+    {
+      "id": "issue-016-laugh-3",
+      "rubric": "Transit Tales",
+      "category": "aviation",
+      "title": "Cloud Navigation",
+      "setting": "Inside the Skyway Authority lounge.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Air Traffic Control says we must detour around an aggressive cumulus cloud."
+        },
+        {
+          "speaker": "COPILOT",
+          "line": "Is it angry because we forgot to blink our landing lights?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "No, it's just practicing its precipitation routines.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Higgins, Denver"
+    },
+    {
+      "id": "issue-016-laugh-4",
+      "rubric": "Terminal Jitters",
+      "category": "aviation",
+      "title": "Baggage Destiny",
+      "setting": "Carrousel Number Three.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "My suitcase has been circling this belt for three consecutive hours."
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "That means it's still deciding whether it likes your vacation destination."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Tell it I already booked the hotel non-refundable!",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Brooks, Seattle"
+    },
+    {
+      "id": "issue-016-laugh-5",
+      "rubric": "Street Smart",
+      "category": "everyday",
+      "title": "The Weather Report",
+      "setting": "A rainy street corner.",
+      "dialogue": [
+        {
+          "speaker": "CITIZEN",
+          "line": "The morning paper promised partly sunny skies with zero chance of paperwork."
+        },
+        {
+          "speaker": "VENDOR",
+          "line": "Ah, they forgot to factor in the unexpected afternoon tax audit squall."
+        },
+        {
+          "speaker": "CITIZEN",
+          "line": "Quick, hand me that umbrella made of discarded spreadsheets!",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by L. Dale, Chicago"
+    },
+    {
+      "id": "issue-016-laugh-6",
+      "rubric": "Market Musings",
+      "category": "everyday",
+      "title": "Bargain Hunt",
+      "setting": "Inside the Budget Barn Supermarket.",
+      "dialogue": [
+        {
+          "speaker": "SHOPPER",
+          "line": "Are these vintage biscuits marked down or up?"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "They are floating sideways in a state of quantum discount uncertainty."
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "I'll take two boxes before the price collapses into reality.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by K. Moss, London"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A fiery burst of paperwork awaits you.",
+      "forecast": "Your impatience will lead you to sign three contracts written entirely in invisible ink today. Trust your gut, but double-check your fountain pen.",
+      "luckyItem": "A suspiciously sharp paperclip",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Sudden urges to reorganize filing cabinets in alphabetical reverse order."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Biscuits",
+      "headline": "Comfort food brings unexpected clarity.",
+      "forecast": "A quiet afternoon spent contemplating the structural integrity of a ginger snap will reveal the answers to your professional dilemmas.",
+      "luckyItem": "A velvet armchair",
+      "threatLevel": "Low (Crumbs)",
+      "avoid": "Rushing through tea time for any reason whatsoever."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Mixed Signals",
+      "headline": "Two opinions enter; one gets lost in translation.",
+      "forecast": "You will find yourself passionately debating both sides of a very minor parking ticket argument with an appreciative household pet.",
+      "luckyItem": "A spinning coin",
+      "threatLevel": "Moderate (Double Booking)",
+      "avoid": "Answering telephone calls from mysterious corporate mascots."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Dusty Archives",
+      "headline": "Nostalgia hits harder than a falling ledger.",
+      "forecast": "A sudden discovery of your childhood stamp collection will distract you from all adult responsibilities for at least four glorious hours.",
+      "luckyItem": "An old brass magnifying glass",
+      "threatLevel": "Mild (Sentimental Fog)",
+      "avoid": "Looking at old spreadsheets from last Tuesday."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Velvet Curtains",
+      "headline": "All eyes are on your magnificent top hat.",
+      "forecast": "Your natural charisma will convince a skeptical committee that a cardboard box is actually a state-of-the-art administrative pavilion.",
+      "luckyItem": "A gold-plated monocle",
+      "threatLevel": "Low (Applause Hazard)",
+      "avoid": "Modesty of any kind before noon."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Sharp Pencils",
+      "headline": "Perfection is finally achieved in margin widths.",
+      "forecast": "Your obsession with symmetrical bullet points will inspire awe among your colleagues and slight terror from the office printer.",
+      "luckyItem": "A freshly sharpened HB pencil",
+      "threatLevel": "Minimal (Graphite Smudge)",
+      "avoid": "Untidy desks belonging to coworkers."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Scales",
+      "headline": "Equilibrium returns to your morning routine.",
+      "forecast": "You will successfully weigh the pros and cons of having a second pastry with astonishing diplomatic precision.",
+      "luckyItem": "A miniature brass scale",
+      "threatLevel": "Low (Sugar Rush)",
+      "avoid": "Making definitive choices without a three-judge panel."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Files",
+      "headline": "A mystery lurks in the lower filing drawer.",
+      "forecast": "Your investigative instincts will uncover why the office stapler keeps migrating toward the water cooler every Thursday.",
+      "luckyItem": "A trench coat with deep pockets",
+      "threatLevel": "Moderate (Intrigue)",
+      "avoid": "Revealing your sources to the tiny mouse lawyer."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Wandering Clouds",
+      "headline": "Adventure calls from the hallway water fountain.",
+      "forecast": "An impromptu journey to the farthest corner of the corporate campus will yield unexpected insights and a free peppermint.",
+      "luckyItem": "A pocket compass pointing vaguely sideways",
+      "threatLevel": "Mild (Wandering)",
+      "avoid": "Following road signs created by artificial intelligence."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Grand Ledgers",
+      "headline": "Hard work pays off in heavy paperwork.",
+      "forecast": "Your dedication to bureaucratic excellence will be rewarded with a slightly larger rubber stamp and a stern nod from Minister Grim.",
+      "luckyItem": "An imposing mahogany desk",
+      "threatLevel": "Low (Desk Stare)",
+      "avoid": "Spontaneous moments of levity."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Floating Servers",
+      "headline": "Futuristic ideas baffle the committee.",
+      "forecast": "You will propose replacing all office memoranda with interpretive dance, meeting with immediate confusion followed by lukewarm approval.",
+      "luckyItem": "A glowing USB thumb drive",
+      "threatLevel": "Moderate (Data Cloud)",
+      "avoid": "Conventional wisdom of any stripe."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Aqueous Memos",
+      "headline": "Daydreams merge seamlessly with data streams.",
+      "forecast": "Your vivid imagination will transform a mundane spreadsheet into an epic nautical adventure across stormy financial seas.",
+      "luckyItem": "A tiny toy sailboat",
+      "threatLevel": "Mild (Daydream Drift)",
+      "avoid": "Dry land and practical footwear."
+    }
+  ]
+}
