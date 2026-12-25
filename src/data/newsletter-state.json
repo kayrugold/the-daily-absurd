@@ -75,5 +75,12 @@
     "emailId": "em_0g3w5dvtwb8jpsbp2gxby7zg29",
     "subject": "🗞️ The Daily Absurd: The Great Festive Ceasefire Wobbles on Day Two",
     "idempotencyKey": "daily-absurd-newsletter-issue-016"
+  },
+  "issue-017": {
+    "status": "sent",
+    "sentAt": "2026-12-25T19:12:26.723Z",
+    "emailId": "em_2ynhh43ms58bnayb0j6nrwx2zv",
+    "subject": "🗞️ The Daily Absurd: The Great Semiconductor Snowstorm Accord",
+    "idempotencyKey": "daily-absurd-newsletter-issue-017"
   }
 }
