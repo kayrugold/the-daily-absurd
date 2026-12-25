@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-017",
+    "editionDate": "2026-12-25",
+    "shortLabel": "Issue 017 · HOLIDAY CHIP CHILL",
+    "issueBadge": "Issue No. 017 · December 25, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / GLOBAL AFFAIRS",
+    "coverTag": "Diplomacy · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to negotiate a winter truce using entirely theoretical computing wafers and warm cocoa.",
+    "coverSketchId": "issue-017-cover-holiday-truce-and-chips",
+    "tickerHeadlines": [
+      "WINTER STORMS DISRUPT 200,000 SLEIGH COMMUTES ON CHRISTMAS DAY",
+      "CENTRAL CHIP RESERVE WARNS OF GLOBAL BISCUIT DOUGH SHORTAGES",
+      "TOBACCO GIANT PACKS BAGS TO ABANDON THE GREAT ISLAND BOURSE"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-017-side1-smart-glasses-ban",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "SMART GLASSES BAN",
+        "title": "The Great Ocular Prohibition",
+        "summary": "Dutch regulators ban high-tech spectacles for recording too much local charm.",
+        "ctaLabel": "Inspect lenses"
+      },
+      {
+        "id": "issue-017-side2-tobacco-exodus",
+        "theme": "gold",
+        "eyebrow": "TOBACCO EXODUS",
+        "title": "The Great Smoke-Filled Departure",
+        "summary": "Massive corporate departure leaves London stock exchange searching for a lighter.",
+        "ctaLabel": "Read ticker"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-017-strip1-sleigh-grounded",
+        "episode": "Episode 01",
+        "category": "Aviation",
+        "title": "De-Icing the Reindeer",
+        "summary": "Winter gales ground all festive sleighs.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-017-strip2-audit-cheer",
+        "episode": "Episode 02",
+        "category": "Workplace",
+        "title": "Calculating Mince Pie Yields",
+        "summary": "The annual audit of holiday cheer commences.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-017-strip3-mouse-lawyer",
+        "episode": "Episode 03",
+        "category": "Everyday",
+        "title": "Crumb Jurisprudence",
+        "summary": "The tiny mouse lawyer wins a landmark crumb case.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-017-cover-holiday-truce-and-chips": {
+      "id": "issue-017-cover-holiday-truce-and-chips",
+      "issueId": "issue-017",
+      "title": "The Great Semiconductor Snowstorm Accord",
+      "stageBanner": "FRONTISPIECE BUREAU",
+      "propType": "radar",
+      "article": {
+        "deck": "As winter gales freeze transport networks across the continent, bureaucrats debate the exact value of intellectual silicon.",
+        "byline": "By Barnaby P. Quirk, Chief Weather & Logic Correspondent",
+        "dateline": "FROSTBITE JUNCTION —",
+        "category": "Foreign Affairs",
+        "paragraphs": [
+          "The annual winter freeze descended upon the realm with characteristic enthusiasm, leaving over two hundred thousand commuters stranded in snowdrifts while waiting for imaginary rail connections. Meanwhile, deep within the subterranean vaults of the Central Biscuit Reserve, high-ranking officials engaged in fierce negotiations regarding the export of advanced computing wafers. Minister Grim insisted that all microchips must henceforth be baked with extra frosting to prevent foreign espionage.",
+          "Across the border, neighboring provinces warned of catastrophic economic ripples should the new chip tariffs take effect. Experts at the Bureau of Perpetual Reviews noted that silicon transactions are notoriously difficult to track when carried out via snowball fights. Despite the chilly diplomatic climate, a fragile seasonal truce was successfully declared across the frozen northern frontlines, lasting precisely until someone mentioned the price of imported tea.",
+          "As leaders issued their traditional holiday reflections, urging compassion for troubled provinces near and far, the tiny mouse lawyer in a three-piece suit quietly filed an injunction against the winter weather itself. The court's decision remains pending, largely because the presiding judge has retired to his private chambers for an extended mince pie evaluation."
+        ],
+        "pullQuote": "“A microchip is simply a tiny city where electrons pay high rent and never complain about the plumbing.”",
+        "cartoonCaption": "Minister Grim measuring a frozen computing wafer with a wooden yardstick."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The snowstorm has blocked all outgoing chip shipments! Send in the cavalry!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BLUSTER!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm yourself, Minister. The cavalry is currently stuck behind a very polite snowman.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Then we must negotiate a ceasefire immediately. At least until tea time.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Agreed. I shall stamp the truce forms in triplicate with festive red ink.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-017-spread-lanternfly-catapult-protocol": {
+      "id": "issue-017-spread-lanternfly-catapult-protocol",
+      "issueId": "issue-017",
+      "title": "The Departmental Inquiry Into Insectile Aerodynamics",
+      "stageBanner": "SPECIAL INVESTIGATION",
+      "propType": "switch",
+      "article": {
+        "deck": "Researchers propose launching spotted garden pests via medieval siege engines to improve municipal waste disposal.",
+        "byline": "By Penelope P. Sprocket, Senior Entomology Auditor",
+        "dateline": "THE GRAND LABORATORY —",
+        "category": "Science & Absurdity",
+        "paragraphs": [
+          "In an unprecedented display of municipal efficiency, the Department of Common Sense has unveiled plans to install miniature catapults across every public park. The initiative targets spotted garden pests whose natural waste management systems have long baffled local engineers. Gravity alone, experts concluded, was simply not providing enough kinetic dramatic flair.",
+          "Critics from the Fancy Fresh Marketplace expressed immediate concern over potential collateral damage to artisan cheeses displayed outdoors. However, project leads argued that launching insects into the upper stratosphere would ultimately benefit the local economy by creating new careers in aerial traffic coordination. Several tech conglomerates have already offered to fund the catapults in exchange for exclusive branding rights on the pebbles.",
+          "As winter storms raged overhead, testing of the prototype trebuchet was postponed until the spring thaw. The tiny mouse lawyer in a three-piece suit filed a brief reminding commissioners that airborne beetles constitute low-flying aviation hazards under ancient zoning bylaws."
+        ],
+        "pullQuote": "“If gravity will not do the job, we must simply introduce the insect to medieval physics.”",
+        "cartoonCaption": "Engineers calibrating a walnut-sized catapult aimed at a very confused beetle."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Have we calibrated the catapult for maximum beetle trajectory?",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CREAK!",
+          "sfxTone": "clunk"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We have, Director. Though the test pilot resigned after being hit by a flying acorn.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "THUD!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Unfortunate. Remind me to expense the acorns under research and development.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-017-side1-smart-glasses-ban": {
+      "id": "issue-017-side1-smart-glasses-ban",
+      "issueId": "issue-017",
+      "title": "The Great Ocular Prohibition",
+      "stageBanner": "LOWLAND BUREAU",
+      "propType": "phone",
+      "article": {
+        "deck": "Citizens forced to rely on ordinary, uninspired eyeballs for all daily sightseeing.",
+        "byline": "By O. V. Spectacle",
+        "dateline": "AMSTERDAMLET —",
+        "category": "Technology",
+        "paragraphs": [
+          "Regulators in the low-lying provinces have officially prohibited the sale of computerized spectacles capable of recording casual street strolls. Officials argued that ordinary human eyes provide sufficient optical recording capabilities without requiring software updates.",
+          "Manufacturers of the banned eyewear expressed profound disappointment, noting that their lenses allowed users to daydream in high definition. The Department of Common Sense immediately praised the ban, citing a sharp decline in accidental lamppost collisions across the canal districts."
+        ],
+        "pullQuote": "“Real vision requires neither batteries nor Bluetooth.”",
+        "cartoonCaption": "A gentleman staring intently at a tulip through non-connected glass frames."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are these spectacles recording my confidential thoughts?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Only the boring ones, Minister.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-017-side2-tobacco-exodus": {
+      "id": "issue-017-side2-tobacco-exodus",
+      "issueId": "issue-017",
+      "title": "The Great Smoke-Filled Departure",
+      "stageBanner": "FINANCIAL DISTRICT",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Imperial titans pack their golden briefcases for greener overseas pastures.",
+        "byline": "By C. A. Shflow",
+        "dateline": "THREADNEEDLE STREET —",
+        "category": "Finance",
+        "paragraphs": [
+          "In a staggering thirty-billion-pound buyout maneuver, one of the realm's oldest tobacco institutions announced its intention to vacate the domestic stock market entirely. Traders stood in stunned silence as corporate executives carried out filing cabinets packed with expensive cigars.",
+          "Market analysts blamed an excess of regulatory red tape and a sudden shortage of velvet-lined boardrooms. The Central Biscuit Reserve promptly offered to purchase the vacant headquarters to store emergency supplies of shortbread."
+        ],
+        "pullQuote": "“Where there is smoke, there is usually a very lucrative merger.”",
+        "cartoonCaption": "A broker watching a giant cigar float away toward the horizon."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They took the ashtrays, Minister. All of them.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "An irreparable blow to our national portfolio.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        }
+      ]
+    },
+    "issue-017-strip1-sleigh-grounded": {
+      "id": "issue-017-strip1-sleigh-grounded",
+      "issueId": "issue-017",
+      "title": "De-Icing the Reindeer",
+      "stageBanner": "RUNWAY 4",
+      "propType": "airplane",
+      "article": {
+        "deck": "Aviation authorities struggle with frozen antlers.",
+        "byline": "By Pilot Pete",
+        "dateline": "SKYWAY HANGAR —",
+        "category": "Aviation",
+        "paragraphs": [
+          "Flights faced severe delays as freezing rain coated every runway in a glistening layer of bureaucratic paperwork. Ground crews worked tirelessly to apply anti-freeze to stubborn propellers."
+        ],
+        "pullQuote": "“The sky is closed due to excessive chill.”",
+        "cartoonCaption": "Reindeer wearing tiny woolen earmuffs."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is takeoff permitted?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Only if you can flap your arms fast enough.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-017-strip2-audit-cheer": {
+      "id": "issue-017-strip2-audit-cheer",
+      "issueId": "issue-017",
+      "title": "Calculating Mince Pie Yields",
+      "stageBanner": "ROOM 104",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Inspectors measure sugar content against strict government mandates.",
+        "byline": "By Auditor Ann",
+        "dateline": "LEDGER HALL —",
+        "category": "Workplace",
+        "paragraphs": [
+          "Employees were subjected to random spot-checks to ensure compliance with mandatory festive smiling regulations. Several infractions were noted regarding lukewarm cocoa."
+        ],
+        "pullQuote": "“A smile without a permit is a punishable offense.”",
+        "cartoonCaption": "An inspector measuring a gingerbread man with calipers."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "This pastry has too many raisins.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I shall report it to the subcommittee immediately!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        }
+      ]
+    },
+    "issue-017-strip3-mouse-lawyer": {
+      "id": "issue-017-strip3-mouse-lawyer",
+      "issueId": "issue-017",
+      "title": "Crumb Jurisprudence",
+      "stageBanner": "SMALL CLAIMS",
+      "propType": "postit",
+      "article": {
+        "deck": "Legal precedent established for dropped shortbread under dining tables.",
+        "byline": "By Squeak Esq.",
+        "dateline": "FLOORBOARD COURT —",
+        "category": "Everyday",
+        "paragraphs": [
+          "In a stunning courtroom victory, counsel for the rodent community established perpetual ownership of all floor-level biscuit debris."
+        ],
+        "pullQuote": "“Finders keepers, litigators obtain.”",
+        "cartoonCaption": "A tiny mouse in a tailored suit banging a thimble gavel."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Order in the pantry!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The defense is nibbling on the evidence, sir.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-017-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Missing Stapler",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Has anyone located the departmental stapler?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Minister Grim used it to secure his winter scarf."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Brilliant. At least our paperwork won't blow away in the blizzard.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-017-laugh-2",
+      "rubric": "Office Etiquette",
+      "category": "work",
+      "title": "The Annual Review",
+      "setting": "Outside Director Beam's office.",
+      "dialogue": [
+        {
+          "speaker": "MANAGER",
+          "line": "Your performance review is glowing, metaphorically speaking."
+        },
+        {
+          "speaker": "STAFF",
+          "line": "Does that mean I get a raise or just a lantern?"
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "It means you can now see how dark the budget room is.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by H. Potter, London"
+    },
+    {
+      "id": "issue-017-laugh-3",
+      "rubric": "Transit Tales",
+      "category": "aviation",
+      "title": "The Delayed Flight",
+      "setting": "Gate 12, Snowbound Airfield.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "When is our flight actually departing?"
+        },
+        {
+          "speaker": "AGENT",
+          "line": "As soon as the snow melts into drinkable water."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Wonderful, I brought my own tea bags.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Gander, Chicago"
+    },
+    {
+      "id": "issue-017-laugh-4",
+      "rubric": "Airborne Logic",
+      "category": "aviation",
+      "title": "High Altitude Protocol",
+      "setting": "Aviation Control Tower.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Tower, we are encountering heavy headwinds of pure bureaucracy."
+        },
+        {
+          "speaker": "CONTROLLER",
+          "line": "Drop your cargo of unread memos immediately!"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "We did, and now we're gaining altitude from sheer relief.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by K. Wright, Dayton"
+    },
+    {
+      "id": "issue-017-laugh-5",
+      "rubric": "Street Corner Chronicles",
+      "category": "everyday",
+      "title": "The Frozen Pavement",
+      "setting": "Fancy Fresh Marketplace entrance.",
+      "dialogue": [
+        {
+          "speaker": "SHOPPER",
+          "line": "Is this ice organic?"
+        },
+        {
+          "speaker": "VENDOR",
+          "line": "Certified free-range winter frost, madam."
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "I'll take two buckets for my lemonade stand.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by B. Smith, Boston"
+    },
+    {
+      "id": "issue-017-laugh-6",
+      "rubric": "Domestic Bliss",
+      "category": "everyday",
+      "title": "The Cookie Jar",
+      "setting": "The Central Biscuit Reserve kitchen.",
+      "dialogue": [
+        {
+          "speaker": "GUARD",
+          "line": "Who authorized these extra chocolate chips?"
+        },
+        {
+          "speaker": "BAKER",
+          "line": "The tiny mouse lawyer signed the permit."
+        },
+        {
+          "speaker": "GUARD",
+          "line": "Ah, well then jurisdiction is clearly established.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Mouse, Chester"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A fiery charge into bureaucratic drifts.",
+      "forecast": "Your impatience will melt any snowbank, provided you have a proper shovel and a signed permit. Avoid official stamp pads.",
+      "luckyItem": "A red paperclip",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Sudden urges to negotiate with snowmen."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Scones",
+      "headline": "Solid ground found beneath the frost.",
+      "forecast": "You will uncover a forgotten tin of biscuits behind the filing cabinet. This constitutes a major financial windfall.",
+      "luckyItem": "A butter knife",
+      "threatLevel": "Low (Crumbs)",
+      "avoid": "Sharing your tea with strange bureaucrats."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Dual Inboxes",
+      "headline": "Two opinions on every snowflake.",
+      "forecast": "You will argue brilliantly with yourself about whether winter is charming or merely cold. Both sides will file appeals.",
+      "luckyItem": "A double-sided coin",
+      "threatLevel": "Moderate (Confusion)",
+      "avoid": "Answering two phones simultaneously."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Warm Cocoa",
+      "headline": "Cozy domestic barricades recommended.",
+      "forecast": "Your desire to stay indoors will clash with urgent calls from the Department of Common Sense. Hide under a woolen blanket.",
+      "luckyItem": "A ceramic mug",
+      "threatLevel": "Mild (Drowsiness)",
+      "avoid": "Opening the front door for couriers."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Golden Staplers",
+      "headline": "Radiant leadership in freezing conditions.",
+      "forecast": "Your magnificent presence will thaw at least one frosty official. Expect applause from nearby pigeons.",
+      "luckyItem": "A velvet cape",
+      "threatLevel": "Low (Ego Drift)",
+      "avoid": "Modesty of any kind."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Ledger Sheets",
+      "headline": "Flawless auditing of winter weather.",
+      "forecast": "You will discover a miscalculation in the number of falling snowflakes. File a formal complaint with the clouds.",
+      "luckyItem": "A green highlighter",
+      "threatLevel": "Mild (Pedantry)",
+      "avoid": "Messy handwriting."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Scales",
+      "headline": "Perfect equilibrium amidst the slush.",
+      "forecast": "You will successfully weigh the merits of staying inside versus going out for pastries. The pastries will win.",
+      "luckyItem": "A brass weight",
+      "threatLevel": "Low (Indecision)",
+      "avoid": "Tipping scales over."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Archives",
+      "headline": "Deep investigations into missing cookies.",
+      "forecast": "Your investigative instincts will lead you straight to Minister Grim's secret snack drawer. Trust no one.",
+      "luckyItem": "A magnifying glass",
+      "threatLevel": "Moderate (Espionage)",
+      "avoid": "Leaving fingerprints on the jam jar."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Compass Needles",
+      "headline": "A grand expedition across the living room.",
+      "forecast": "You will embark on a perilous journey to the kitchen for biscuits. Pack extra provisions and wool socks.",
+      "luckyItem": "A toy compass",
+      "threatLevel": "Mild (Slipping on Rugs)",
+      "avoid": "Uncharted hallways."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Timeless Clocks",
+      "headline": "Mastery over holiday schedules.",
+      "forecast": "Your strict adherence to timetables will baffle the snowstorm. Time itself will halt out of sheer respect.",
+      "luckyItem": "A pocket watch",
+      "threatLevel": "Low (Rigidity)",
+      "avoid": "Spontaneous fun."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Unusual Inventions",
+      "headline": "Catapults for everyone.",
+      "forecast": "You will invent a revolutionary device for launching garden insects into neighbors' yards. The tiny mouse lawyer approves.",
+      "luckyItem": "A rubber band",
+      "threatLevel": "Moderate (Flying Objects)",
+      "avoid": "Indoor target practice."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Frozen Puddles",
+      "headline": "Dreaming of tropical microchips.",
+      "forecast": "Your imagination will transport you to a warm beach made entirely of silicon wafers. Do not attempt to sunbathe in the snow.",
+      "luckyItem": "A seashell",
+      "threatLevel": "Mild (Daydreaming)",
+      "avoid": "Ice-skating without a permit."
+    }
+  ]
+}
