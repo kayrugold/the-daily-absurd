@@ -82,5 +82,12 @@
     "emailId": "em_2ynhh43ms58bnayb0j6nrwx2zv",
     "subject": "🗞️ The Daily Absurd: The Great Semiconductor Snowstorm Accord",
     "idempotencyKey": "daily-absurd-newsletter-issue-017"
+  },
+  "issue-018": {
+    "status": "sent",
+    "sentAt": "2026-12-26T17:57:06.638Z",
+    "emailId": "em_5s0bx6w726996rzvtn0fz2askd",
+    "subject": "🗞️ The Daily Absurd: Nation Swaps Unwanted Socks in Shadow Market as Officials Demand Original Cardboard Tags",
+    "idempotencyKey": "daily-absurd-newsletter-issue-018"
   }
 }
