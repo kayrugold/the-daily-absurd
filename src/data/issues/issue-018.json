@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-018",
+    "editionDate": "2026-12-26",
+    "shortLabel": "Issue 018 · BOXING DAY CHAOS",
+    "issueBadge": "Issue No. 018 · December 26, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / POST-FESTIVE AUDIT",
+    "coverTag": "Bureaucratic Commerce · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to return twelve identical argyle knit sweaters while Director Beam reclassifies all regifting as unapproved secondary sovereign debt.",
+    "coverSketchId": "issue-018-cover-the-great-unwrapping-audit",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE WARNS OF NATIONWIDE GINGERBREAD DEFLATION AS CRUMBS HIT FIVE-MONTH LOW",
+      "SKYWAY AUTHORITY INVESTIGATES UNREGISTERED SLEIGH RUNWAYS FOLLOWING UNEXPLAINED CARROT DEPOSITS",
+      "MINISTER GRIM PROPOSES MANDATORY 14-DAY COOLING-OFF PERIOD BEFORE UNWRAPPING SOCKS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-018-side1-the-ladle-standoff",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "DIPLOMATIC SKIRMISH",
+        "title": "Border Town Shuts Down Over Contested Ceramic Serving Ladle",
+        "summary": "Boundary lines between municipal soup kitchens redrawn following disputed ladle custody.",
+        "ctaLabel": "Watch the bit"
+      },
+      {
+        "id": "issue-018-side2-the-undersecretary-tightrope",
+        "theme": "gold",
+        "eyebrow": "DEPUTY SURVIVAL",
+        "title": "Vice-Assistants Attend Seminar on Looking Intensely Busy While Agreeing With Nobody",
+        "summary": "Junior undersecretaries practice nodding neutrally while their superiors make baffling promises.",
+        "ctaLabel": "See the bit"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-018-strip1-mug-economics",
+        "episode": "Episode 01",
+        "category": "Pawnshop Politics",
+        "title": "The Ceramic Exchange Rate Crumbles",
+        "summary": "Barnaby tries to trade a novelty reindeer mug for municipal scrip.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-018-strip2-the-blanket-statute",
+        "episode": "Episode 02",
+        "category": "Rest Home Regulations",
+        "title": "Bureaucrats Impound Electric Blankets Set Above Setting Two",
+        "summary": "Inspectors crack down on over-heated electric blankets in senior quarters.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-018-strip3-the-canine-affidavit",
+        "episode": "Episode 03",
+        "category": "Canine Border Patrol",
+        "title": "Frontier Hound Accused of Sleeping Through Contraband Ham Shipment",
+        "summary": "The mouse lawyer cross-examines a Bassett hound on duty at the frontier post.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-018-cover-the-great-unwrapping-audit": {
+      "id": "issue-018-cover-the-great-unwrapping-audit",
+      "issueId": "issue-018",
+      "title": "Nation Swaps Unwanted Socks in Shadow Market as Officials Demand Original Cardboard Tags",
+      "stageBanner": "MINISTRY OF CONSUMER CONTENTMENT — PARCEL ROOM 4",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Citizens urged to treat secondhand knitwear as provisional fiscal instruments while regulators scramble to stem illicit fruitcake derivatives.",
+        "byline": "By Barnaby P. Quirk, Chief Scrutiny Correspondent",
+        "dateline": "LOWER PUNCHBOWL —",
+        "category": "Consumer Bureaucracy",
+        "paragraphs": [
+          "Citizens woke today to discover that the annual holiday goodwill had been officially decommissioned at midnight, replaced promptly by the Department of Common Sense's mandatory Post-Festive Reconciliation Protocol. Long queues formed at municipal parcel depots as householders sought to dispose of porcelain teacups without offending distant aunts.",
+          "According to emergency directives, any item received in festive wrapping paper must retain its original barcode until mid-January, lest the swap be declared an unauthorized secondary public offering. Speculators at Fancy Fresh Marketplace were seen trading embroidered hand towels against futures in cinnamon-scented drawer liners at volatile margins.",
+          "Minister Grim warned that unvetted domestic redistributions could destabilize household balances across the province. 'A gift given in error remains sovereign property until the appropriate form of renunciation is stamped by three unrelated bailiffs,' he noted solemnly while adjusting his spectacles."
+        ],
+        "pullQuote": "“A knitted novelty jumper cannot be swapped for shortbread without filing Schedule 14-B.”",
+        "cartoonCaption": "The Mouse Lawyer discovers a crucial typographical loophole in the fruitcake warranty."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Director, someone has deposited forty identical bath salt sets into the municipal reserve fund without an export license!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm yourself, Grim. We have categorized them as non-perishable emotional leverage. Their value accrues daily.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The mouse lawyer says the manufacturer's tags were clipped with blunt kitchen shears! That makes it an illicit swap!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then slap an emergency tariff on the lavender scent and impound the bath sponge immediately.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-018-spread-airspace-tea-scuffle": {
+      "id": "issue-018-spread-airspace-tea-scuffle",
+      "issueId": "issue-018",
+      "title": "Skyway Authority Investigates Mystical Sleigh Incursion Over Northern Cloud Banks",
+      "stageBanner": "HIGH CLOUD OBSERVATORY — RADAR DECK",
+      "propType": "radar",
+      "article": {
+        "deck": "Balloons and gliders placed on amber alert after radar picks up festive contrails lacking standard ministerial clearance.",
+        "byline": "By Tabitha Fogg, Cloud Corridor Analyst",
+        "dateline": "UPPER DRIFTWOOD —",
+        "category": "Air Traffic Satire",
+        "paragraphs": [
+          "Tensions flared across the upper troposphere this morning after regional lookouts reported a crimson airborne conveyance traveling at unreasonable velocities without displaying registered turn signals. The Skyway Authority convened an extraordinary noon tribunal to assess whether celestial deliveries violated provincial altitude caps.",
+          "Border watchmen insisted the craft emitted rhythmic bell chimes that temporarily scrambled radio relays belonging to the Pigeon Courier Union. While no formal citation was issued, authorities have summoned the jolly pilot’s regional representatives to clarify why several thousand chimneys were entered without prior chimney-sweep certificates.",
+          "Director Beam urged calm, asserting that the skyways remain thoroughly observed by battery-operated kites. 'We cannot confirm the presence of flying hoofed mammals,' Beam announced, 'though three metric tonnes of unexplained rooftop moss have been impounded for scientific analysis.'"
+        ],
+        "pullQuote": "“If it has runners instead of landing gear, it requires a triple-signed landing exemption.”",
+        "cartoonCaption": "Inspectors measure rooftop frost levels to ascertain unauthorized sleigh friction."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Look at these blips on the phosphor screen, Grim. Twelve antlered silhouettes in tight formation!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BEEP!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They bypassed our toll booths entirely! Did they even pay the municipal soot levy?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He left half an uneaten mince pie and a polite note. Legally speaking, it qualifies as an uninvited treaty.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "We cannot eat the evidence, Beam! That pie belongs to the Department of Common Sense!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-018-side1-the-ladle-standoff": {
+      "id": "issue-018-side1-the-ladle-standoff",
+      "issueId": "issue-018",
+      "title": "Border Town Shuts Down Over Contested Ceramic Serving Ladle",
+      "stageBanner": "DISTRICT CHECKPOINT DELTA",
+      "propType": "button",
+      "article": {
+        "deck": "Customs officials refuse passage until both mayors agree on soup density metrics.",
+        "byline": "By Horatio Snark, Boundary Examiner",
+        "dateline": "GREY SHORES —",
+        "category": "Civic Standoffs",
+        "paragraphs": [
+          "Cross-border traffic between East Kettle and West Kettle ground to a standstill at dawn after a ceremonial ladle was brandished without neutral supervision. Border officers erected temporary barriers constructed from stale baguettes to keep municipal delegations apart.",
+          "Local merchants complained that trade in pickled turnips had dropped to historic lows during the four-hour standoff. 'We require clear guidelines on broth jurisdictional borders,' said one shopkeeper, clutching an inventory of salted fish.",
+          "The Bureau of Perpetual Reviews has dispatched a fact-finding trolley equipped with calibrated measuring cups to mediate the broth controversy before dinnertime."
+        ],
+        "pullQuote": "“A broth without cross-border verification is simply lukewarm anarchy.”",
+        "cartoonCaption": "Border guards weigh cabbage heads against an iron municipal standard."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Halt! That turnip stew cannot cross the meridian without thirty-two days of quarantine!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Relax, Minister. It is merely split-pea soup. It moves too slowly to pose a tactical threat.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "WHISTLE!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Have you seen the bay leaves in that kettle? They are arranged in an offensive wedge!",
+          "grimMood": "panicked",
+          "beamMood": "shocked"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Deploy the heavy croutons at once. We must fortify the rim of the bowl.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-018-side2-the-undersecretary-tightrope": {
+      "id": "issue-018-side2-the-undersecretary-tightrope",
+      "issueId": "issue-018",
+      "title": "Vice-Assistants Attend Seminar on Looking Intensely Busy While Agreeing With Nobody",
+      "stageBanner": "MINISTERIAL ANTECHAMBER C",
+      "propType": "postit",
+      "article": {
+        "deck": "New handbooks instruct aspiring deputies how to nod without creating binding precedents.",
+        "byline": "By Cecily Wormwood, Careerist Dispatch",
+        "dateline": "WHITEHALL MEWS —",
+        "category": "Career Strategy",
+        "paragraphs": [
+          "With major leadership elections scheduled sometime before the next solar eclipse, second-in-command civil servants are flocking to intensive seminars on tactical ambiguity. The core module, titled 'Looking Thoughtful While Saying Nothing,' has already sold out all three sessions.",
+          "Instructors emphasize the importance of holding an unsharpened pencil at eye level during contentious debates. 'If you appear to be jotting notes, no one can accuse you of forming a coherent stance,' explained veteran tutor Barnaby P. Quirk.",
+          "Attendees were also taught how to step out of high-stakes meetings precisely four seconds before an unpopular fiscal decision is signed into law."
+        ],
+        "pullQuote": "“The ideal deputy resembles a handsome coat rack: supportive, motionless, and silent.”",
+        "cartoonCaption": "A room full of identical assistants practice holding leather binders at a 45-degree angle."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Notice how my assistant smiles without moving his eyebrows, Grim? Flawless political conditioning.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He has been standing behind you with that same folder for three solid days!",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Inside that folder is another folder. Inside that is a picture of an ear of corn. Masterful balance.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "RUSTLE!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "If he blinks, I am docking his pension contribution.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "TICK!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-018-strip1-mug-economics": {
+      "id": "issue-018-strip1-mug-economics",
+      "issueId": "issue-018",
+      "title": "The Ceramic Exchange Rate Crumbles",
+      "stageBanner": "BUDGET BARN COUNTER 1",
+      "propType": "switch",
+      "article": {
+        "deck": "Mugs with glowing red noses face severe market devaluation after December 25.",
+        "byline": "By Felix Penny, Thrift Desk",
+        "dateline": "MARKET SQUARE —",
+        "category": "Market Trends",
+        "paragraphs": [
+          "Traders at Budget Barn Supermarket reported heavy selling pressure on drinkware featuring festive puns. A novelty mug inscribed 'World’s Okayest Nephew' was exchanged for barely three ounces of split peas.",
+          "Store managers cited an oversupply of seasonal ceramics following over-optimistic wholesale orders in October. Customers who attempted to claim store credit were issued paper vouchers redeemable only in salted cabbage.",
+          "Analysts warn that until the festive tags can be scraped off cleanly, the secondary ceramic market will remain severely depressed."
+        ],
+        "pullQuote": "“A mug cannot hold coffee if its sentiment has expired.”",
+        "cartoonCaption": "A clerk scrapes glitter off a porcelain reindeer with a palette knife."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "This mug plays a tinny carol when lifted! It is an audio hazard during treasury reviews!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then fill it with lead filings, Grim. It will double as a paperweight for our deficit projections.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The battery compartment is sealed with melted wax! We cannot shut it down!",
+          "grimMood": "panicked",
+          "beamMood": "shocked",
+          "sfx": "JINGLE!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Bury it under the committee minutes. Nothing ever escapes from beneath that stack.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUD!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-018-strip2-the-blanket-statute": {
+      "id": "issue-018-strip2-the-blanket-statute",
+      "issueId": "issue-018",
+      "title": "Bureaucrats Impound Electric Blankets Set Above Setting Two",
+      "stageBanner": "SUNSET OAKS MEWS",
+      "propType": "cake",
+      "article": {
+        "deck": "Senior citizens mount spirited defense of illicit wool-blend thermal coverings.",
+        "byline": "By Penelope Prout, Welfare Watch",
+        "dateline": "LOWER DRIFTWOOD —",
+        "category": "Civic Safety",
+        "paragraphs": [
+          "A surprise inspection at Sunset Oaks Mews resulted in the confiscation of eleven vintage heating pads suspected of defying thermal safety ordinances. Residents claimed the extra warmth was necessary to combat bureaucratic chills originating from City Hall.",
+          "Inspectors insisted that uncertified warming devices constituted an unregulated heat exchange under the clean air bylaws. The residents countered by forming a knitting circle blockade around the main boiler room.",
+          "Negotiations remain deadlocked while both sides await delivery of fire-retardant cardigans."
+        ],
+        "pullQuote": "“We shall surrender our hot water bottles only when the spring daffodils are audited.”",
+        "cartoonCaption": "Elderly chess champions guard a radiator with interlocking knitting needles."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They have wired three electric shawls together! The municipal grid is shaking!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Let them toast their slippers, Grim. Cold grandparents write far more letters to the editor.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The wattage exceeds parliamentary guidelines for non-industrial knitwear!",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "SPARK!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then issue them each a thermometer and declare it an official climate experiment.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-018-strip3-the-canine-affidavit": {
+      "id": "issue-018-strip3-the-canine-affidavit",
+      "issueId": "issue-018",
+      "title": "Frontier Hound Accused of Sleeping Through Contraband Ham Shipment",
+      "stageBanner": "OUTPOST NUMBER NINE",
+      "propType": "committee",
+      "article": {
+        "deck": "Legal challenges emerge after border sniffer dog approves honey-glazed parcel without barking.",
+        "byline": "By Barnaby P. Quirk, Legal Inquirer",
+        "dateline": "SCRUB OAK BORDER —",
+        "category": "Customs Litigation",
+        "paragraphs": [
+          "A tense hearing took place before the Magistrate's Bench today regarding a Bassett hound named Barnaby who failed to intercept four crates of artisanal holiday ham. The prosecutor alleged the dog accepted an ear scratch in lieu of executing proper duties.",
+          "Counsel for the defense, a three-inch field mouse wearing a starched wing collar, argued that sniffing and napping are biologically indistinguishable under winter daylight saving rules.",
+          "The court adjourned to examine tail-wag telemetry recorded during the alleged infraction."
+        ],
+        "pullQuote": "“A dog cannot be held liable for dreaming of sausages during official watch hours.”",
+        "cartoonCaption": "The mouse lawyer stands on a legal tome to inspect a drowsy canine nose."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "That hound did not bark once while six wagons of cured pork rolled over the border!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "His silence was purely diplomatic. Barking requires cross-departmental noise clearance.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The mouse lawyer just submitted twenty pages of paw-print character references!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "WOOF!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Case dismissed. Award the hound a biscuit from the emergency contingency reserve.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-018-laugh-1",
+      "rubric": "Skyway Dispatch",
+      "category": "aviation",
+      "title": "Sleigh De-Icing Protocol",
+      "setting": "Control Tower 3, Northern Runway.",
+      "dialogue": [
+        {
+          "speaker": "TOWER",
+          "line": "Unidentified sled, state your commercial cargo manifest."
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Three tons of disappointment and six hundred pairs of flannel pajamas."
+        },
+        {
+          "speaker": "TOWER",
+          "line": "Cleared for holding pattern until retail returns close in February.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Flap, Cloud Mews"
+    },
+    {
+      "id": "issue-018-laugh-2",
+      "rubric": "Runway Chronicles",
+      "category": "aviation",
+      "title": "The Fog of Routing",
+      "setting": "Overheard in the Glider Briefing Room.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Why did we divert to Lower Turnipfield instead of the capital?"
+        },
+        {
+          "speaker": "NAVIGATOR",
+          "line": "The compass needle got stuck to my festive tin of peppermint humbugs."
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Splendid navigation. At least the turnip fields are soft on landing.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Rudder, High Drift"
+    },
+    {
+      "id": "issue-018-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The December 26 Agenda",
+      "setting": "Conference Room B, Department of Common Sense.",
+      "dialogue": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "line": "Has the working group on seasonal cheer concluded its report?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "They are currently debating whether fruitcake is a building material or a confectionery."
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "line": "Reclassify it as road base and approve the budget immediately.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by E. Pencil, Lower Punchbowl"
+    },
+    {
+      "id": "issue-018-laugh-4",
+      "rubric": "Watercooler Whispers",
+      "category": "work",
+      "title": "Inventory Audit",
+      "setting": "Central Biscuit Reserve Archives.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "Minister, we are missing three crates of ginger wafers from the vault."
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "line": "Were they properly audited before disappearance?"
+        },
+        {
+          "speaker": "CLERK",
+          "line": "No, sir. They were eaten during the emergency audit itself.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by O. Crumb, Biscuit Ward"
+    },
+    {
+      "id": "issue-018-laugh-5",
+      "rubric": "Pavement Musings",
+      "category": "everyday",
+      "title": "The Gift Receipt",
+      "setting": "Fancy Fresh Marketplace Returns Desk.",
+      "dialogue": [
+        {
+          "speaker": "SHOPPER",
+          "line": "I’d like to exchange this knitted balaclava for cash."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Does it still have the original manufacturer tag from 1994?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "It was hand-knitted by my grandmother this Tuesday."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Then your grandmother owes the department five shillings in luxury excise tax.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Yarn, Weavers Lane"
+    },
+    {
+      "id": "issue-018-laugh-6",
+      "rubric": "Domestic Affairs",
+      "category": "everyday",
+      "title": "Cardboard Disposal",
+      "setting": "Suburban Recycling Alley.",
+      "dialogue": [
+        {
+          "speaker": "NEIGHBOR A",
+          "line": "How did you flatten twenty appliance boxes without a permit?"
+        },
+        {
+          "speaker": "NEIGHBOR B",
+          "line": "I parked the municipal lawnmower on them overnight."
+        },
+        {
+          "speaker": "NEIGHBOR A",
+          "line": "Brilliant. Now they qualify as two-dimensional structural fill.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Flatpack, Boxwood"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Torn Ribbon",
+      "headline": "Do not attempt to fold cardboard.",
+      "forecast": "The celestial alignment favors aggressive re-gifting of unwanted bath salts. Keep receipts hidden in your left shoe until noon.",
+      "luckyItem": "Blunt wrapping scissors",
+      "threatLevel": "Moderate (Adhesive Tape Tangle)",
+      "avoid": "Conversations regarding electric bill proration"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Shortbread",
+      "headline": "Stubborn loyalty to leftover roast pays off.",
+      "forecast": "Your insistence on consuming cold gravy will baffle younger relatives but solidify your reputation as a fiscal conservative.",
+      "luckyItem": "Porcelain gravy boat",
+      "threatLevel": "Mild (Clogged Pepper Grinder)",
+      "avoid": "Standing near department store bargain bins"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Duplicate Vouchers",
+      "headline": "Two identical scarves enter your life simultaneously.",
+      "forecast": "One scarf brings warmth; the other brings an audit from the Central Wool Directorate. Wear both at once to confuse surveillance.",
+      "luckyItem": "Safety pin",
+      "threatLevel": "Elevated (Argyle Clash)",
+      "avoid": "Returning goods without two forms of civic identity"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "Moon & Damp Mistletoe",
+      "headline": "Sentimental attachments threaten recycling quotas.",
+      "forecast": "Clinging to empty gift boxes will provoke sharp rebukes from neighborhood sanitation monitors. Flatten or face civil inquest.",
+      "luckyItem": "Heavy-duty twine",
+      "threatLevel": "High (Cardboard Overfill)",
+      "avoid": "Sentimental attachment to packing peanuts"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "Sun & Novelty Headwear",
+      "headline": "Paper crowns must be worn with modesty.",
+      "forecast": "Attempting to declare royal sovereignty over the breakfast sideboard will lead to swift municipal sanctions by noon.",
+      "luckyItem": "Paper gold foil tiara",
+      "threatLevel": "Mild (Slipped Cracker Crown)",
+      "avoid": "Demanding a herald announce your entry into the kitchen"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Unchecked Checklists",
+      "headline": "Every ribbon must be measured to the millimetre.",
+      "forecast": "You will spend Boxing Day sorting discarded wrapping paper into twenty distinct sub-grades. The Department will take notice.",
+      "luckyItem": "Calibrated metal ruler",
+      "threatLevel": "Low (Sorted Paperclips)",
+      "avoid": "Gifts labeled 'one size fits most'"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Ladles",
+      "headline": "Weighing fruitcake against civic peace.",
+      "forecast": "An unresolved debate over the density of holiday puddings will require arbitration from the mouse lawyer before twilight.",
+      "luckyItem": "Cast iron balance scale",
+      "threatLevel": "Moderate (Unevenly Sliced Pie)",
+      "avoid": "Volunteering to carve the leftover poultry"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Receipts",
+      "headline": "You know who sent the defective teapot.",
+      "forecast": "Vengeance is best served chilled in a decorative biscuit tin. Prepare a politely scathing thank-you note using red ink.",
+      "luckyItem": "Heavy fountain pen",
+      "threatLevel": "Severe (Undisclosed Postage Due)",
+      "avoid": "Looking directly into novelty singing ornaments"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Wandering Pigeons",
+      "headline": "A long journey to the local rubbish skip awaits.",
+      "forecast": "Venturing out without a permit for excessive wrapping waste could trigger an airborne inspection by Skyway gliders.",
+      "luckyItem": "Rubber galoshes",
+      "threatLevel": "Elevated (Soggy Box Collapse)",
+      "avoid": "Shortcuts through contested municipal soup alleys"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Frozen Clocks",
+      "headline": "Holiday goodwill officially terminates at sundown.",
+      "forecast": "Re-instate strict office ledger rules immediately. Children asking for additional chocolates must complete Form B-4.",
+      "luckyItem": "Double-entry ledger book",
+      "threatLevel": "Extreme (Unlicensed Merriment)",
+      "avoid": "Soft cushions and unscheduled naps"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Static Electricity",
+      "headline": "Synthetic sweaters generate revolutionary friction.",
+      "forecast": "Your nylon jumper will produce sufficient voltage to illuminate a miniature streetlamp. Register the energy immediately.",
+      "luckyItem": "Brass earthing rod",
+      "threatLevel": "Moderate (Spontaneous Sparking)",
+      "avoid": "Petting cats while walking on polyester carpets"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Lukewarm Gravy",
+      "headline": "Drifting peacefully through the post-dinner haze.",
+      "forecast": "You will dream of migrating reindeer and misplaced parcel vouchers. Do not wake up until the tea kettle whistles three times.",
+      "luckyItem": "Felt slippers",
+      "threatLevel": "Mild (Cold Feet)",
+      "avoid": "Reading official ministry gazettes before lunchtime"
+    }
+  ]
+}
