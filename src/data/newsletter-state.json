@@ -89,5 +89,12 @@
     "emailId": "em_5s0bx6w726996rzvtn0fz2askd",
     "subject": "🗞️ The Daily Absurd: Nation Swaps Unwanted Socks in Shadow Market as Officials Demand Original Cardboard Tags",
     "idempotencyKey": "daily-absurd-newsletter-issue-018"
+  },
+  "issue-019": {
+    "status": "sent",
+    "sentAt": "2026-12-27T18:25:10.262Z",
+    "emailId": "em_5zqzxqzzy48a4s3xptqk5th34m",
+    "subject": "🗞️ The Daily Absurd: Heatwave Prompts Departmental Panic",
+    "idempotencyKey": "daily-absurd-newsletter-issue-019"
   }
 }
