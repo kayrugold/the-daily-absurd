@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-019",
+    "editionDate": "2026-12-27",
+    "shortLabel": "Issue 019 · BUREAUCRATIC HEATWAVES",
+    "issueBadge": "Issue No. 019 · December 27, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / GLOBAL CHAOS",
+    "coverTag": "Civic Satire · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to regulate local weather patterns using a strongly worded memo and a desk fan.",
+    "coverSketchId": "issue-019-cover-meltdown-at-the-ministry",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE ANNOUNCES EMERGENCY CRUMB RATIONING",
+      "SKYWAY AUTHORITY URGES COMMUTERS TO TRAVEL VIA CATAPULT",
+      "FANCY FRESH MARKETPLACE WITNESSES RECORD LOW SHOPPING CART MIGRATION"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-019-side1-five-day-strength-guide",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "FITNESS FABLES",
+        "title": "Building Muscle Through Memo Lifting",
+        "summary": "Discover how to lift heavy legislation in five easy steps.",
+        "ctaLabel": "Build strength"
+      },
+      {
+        "id": "issue-019-side2-global-health-quiz",
+        "theme": "gold",
+        "eyebrow": "GLOBAL HEALTH EXAM",
+        "title": "The Great Wellness Examination",
+        "summary": "Test your knowledge of fictional wellness without consulting your pocket telegraph.",
+        "ctaLabel": "Take quiz"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-019-strip1-rail-disruption-chaos",
+        "episode": "Episode 01",
+        "category": "Transit",
+        "title": "Platforms Packed Beyond Reason",
+        "summary": "Commuters urged to stay home as platforms overflow with optimism.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-019-strip2-sales-footfall-drops",
+        "episode": "Episode 02",
+        "category": "Retail",
+        "title": "The Great Discount Desert",
+        "summary": "Bargain hunters stay home, leaving shopkeepers to negotiate with mannequins.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-019-strip3-copyright-office-shuffle",
+        "episode": "Episode 03",
+        "category": "Culture",
+        "title": "Choosing the Keeper of Ideas",
+        "summary": "Copyright office gets a new curator via presidential armchair selection.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-019-cover-meltdown-at-the-ministry": {
+      "id": "issue-019-cover-meltdown-at-the-ministry",
+      "issueId": "issue-019",
+      "title": "Heatwave Prompts Departmental Panic",
+      "stageBanner": "MINISTRY OF UNPREDICTABLE METEOROLOGY",
+      "propType": "clipboard",
+      "article": {
+        "deck": "The Bureau of Perpetual Reviews reports unprecedented temperatures, blaming stray thermodynamic rumors.",
+        "byline": "By Barnaby P. Quirk, Chief Climate Spectator",
+        "dateline": "NEW PUDDINGHAM —",
+        "category": "Civic Affairs",
+        "paragraphs": [
+          "Citizens across the lower provinces were advised to remain indoors this week following a sudden spike in atmospheric enthusiasm. The Skyway Authority reported that local train tracks had softened into licorice-like consistency, forcing passengers to reconsider their daily commutes.",
+          "Minister Grim convened an emergency session of the Department of Common Sense, proposing a mandatory cooling-off period for all active molecules. Critics, however, pointed out that the department's sole electric fan was currently broken and being used as a paperweight.",
+          "Meanwhile, market analysts noted a dramatic shift in consumer habits, with bargain hunters staying home in droves. Economists remain baffled, suggesting that public enthusiasm for purchasing discounted items has simply evaporated into thin air."
+        ],
+        "pullQuote": "“We have officially classified the current weather as a bureaucratic emergency of the highest order.”",
+        "cartoonCaption": "Minister Grim attempting to staple a thermometer back to zero degrees."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The thermometer has broken its previous record of polite indifference!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "MELT!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Have we tried filing a grievance with the sun?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The sun does not acknowledge our departmental jurisdiction.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Typical. Stamp it denied and let us go to lunch.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-019-spread-avalanche-of-paperwork": {
+      "id": "issue-019-spread-avalanche-of-paperwork",
+      "issueId": "issue-019",
+      "title": "The Great Mountain of Red Tape Collapses",
+      "stageBanner": "BUREAU OF PERPETUAL REVIEWS",
+      "propType": "radar",
+      "article": {
+        "deck": "Record accumulation of unread complaints triggers safety warnings across the eastern slopes.",
+        "byline": "By Penelope Paperweight, Senior Archive Investigator",
+        "dateline": "THE PEAK —",
+        "category": "Investigations",
+        "paragraphs": [
+          "Mountain rescue teams were deployed early Tuesday morning following an unexpected slide of bureaucratic backlog. Officials confirmed that decades of neglected feedback forms finally gave way under their own immense weight, burying several unsuspecting filing cabinets.",
+          "Eyewitnesses reported hearing a muffled avalanche of complaints echoing down the valley before the entire hillside transformed into a cascading river of triplicate carbon copies. The local tiny mouse lawyer was spotted successfully navigating the debris in a customized snowplow.",
+          "In response to the disaster, the Department of Common Sense has issued a stern warning against storing too many opinions in one geographical location. Further reviews of the avalanche are expected to commence sometime in late 2035."
+        ],
+        "pullQuote": "“When you accumulate enough grievances, gravity eventually takes an interest.”",
+        "cartoonCaption": "Rescue workers digging through layers of unread memos."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The north ridge has completely succumbed to unread forms!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "WHOOSH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did anyone remember to sign the evacuation notice?",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It was buried under the avalanche before we could find a pen.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Splendid. File it under acts of administrative God.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRASH!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-019-side1-five-day-strength-guide": {
+      "id": "issue-019-side1-five-day-strength-guide",
+      "issueId": "issue-019",
+      "title": "Building Muscle Through Memo Lifting",
+      "stageBanner": "GYMNASIUM OF RED TAPE",
+      "propType": "button",
+      "article": {
+        "deck": "Transform your flabby administrative posture with our revolutionary workout plan.",
+        "byline": "By Coach Crumb, Fitness Desk",
+        "dateline": "NEW PUDDINGHAM —",
+        "category": "Health",
+        "paragraphs": [
+          "Transforming your physical conditioning does not require heavy iron dumbbells. Our exclusive five-day guide demonstrates how curling stacked encyclopedias of municipal code can sculpt the upper body while demonstrating compliance.",
+          "Beginners are advised to start with simple pamphlet lifts before advancing to heavy zoning bylaws. Remember to maintain proper posture while shifting blame to other departments.",
+          "Participants report feeling significantly more rigid by day three, with shoulders fully adapted to carrying the weight of public expectations."
+        ],
+        "pullQuote": "“True strength is measured in the thickness of your filing cabinets.”",
+        "cartoonCaption": "A bureaucrat lifting a stack of tax forms."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My biceps have never felt so regulatory!",
+          "grimMood": "smug",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "That is simply fluid retention from drinking too much official coffee.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Let me believe in my gains, Beam.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Lift that binder properly or you will pull a hamstring clause.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SNAP!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-019-side2-global-health-quiz": {
+      "id": "issue-019-side2-global-health-quiz",
+      "issueId": "issue-019",
+      "title": "The Great Wellness Examination",
+      "stageBanner": "AUDITORIUM OF VITALITY",
+      "propType": "phone",
+      "article": {
+        "deck": "Put away your pocket telegraphs and test your aptitude for cheerful living.",
+        "byline": "By Professor Ponder, Quizmaster",
+        "dateline": "ACADEMY —",
+        "category": "Wellness",
+        "paragraphs": [
+          "Students of longevity gathered in the grand hall today for the annual wellness aptitude test. Questions ranged from the ideal daily intake of herbal tea to the proper posture for ignoring bad news.",
+          "Proctors walked the aisles with strict instructions to confiscate any unauthorized electronic devices emitting cheerful pings.",
+          "Initial grading suggests that most citizens possess a robust understanding of relaxation, provided no one mentions upcoming deadlines."
+        ],
+        "pullQuote": "“No peeking at your pocket screens or face immediate detention in the filing room!”",
+        "cartoonCaption": "Students frantically hiding their gadgets."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I see you looking at your handheld glowing rectangle, Grim.",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It is merely a digital compass pointing toward the canteen!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Hand it over to the tiny mouse lawyer immediately.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Curses! Foiled by educational integrity once again.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BUZZ!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-019-strip1-rail-disruption-chaos": {
+      "id": "issue-019-strip1-rail-disruption-chaos",
+      "issueId": "issue-019",
+      "title": "Platforms Packed Beyond Reason",
+      "stageBanner": "CENTRAL STATION",
+      "propType": "airplane",
+      "article": {
+        "deck": "Skyway Authority pleads with travelers to reconsider their journey.",
+        "byline": "By Conductor Clack",
+        "dateline": "STATION 9 —",
+        "category": "Commuting",
+        "paragraphs": [
+          "Travelers faced unprecedented congestion this morning as enthusiastic holiday returners attempted to board trains simultaneously. Platforms became so crowded that passengers began floating gently above the tracks.",
+          "The Skyway Authority issued a blanket recommendation to remain firmly planted on your living room rug until further notice.",
+          "Despite the delays, spirits remained high thanks to an endless supply of platform tea and delayed departure announcements."
+        ],
+        "pullQuote": "“The journey of a thousand miles begins with a terribly delayed train.”",
+        "cartoonCaption": "Commuters clinging to station chandeliers."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The platforms are so full people are walking on the ceiling!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Splendid architectural utilization of vertical space.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It is a logistical nightmare, Beam!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Simply tell them the train arrived yesterday. They will understand.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "TOOT!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-019-strip2-sales-footfall-drops": {
+      "id": "issue-019-strip2-sales-footfall-drops",
+      "issueId": "issue-019",
+      "title": "The Great Discount Desert",
+      "stageBanner": "FANCY FRESH MARKET",
+      "propType": "postit",
+      "article": {
+        "deck": "Post-holiday shoppers give bargain bins the cold shoulder.",
+        "byline": "By Shopkeeper Shrug",
+        "dateline": "MARKET SQUARE —",
+        "category": "Economy",
+        "paragraphs": [
+          "Merchants reported an unexpected dip in foot traffic as bargain hunters opted for pajamas over queues. Aisles usually packed with eager coupon-clippers remained eerily serene.",
+          "Store managers attempted to entice passersby by attaching dramatic red tags to everyday household objects, with limited success.",
+          "Economists suggest shoppers are simply saving their enthusiasm for next year's imaginary clearance events."
+        ],
+        "pullQuote": "“When everything is on sale, nobody wants to buy a thing.”",
+        "cartoonCaption": "A lonely merchant staring down an empty aisle."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Where are all the eager coupon enthusiasts?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They discovered the joy of staying in bed.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Unacceptable laziness! Send the tiny mouse lawyer to audit their duvets.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He tried, but he fell asleep in the warm folds.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "ZONK!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-019-strip3-copyright-office-shuffle": {
+      "id": "issue-019-strip3-copyright-office-shuffle",
+      "issueId": "issue-019",
+      "title": "Choosing the Keeper of Ideas",
+      "stageBanner": "OFFICE OF MONOPOLIZED THOUGHTS",
+      "propType": "ballot",
+      "article": {
+        "deck": "The executive branch takes direct control over who gets to own clever concepts.",
+        "byline": "By Notary Public",
+        "dateline": "CAPITOL WING —",
+        "category": "Governance",
+        "paragraphs": [
+          "In a sudden administrative pivot, leadership has assumed personal responsibility for appointing the grand curator of intellectual property.",
+          "Candidates must demonstrate an encyclopedic knowledge of original jokes and the ability to copyright everyday phrases like 'good morning'.",
+          "Critics argue the process lacks transparency, but supporters insist the president has an excellent eye for catchy puns."
+        ],
+        "pullQuote": "“Who owns the rights to the concept of ownership? We are about to find out.”",
+        "cartoonCaption": "Officials arguing over who owns the alphabet."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I would like to copyright the color beige.",
+          "grimMood": "smug",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Denied. The president already claimed it for ministerial office walls.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can I at least copyright the concept of sighing?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Only if you pay royalties to the tiny mouse lawyer.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CHOMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-019-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Endless Agenda",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Does anyone have any new business to introduce?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "I move that we abolish meetings altogether."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Motion denied. We need a meeting to schedule the meeting about that.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-019-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Filing Confusion",
+      "setting": "By the shredder.",
+      "dialogue": [
+        {
+          "speaker": "CLERK",
+          "line": "Should I file these papers alphabetically or chronologically?"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "line": "Just shred them horizontally and call it abstract art."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Brilliant. Should I submit them for an award?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Scribbles, London"
+    },
+    {
+      "id": "issue-019-laugh-3",
+      "rubric": "Terminal Humor",
+      "category": "aviation",
+      "title": "Altitude Adjustment",
+      "setting": "Skyway Authority gate 4.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "We are ready for takeoff as soon as the wind stops laughing."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Is that a safety hazard?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Only if we tickle the clouds too hard.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Cloud, Bristol"
+    },
+    {
+      "id": "issue-019-laugh-4",
+      "rubric": "Terminal Humor",
+      "category": "aviation",
+      "title": "Delayed Horizons",
+      "setting": "Luggage claim chaos.",
+      "dialogue": [
+        {
+          "speaker": "TRAVELER",
+          "line": "My suitcase arrived a day before I did."
+        },
+        {
+          "speaker": "AGENT",
+          "line": "Consider yourself fortunate. Most bags take a permanent vacation."
+        },
+        {
+          "speaker": "TRAVELER",
+          "line": "Can I charge it rent?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Bagel, New York"
+    },
+    {
+      "id": "issue-019-laugh-5",
+      "rubric": "Local Quirks",
+      "category": "everyday",
+      "title": "Grocery Blues",
+      "setting": "Fancy Fresh Marketplace checkout.",
+      "dialogue": [
+        {
+          "speaker": "CASHIER",
+          "line": "Did you find everything you were looking for?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "No, but I found three things I desperately didn't need."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "That means the marketing algorithms are working.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Basket, Leeds"
+    },
+    {
+      "id": "issue-019-laugh-6",
+      "rubric": "Local Quirks",
+      "category": "everyday",
+      "title": "Morning Routine",
+      "setting": "Overheard on the bus.",
+      "dialogue": [
+        {
+          "speaker": "COMMUTER",
+          "line": "My alarm clock went off an hour early today."
+        },
+        {
+          "speaker": "FRIEND",
+          "line": "Did you get up?"
+        },
+        {
+          "speaker": "COMMUTER",
+          "line": "No, I negotiated an extension with the snooze button.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Snooze, Seattle"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A surge of misplaced vigor.",
+      "forecast": "You will conquer three tasks that never needed doing in the first place. Watch out for rogue paperclips.",
+      "luckyItem": "A shiny staple remover",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Enthusiastic coworkers"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Pastries",
+      "headline": "Comfort in crumb form.",
+      "forecast": "Your stubborn resistance to leaving the sofa will reach legendary proportions. Stock up on tea.",
+      "luckyItem": "A velvet armchair",
+      "threatLevel": "Moderate (Couch Lock)",
+      "avoid": "Productivity lectures"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Conflicting Whispers",
+      "headline": "Two minds, one broken pen.",
+      "forecast": "You will argue both sides of an argument and lose to yourself. It is a productive afternoon.",
+      "luckyItem": "A dual-tip highlighter",
+      "threatLevel": "Low (Verbal Tangents)",
+      "avoid": "Commitment of any kind"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Damp Carpets",
+      "headline": "Emotional tides in the tea cup.",
+      "forecast": "Your intuition tells you rain is coming, even indoors. Keep an umbrella near your desk.",
+      "luckyItem": "A woolen cardigan",
+      "threatLevel": "Mild (Soggy Socks)",
+      "avoid": "Dry humor"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Dramatic Monologues",
+      "headline": "Spotlight on your shadow.",
+      "forecast": "You will demand applause for simply showing up on time. The tiny mouse lawyer remains unimpressed.",
+      "luckyItem": "A gilded megaphone",
+      "threatLevel": "High (Ego Expansion)",
+      "avoid": "Modesty"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Ceres & Misplaced Commas",
+      "headline": "Perfection in a paper bag.",
+      "forecast": "You will spend four hours color-coding your inbox. Nobody else will notice, but you will feel spiritually cleansed.",
+      "luckyItem": "A sharp pencil",
+      "threatLevel": "Severe (Over-Organization)",
+      "avoid": "Messy desks"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Libra Scales & Indecision",
+      "headline": "Weighing options until they break.",
+      "forecast": "Choosing between two equally mediocre lunch specials will take half the workday. Select soup.",
+      "luckyItem": "A tiny brass scale",
+      "threatLevel": "Mild (Menu Paralysis)",
+      "avoid": "Commitments"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Stash",
+      "headline": "Mysteries of the stationery drawer.",
+      "forecast": "You will uncover a stash of high-end pens you forgot you hoarded. Protect them fiercely.",
+      "luckyItem": "A locked diary",
+      "threatLevel": "Moderate (Secret Hoarding)",
+      "avoid": "Borrowers"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Lost Luggage",
+      "headline": "Wandering off the agenda.",
+      "forecast": "Your desire to travel will lead you straight into the office supply closet. At least the stapler is exotic.",
+      "luckyItem": "A broken compass",
+      "threatLevel": "High (Accidental Detours)",
+      "avoid": "Maps"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Heavy Binders",
+      "headline": "Climbing the corporate molehill.",
+      "forecast": "Your dedication to unnecessary rules will earn you a nod from Minister Grim. Try not to smile.",
+      "luckyItem": "A leather briefcase",
+      "threatLevel": "Severe (Administrative Zeal)",
+      "avoid": "Fun"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Static Electricity",
+      "headline": "Shocking revelations about socks.",
+      "forecast": "You will invent a brilliant solution to a problem nobody has. Expect polite confusion from peers.",
+      "luckyItem": "A copper wire",
+      "threatLevel": "Moderate (Odd Inventions)",
+      "avoid": "Wool sweaters on carpets"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Daydreams",
+      "headline": "Swimming in paperwork oceans.",
+      "forecast": "You will spend the afternoon gazing out the window at imaginary birds. The work will still be there tomorrow.",
+      "luckyItem": "A glass of tap water",
+      "threatLevel": "Mild (Profound Zoning Out)",
+      "avoid": "Calculators"
+    }
+  ]
+}
