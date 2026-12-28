@@ -96,5 +96,12 @@
     "emailId": "em_5zqzxqzzy48a4s3xptqk5th34m",
     "subject": "🗞️ The Daily Absurd: Heatwave Prompts Departmental Panic",
     "idempotencyKey": "daily-absurd-newsletter-issue-019"
+  },
+  "issue-020": {
+    "status": "sent",
+    "sentAt": "2026-12-28T23:14:29.176Z",
+    "emailId": "em_6fyck4ftkg8p3b9rp12yyx0nf8",
+    "subject": "🗞️ The Daily Absurd: Ministry Invokes 1823 Backyard Charter to Shell Tropical Coconut Shed",
+    "idempotencyKey": "daily-absurd-newsletter-issue-020"
   }
 }
