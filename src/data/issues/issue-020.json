@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-020",
+    "editionDate": "2026-12-28",
+    "shortLabel": "Issue 020 · BACKYARD DOCTRINE",
+    "issueBadge": "Issue No. 020 · December 28, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / DIPLOMATIC THEATRE",
+    "coverTag": "Foreign Affairs · Daily Ink Edition",
+    "coverCaption": "Minister Grim dusts off an 1823 attic manifesto to justify firing experimental jam jars across the lagoon.",
+    "coverSketchId": "issue-020-cover-attic-doctrine-invoked",
+    "tickerHeadlines": [
+      "MINISTRY UNROLLS 1823 LAWN LEASE TO CLAIM NEIGHBORING TROPICAL CABANA",
+      "CUSTOMS INTERCEPTS THREE MILLION SMUGGLED SILICON CRUMPET CALCULATORS",
+      "BOXING WEEK RETURN QUEUES REACH SIX MILES AS NATION REJECTS WOOL MITTENS",
+      "RAIL CONCOURSE DECLARED SACRED WILDERNESS PRESERVE TO DETER TRAVELERS"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-020-side1-silicon-biscuit-smuggle",
+        "theme": "blue",
+        "stamp": "CONTRABAND!",
+        "eyebrow": "PORT SECURITY",
+        "title": "Customs Busts Illicit Micro-Crumpet Smuggling Ring",
+        "summary": "Harbor constables impound twelve tons of illicit high-speed crumpet wafers bound for foreign breakfast plates.",
+        "ctaLabel": "Watch the seizure"
+      },
+      {
+        "id": "issue-020-side2-returns-counter-siege",
+        "theme": "gold",
+        "eyebrow": "BOXING DAY WARFARE",
+        "title": "Shoppers Storm Budget Barn Over Non-Refundable Woollen Oddities",
+        "summary": "Department stores deploy anti-riot tea urns as citizens demand cash refunds for ill-fitting three-legged trousers.",
+        "ctaLabel": "Inspect the line"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-020-strip1-ferry-border-fiasco",
+        "episode": "Episode 01",
+        "category": "Border Control",
+        "title": "Ex-Governor Denied Entry at Turnstile After Forgetting Magic Word",
+        "summary": "An exiled dignitary attempts to re-enter via the baggage carousel and is classified as excess cargo.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-020-strip2-student-pencil-victory",
+        "episode": "Episode 02",
+        "category": "Civic Uprising",
+        "title": "Student Slate Declares Landslide Win for Inanimate Stationery",
+        "summary": "Youth movement sweeps municipal elections after running an unsharpened HB pencil as chief candidate.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-020-strip3-domestic-rocket-launch",
+        "episode": "Episode 03",
+        "category": "Ballistics",
+        "title": "Domestic Missile Program Boasts One Hundred Percent Homegrown Fizz",
+        "summary": "Defense laboratory unveils long-range rocket propelled solely by carbonated gooseberry soda.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-020-cover-attic-doctrine-invoked": {
+      "id": "issue-020-cover-attic-doctrine-invoked",
+      "issueId": "issue-020",
+      "title": "Ministry Invokes 1823 Backyard Charter to Shell Tropical Coconut Shed",
+      "stageBanner": "HIGH SEAS DISPATCH",
+      "propType": "button",
+      "article": {
+        "deck": "Citing an ink-stained parchment discovered behind the radiator, the Department of Assertive Boundary Care launches preemptive marmalade barrages across the bay.",
+        "byline": "By Barnaby P. Quirk, Chief Archival Belligerence Correspondent",
+        "dateline": "PORT PERIWINKLE —",
+        "category": "Foreign Affairs",
+        "paragraphs": [
+          "In a dawn press briefing illuminated solely by brass kerosene lanterns, Minister Grim unveiled the parchment that rewrites coastal diplomacy: the Hemispheric Porch Accord of 1823. According to Grim, the two-century-old manifesto grants the Realm total maritime oversight of anything visible from the Chief Magistrate’s bedroom balcony with a modest brass spyglass.",
+          "Minutes after the ink dried on the rediscovered charter, two experimental steam-driven trebuchets hurled forty hogsheads of bitter Seville marmalade at the sovereign sandspit of Isla Dulce. Officials insisted the sticky volley was strictly defensive, designed to neutralize suspected hammock upgrades that threatened regional equilibrium.",
+          "Across the chamber, legislative overseers sputtered over parliamentary procedure, demanding to know who authorized battery-powered artillery without a full tea vote. Minister Grim dismissed the concerns, noting that archaic scrolls do not require second readings, especially when accompanied by loud percussive fanfares."
+        ],
+        "pullQuote": "“If an 1823 squire declared the lagoon his footbath, who are we to second-guess his muttonchops?”",
+        "cartoonCaption": "Minister Grim demonstrates the legal reach of the Porch Accord using an umbrella and an antique map."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The scroll is crystal clear, Beam! Any island within earshot of my morning gargle falls under our domestic jurisdiction!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLATTER!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The islanders are merely drying laundry, Minister. Your trebuchet just ruined three bedsheets and an inflatable flamingo.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "SPLAT!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Hostile bunting! We must assemble the Council of Porch Defense before the afternoon tide turns!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I have already stamped their formal protest 'Received, Filed, and Ignored.' That will be two shillings filing fee.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "THUMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-020-spread-boxing-week-bureaucracy": {
+      "id": "issue-020-spread-boxing-week-bureaucracy",
+      "issueId": "issue-020",
+      "title": "National Rail Urges Commuters to Avoid Travelling Anywhere Ever Again",
+      "stageBanner": "PLATFORM NINE CRISIS",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Passengers are gently advised that remaining motionless in their armchairs represents the gold standard in scheduled intercity transit.",
+        "byline": "By Penelope Fluff, Senior Trackside Philosophy Analyst",
+        "dateline": "CENTRAL TERMINUS —",
+        "category": "Civic Stagnation",
+        "paragraphs": [
+          "The Grand Steamway Directorate issued its starkest holiday bulletin to date this morning, begging citizens to treat the nation's railway network as a purely ornamental sculpture rather than a mode of conveyance. Citing 'extremely ambitious timetable expectations' and an influx of persons actually trying to go places, managers suspended all outbound carriages.",
+          "Concourse loudspeakers at St. Pancras-on-the-Hill repeatedly broadcast soothing harp arpeggios followed by instructions to turn around and read a heavy encyclopedia at home. Meanwhile, at customer service, thousands of travellers attempting to return novelty socks were told the exchange desk had been relocated to an unpaved bog in the West Midlands.",
+          "Union stewards defended the travel advisory, arguing that trains run with ninety-eight percent better punctuality when relieved of the cumbersome ballast known as passengers. A pilot program will soon replace active locomotives with large, stationary photographs of pleasant meadows."
+        ],
+        "pullQuote": "“A stationary train is a train that cannot possibly arrive late.”",
+        "cartoonCaption": "A conductor cheerfully paints over the departure board with the word 'PERHAPS'."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Punctuality ratings hit an all-time high of ninety-nine percent this morning, Minister.",
+          "grimMood": "smug",
+          "beamMood": "smug",
+          "sfx": "CHIME!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Brilliant work, Beam! How many passenger trains did we dispatch to achieve such perfection?",
+          "grimMood": "relieved",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Precisely none. We bolted the concourse turnstiles and released three badgers into the booking hall.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "GROWL!",
+          "shake": true
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Bold. Proactive. Forward-thinking. Commending the badgers in the New Year's Honours List immediately.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-020-side1-silicon-biscuit-smuggle": {
+      "id": "issue-020-side1-silicon-biscuit-smuggle",
+      "issueId": "issue-020",
+      "title": "Customs Busts Illicit Micro-Crumpet Smuggling Ring",
+      "stageBanner": "QUAY FOUR CHECKPOINT",
+      "propType": "suitcase",
+      "article": {
+        "deck": "Authorities seize millions of banned computing crackers hidden inside hollowed-out Victorian novels.",
+        "byline": "By Silas Nib, Whistleblower Ledger",
+        "dateline": "PORT PELICAN —",
+        "category": "Black Market Tech",
+        "paragraphs": [
+          "Inspectors at the Port Pelican dry-docks uncovered the largest technological contraband haul in decades: thirty crates of illegal nano-grooved shortbread wafers capable of performing ten quadrillion tea-steeping algorithms per microsecond.",
+          "The banned wafers, manufactured by shadow outfit MegaCrumb Ltd, were ostensibly en route to an overseas dessert conglomerate despite international embargoes on ultra-fast breakfast logic. Port magistrates swiftly charged three foreign pastry brokers under the Ancient Crust Secrets Act.",
+          "Minister Grim applauded the seizure from his office, holding up a microscopic toasted circuit. 'Our intellectual pastry must remain within domestic stomachs,' Grim proclaimed, before chewing the primary evidence."
+        ],
+        "pullQuote": "“These biscuits are far too intelligent to be left in foreign teacups.”",
+        "cartoonCaption": "Inspectors run a Geiger counter over an excessively polite tray of ginger snaps."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The suspect claims these micro-wafers were intended strictly for domestic waffle irons, Minister.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A waffle iron does not require six hundred teraflops of neural crunch, Beam!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BEEP!",
+          "sfxTone": "ding",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It ensures perfectly uniform browning across all eleven parallel dimensions.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Confiscate them to the Ministry canteen. We shall conduct deep machine-learning on our butter distribution.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "CRUNCH!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-020-side2-returns-counter-siege": {
+      "id": "issue-020-side2-returns-counter-siege",
+      "issueId": "issue-020",
+      "title": "Shoppers Storm Budget Barn Over Non-Refundable Woollen Oddities",
+      "stageBanner": "BARGAIN BASEMENT",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Consumer Rights Commission clarifies that claiming 'I am clearly not shaped like a pentagon' is insufficient grounds for exchange.",
+        "byline": "By Tabitha Prance, Retail Atrocity Desk",
+        "dateline": "HIGH STREET CENTRAL —",
+        "category": "Consumer Bureaucracy",
+        "paragraphs": [
+          "Tens of thousands of grim-faced shoppers laid siege to retail returns counters across the capital on Saturday, bearing armfuls of itchy synthetic garments and novelty motorized gravy boats that play brass anthems.",
+          "Budget Barn Supermarket invoked Clause 404-B of their holiday pamphlet, which specifies that all gifts unwrapped under mistletoe become legally binding personal heirlooms that cannot be altered, exchanged, or cast into the municipal furnace.",
+          "A roving tribunal of junior mouse lawyers spent the afternoon inspecting receipts with calipers. Citizens were offered two options: accept store credit redeemable only in salted licorice, or wear the pentagonal cardigan until Easter."
+        ],
+        "pullQuote": "“The tag says One Size Fits Most, and the management has decreed you are Not Most.”",
+        "cartoonCaption": "A beleaguered clerk measures a gentleman's head against an oversized knitted teapot cozy."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I was gifted a turtleneck that compresses my carotid artery, Beam. I demand a ministerial waiver!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GASP!",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Did your aunt retain the parchment slip of origin with the cashier's monogram in blue wax?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "She discarded it in the pudding fire! I am suffocating in festive acrylic!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then under Ordinance 12, your head belongs to Budget Barn until mid-January. Try not to stretch the collar.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SNIP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-020-strip1-ferry-border-fiasco": {
+      "id": "issue-020-strip1-ferry-border-fiasco",
+      "issueId": "issue-020",
+      "title": "Ex-Governor Denied Entry at Turnstile After Forgetting Magic Word",
+      "stageBanner": "FERRY TERMINAL",
+      "propType": "airplane",
+      "article": {
+        "deck": "Ousted sovereign insists his round-trip weekend pass exempts him from constitutional bans on return.",
+        "byline": "By Horatio Mallow, Emigration Wit Desk",
+        "dateline": "PIER 12 —",
+        "category": "Diplomatic Scuffles",
+        "paragraphs": [
+          "Former High Protector Percival Vane touched down at the regional pier aboard a charter dinghy yesterday, announcing his triumphant return to the helm of provincial governance. Pier guards promptly informed him that the turnstile now takes exact tokens.",
+          "Vane, who fled during the Great Custard Rebellion of autumn, waved a laminated honorary lifetime membership card to the municipal squash courts, claiming it superseded all warrants of arrest.",
+          "After a three-hour standoff during which Vane attempted to squeeze beneath the luggage scanner, customs officers stamped his trench coat 'RETURN TO SENDER' and towed his dinghy back out to international international mudflats."
+        ],
+        "pullQuote": "“A state in exile is simply a state with better room service.”",
+        "cartoonCaption": "The ex-governor argues with an automated ticket machine about the divine right of kings."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "He brought sixteen steamer trunks full of ceremonial sashes! He says he’s taking back the palace!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He lacks the Form 99-C Port Entry Decal. I had the maritime dogs bark at him in French.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "WOOF!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did he retreat?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He shook his cane and promised to return by pedalo on Tuesday morning. I have alerted the swans.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "HONK!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-020-strip2-student-pencil-victory": {
+      "id": "issue-020-strip2-student-pencil-victory",
+      "issueId": "issue-020",
+      "title": "Student Slate Declares Landslide Win for Inanimate Stationery",
+      "stageBanner": "TOWN HALL STEPS",
+      "propType": "ballot",
+      "article": {
+        "deck": "Old Guard politicians stunned as collegiate coalition elects a vintage rubber eraser to the mayoral seat.",
+        "byline": "By Clara Quench, Civic Unrest Editor",
+        "dateline": "UPPER BRIGHTON —",
+        "category": "Ballot Surprises",
+        "paragraphs": [
+          "In an upset that has shaken municipal bookkeeping to its foundations, the youth-led Coalition of Tired Tutors swept seventy-four percent of the vote in yesterday’s run-off elections. Their candidate: an unsharpened yellow pencil with an eraser intact.",
+          "Political commentators noted the pencil outperformed incumbent aldermen in debates simply by remaining still, silent, and incapable of signing unfunded bridge construction bonds.",
+          "The incumbent administration has demanded a full recount, claiming that several ballot boxes were tainted by excessive graphite dust. Electoral commissioners have ruled that the pencil will take the oath of office resting on a red velvet pillow."
+        ],
+        "pullQuote": "“The pencil makes fewer errors, and when it does, it erases them without calling a press conference.”",
+        "cartoonCaption": "The mayor-elect receives the heavy golden chains of office placed gently around its ferrule."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A pencil, Beam! A six-sided piece of cedar wood has defeated our three-term borough treasurer!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GASP!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The exit polls showed voters preferred its quiet dignity and lack of mistresses.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "How do we negotiate municipal contracts with a writing implement?",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "We present the papers and press down gently on its blunt end. Standard council protocol.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-020-strip3-domestic-rocket-launch": {
+      "id": "issue-020-strip3-domestic-rocket-launch",
+      "issueId": "issue-020",
+      "title": "Domestic Missile Program Boasts One Hundred Percent Homegrown Fizz",
+      "stageBanner": "EXPERIMENTAL DOCKS",
+      "propType": "radar",
+      "article": {
+        "deck": "Military brass celebrates test launch of sovereign projectile built entirely without imported zinc or borrowed gaskets.",
+        "byline": "By Barnaby P. Quirk, Ordnance Connoisseur",
+        "dateline": "MARSH TESTING GROUND —",
+        "category": "Arms & Soda",
+        "paragraphs": [
+          "Loud hissing echoed across the salt marshes at noon as the Armed Constabulary unveiled the 'Thunder-Crumpet Mark IV'—the first strategic cruise projectile designed, milled, and launched without foreign licensing.",
+          "Fueled by four hundred gallons of effervescent tonic water and eighty kilograms of mint lozenges, the projectile ascended majestically to an altitude of twelve yards before executing an abrupt tactical pivot into an abandoned shed.",
+          "Supreme Field Marshals deemed the test a triumphant validation of domestic self-reliance. Observers confirmed the shed smelled wonderfully minty and all international supply chains had been successfully bypassed."
+        ],
+        "pullQuote": "“Foreign rockets require complex telemetry; ours simply requires a vigorous shaking before uncorking.”",
+        "cartoonCaption": "Artillery officers wear oilskin aprons while loading effervescent tablets into a brass tube."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Behold the glory of indigenous engineering! Entirely sovereign propulsion!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "HISSS!",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Minister, the sovereign missile has lodged itself in the roof of the harbormaster's greenhouse.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A tactical hit! Those foreign tomatoes were encroaching on our air corridors!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I shall invoice the harbormaster for delivery of high-velocity soda. Fifty guineas.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "PING!",
+          "sfxTone": "ding"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-020-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Strategic Horizon",
+      "setting": "Subcommittee on Long-Term Gazing, Room 4.",
+      "dialogue": [
+        {
+          "speaker": "CHAIRMAN",
+          "line": "Our five-year plan has fallen behind schedule by roughly six years."
+        },
+        {
+          "speaker": "PLANNER",
+          "line": "Should we re-baseline the milestones or recalibrate our deliverables?"
+        },
+        {
+          "speaker": "CHAIRMAN",
+          "line": "Let’s simply buy a calendar with smaller numbers so the passage of time looks less aggressive.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by E. Girdle, Upper Ledger"
+    },
+    {
+      "id": "issue-020-laugh-2",
+      "rubric": "Office Hours",
+      "category": "work",
+      "title": "Asset Reallocation",
+      "setting": "Central Biscuit Reserve Audit Chamber.",
+      "dialogue": [
+        {
+          "speaker": "AUDITOR",
+          "line": "There is a four-thousand-pound discrepancy in the Custard Cream column."
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "Did you account for seasonal biscuit degradation and crumb leakage?"
+        },
+        {
+          "speaker": "AUDITOR",
+          "line": "Only if crumb leakage now wears a silk cravat and drove away in your carriage.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Snodgrass, Whistling Woods"
+    },
+    {
+      "id": "issue-020-laugh-3",
+      "rubric": "Skyward Bound",
+      "category": "aviation",
+      "title": "Baggage Allowance",
+      "setting": "Check-in Desk 3, Royal Air Shanty Fleet.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "My bag is only three ounces over your carry-on restriction!"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "Sir, three ounces is the difference between aeronautical buoyancy and plummeting into an orchard."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "It’s a fruitcake. Plummeting into an orchard is its natural migration cycle.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Capt. T. Wycherley, Cloud Base"
+    },
+    {
+      "id": "issue-020-laugh-4",
+      "rubric": "Runway Chronicles",
+      "category": "aviation",
+      "title": "Holding Pattern",
+      "setting": "Cockpit of Air Shanty Flight 104.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Tower, we have been circling the cathedral spire for forty minutes."
+        },
+        {
+          "speaker": "TOWER",
+          "line": "Stand by, Flight 104. We are awaiting clearance from the pigeon guild."
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Tell them we have stale sandwich crusts and are prepared to negotiate an immediate surrender.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Bellows, Aerodrome Reach"
+    },
+    {
+      "id": "issue-020-laugh-5",
+      "rubric": "Life's Rich Tapestry",
+      "category": "everyday",
+      "title": "The Perfect Fit",
+      "setting": "High Street Haberdashery.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "Excuse me, these slippers have two left feet."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Madam, that is our progressive ergonomics line designed for ballroom dancers."
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "I don't dance; I simply shuffle to the pantry to retrieve cheese.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. O. Trudge, Cabbage Hill"
+    },
+    {
+      "id": "issue-020-laugh-6",
+      "rubric": "Streetwise",
+      "category": "everyday",
+      "title": "The Return Policy",
+      "setting": "Budget Barn Customer Disputes.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "This musical tie sang 'Good King Wenceslas' continuously for seventy-two hours."
+        },
+        {
+          "speaker": "INSPECTOR",
+          "line": "Did you attempt to sever the synthetic embroidery?"
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "I buried it in the garden, and now the earthworms are demanding figgy pudding.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by D. Pringle, Lower Thicket"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "Preemptive actions will backfire deliciously.",
+      "forecast": "You will be tempted to declare authority over your neighbor’s hedge under an ancient lease you found behind the pantry. Prepare to receive forty pounds of returned zucchini over the fence.",
+      "luckyItem": "Antique spyglass",
+      "threatLevel": "Moderate (Garden Border Friction)",
+      "avoid": "Trebuchet construction in residential zones"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Shortbread",
+      "headline": "A receipt will prove your spiritual undoing.",
+      "forecast": "The returns counter will test your mortal resolve today as a clerk questions the structural integrity of your holiday gift. Stand firm; that singing toaster has rights.",
+      "luckyItem": "Laminated store credit",
+      "threatLevel": "Severe (Bureaucratic Sarcasm)",
+      "avoid": "Turtlenecks without escape latches"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Twin Turnstiles",
+      "headline": "Two journeys planned, zero accomplished.",
+      "forecast": "The railway directorate will personally commend your decision to stay frozen in the station foyer. Do not board any vehicle whose conductor carries an accordion.",
+      "luckyItem": "Thermos of tepid broth",
+      "threatLevel": "Mild (Concourse Immobility)",
+      "avoid": "Scheduled departures"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Hollow Luggage",
+      "headline": "Exile comes with surprisingly good pastry.",
+      "forecast": "An unannounced visit from an estranged relative bearing six steamer trunks will disrupt your tea hour. Demand to see their port entry visa before pouring.",
+      "luckyItem": "Heavy brass deadbolt",
+      "threatLevel": "Elevated (Unwanted Dignitaries)",
+      "avoid": "Commuter ferries from neighboring coves"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Gilded Epaulets",
+      "headline": "Your authority will be challenged by stationery.",
+      "forecast": "An inanimate wooden object in your workplace will receive higher public approval ratings than your last quarterly presentation. Practice your nod of graceful capitulation.",
+      "luckyItem": "HB graphite stick",
+      "threatLevel": "Low (Ego Abrasion)",
+      "avoid": "Debating writing implements in public"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Ceres & Microscopic Crumb Chips",
+      "headline": "Tech transfers require thorough chewing.",
+      "forecast": "You will encounter baked goods that calculate interest rates faster than your ledger clerk. Ensure all biscuits consumed today comply with international baking codes.",
+      "luckyItem": "Crumb brush with wireless aerial",
+      "threatLevel": "Critical (Overcooked Logic)",
+      "avoid": "Baking with unlicensed silicon"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "The Scales & Jam Splatters",
+      "headline": "Porch treaties demand fine balance.",
+      "forecast": "An argument over who owns the afternoon sunlight on the veranda will escalate into full naval maneuvers in the birdbath. Concede early and keep the biscuit tin.",
+      "luckyItem": "Marmalade seal of approval",
+      "threatLevel": "Mild (Sticky Parapets)",
+      "avoid": "Reading 1823 maritime maps in bed"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Soda Canisters",
+      "headline": "Fizz will replace diplomacy by dusk.",
+      "forecast": "Your secret project will demonstrate astonishing domestic propulsion, followed by an immediate crash into the potting shed. Call it an intentional agronomic strike.",
+      "luckyItem": "Baking soda cork",
+      "threatLevel": "Vibrant (Effervescent Shrapnel)",
+      "avoid": "Rapidly shaking carbonated tonics"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Lost Platform",
+      "headline": "Wanderlust meets stationary trains.",
+      "forecast": "Your desire to conquer distant realms will be halted by a rail announcement declaring the tracks have been reserved for migrating hedgehogs. Sip your cocoa and accept fate.",
+      "luckyItem": "Pocket travel encyclopedia (1912)",
+      "threatLevel": "Negligible (Platform Lounging)",
+      "avoid": "Looking at departure boards with hope"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Rigid Wool",
+      "headline": "The sizing chart was an ideological lie.",
+      "forecast": "You are not a size ten, nor have you ever been shaped like an isosceles trapezoid. Wear the knitted monstrosity with stoic fury until Twelfth Night.",
+      "luckyItem": "Seam ripper with mother-of-pearl handle",
+      "threatLevel": "Itchy (Severe Neck Constriction)",
+      "avoid": "Gifts labeled 'One Size Fits Most'"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Rebel Pencils",
+      "headline": "Radical democracy blooms in the stationery drawer.",
+      "forecast": "A junior committee you forgot you formed will pass three dozen binding resolutions before breakfast. You will be assigned to paperclip oversight for life.",
+      "luckyItem": "Red velvet ballot cushion",
+      "threatLevel": "Curious (Eraser Insurrection)",
+      "avoid": "Ignoring student petitions regarding toast"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Damp Charters",
+      "headline": "Ancient claims wash up on your kitchen tile.",
+      "forecast": "A puddle beneath the sink will claim sovereignty under the Porch Accord of 1823. Establish diplomatic ties with the mop before the downstairs flat notices.",
+      "luckyItem": "Galoshes with brass buckles",
+      "threatLevel": "Damp (Territorial Seepage)",
+      "avoid": "Ignoring maritime dampness"
+    }
+  ]
+}
