@@ -103,5 +103,12 @@
     "emailId": "em_6fyck4ftkg8p3b9rp12yyx0nf8",
     "subject": "🗞️ The Daily Absurd: Ministry Invokes 1823 Backyard Charter to Shell Tropical Coconut Shed",
     "idempotencyKey": "daily-absurd-newsletter-issue-020"
+  },
+  "issue-021": {
+    "status": "sent",
+    "sentAt": "2026-12-29T20:39:22.531Z",
+    "emailId": "em_45hkanrvv885p8n8y2h9ty7gtc",
+    "subject": "🗞️ The Daily Absurd: Catapult Strike on Marmalade Strait Deemed 'Proportional Pastry Defense'",
+    "idempotencyKey": "daily-absurd-newsletter-issue-021"
   }
 }
