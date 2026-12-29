@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-021",
+    "editionDate": "2026-12-29",
+    "shortLabel": "Issue 021 · BISCUITS & BARRAGES",
+    "issueBadge": "Issue No. 021 · December 29, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / DIPLOMATIC TURMOIL",
+    "coverTag": "Diplomacy · Daily Ink Edition",
+    "coverCaption": "Minister Grim frantically recalibrates the pantry catapult while Director Beam drafts an apology to the Archipelago of Citrus.",
+    "coverSketchId": "issue-021-cover-marmalade-strait-incident",
+    "tickerHeadlines": [
+      "DEPARTMENT OF COMMON SENSE PROMISES TO LOCATE LOST DRILL BITS BEFORE DRILLING RESUMES",
+      "BUDGET BARN DECLARES SURPLUS OF UNWANTED WOOLEN SOCKS FOLLOWING BOXING DAY ROUT",
+      "SUPREME HERALD OF NAPS PLEDGES EXTENDED RECESS ACROSS ENTIRE EASTERN HEMISPHERE"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-021-side1-budget-barn-liquidation",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "RETAIL COLLAPSE",
+        "title": "Budget Barn Enters Receivership After Offering 120% Off All Tinned Meats",
+        "summary": "Budget Barn Supermarket suspends operations after accidentally discounting their own inventory into negative currency.",
+        "ctaLabel": "Watch the bit"
+      },
+      {
+        "id": "issue-021-side2-returns-desk-insurgency",
+        "theme": "gold",
+        "eyebrow": "POST-YULE CHAOS",
+        "title": "Returns Desk Declares Martial Law Over Mislabelled Tweed Vests",
+        "summary": "Civil unrest sweeps the apparel returns desk as thousands contest the sizing of reindeer-themed knitwear.",
+        "ctaLabel": "See the bit"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-021-strip1-cave-art-quarry-dilemma",
+        "episode": "Episode 01",
+        "category": "Archaeology",
+        "title": "Ancient Ochre Handprints Threatened by Subcontractor's Need for Gravel",
+        "summary": "Quarry foremen uncover eight-thousand-year-old wall doodles and immediately attempt to pave them into a car park.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-021-strip2-war-powers-pastry-debate",
+        "episode": "Episode 02",
+        "category": "Governance",
+        "title": "Parliamentary Faction Pushes 'War Scone Resolution' to Restrain Ministerial Artillery",
+        "summary": "Senators demand a formal bell-ringing vote before any further catapults may launch pastries across borders.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-021-strip3-historic-badger-landslide",
+        "episode": "Episode 03",
+        "category": "Elections",
+        "title": "Scholars Hallow Historic Election as Preserved Badger Claims Seat on Canal Trust",
+        "summary": "Scholars declare recent by-election of a stuffed badger to the Board of Canals to be of momentous constitutional weight.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-021-cover-marmalade-strait-incident": {
+      "id": "issue-021-cover-marmalade-strait-incident",
+      "issueId": "issue-021",
+      "title": "Catapult Strike on Marmalade Strait Deemed 'Proportional Pastry Defense'",
+      "stageBanner": "THE GRAND DIPLOMATIC ATRIUM",
+      "propType": "button",
+      "article": {
+        "deck": "High Council convenes an emergency midnight snack session after rogue artillery tosses six dozen scones across sovereign marine waters.",
+        "byline": "By Barnaby P. Quirk, Senior Calamity Correspondent",
+        "dateline": "LOWER PUDDLETHORPE —",
+        "category": "Diplomacy",
+        "paragraphs": [
+          "The High diplomatic corridor was thrown into polite hysterics late yesterday evening after the Skyway Defense perimeter accidentally triggered its automated scone-delivery catapult. Intended to distribute holiday rations to distant lighthouse keepers, the heavy pastry projectile instead traversed twenty nautical leagues, landing squarely upon the breakfast terrace of the neighboring Archipelago of Citrus.",
+          "Emergency delegates gathered around the Mahogany Table at dawn to debate whether the incident constituted an unprovoked carbohydrate invasion or merely an aggressive offer of brunch. Minister Grim maintained that the deployment was purely ceremonial, though envoys from the Great Northern Bloc immediately tabled an eighty-page resolution condemning 'imperialist strawberry jam distribution without prior customs clearance.'",
+          "Meanwhile, backbench delegates have drafted the War Pastry Act, which would require ministerial approval before any confectionery weighing over twelve ounces may be launched via mechanical trebuchet. Director Beam insisted that biscuit-based deterrence remains the cornerstone of modern oceanic security, even as custodial staff swept clotted cream off international boundary charts."
+        ],
+        "pullQuote": "“We did not fire upon their sovereignty; we merely expedited afternoon tea with excessive muzzle velocity.”",
+        "cartoonCaption": "Minister Grim justifies pastry ballistics before the Pan-Global Toast Tribunal."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It was not an act of belligerence! It was an aggressive gift basket delivered at supersonic speed!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The Archipelago's ambassador claims the scone breached their airspace and took out a potted ficus.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did they at least eat the ficus with clotted cream? We have treaties regarding proper etiquette!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They returned fire with a crate of sour limes. I have mobilized the tiny mouse lawyer to sue for tartness.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-021-spread-eleven-year-old-grand-arch-pontiff": {
+      "id": "issue-021-spread-eleven-year-old-grand-arch-pontiff",
+      "issueId": "issue-021",
+      "title": "Eleven-Year-Old Crowned Supreme Custodian of the Celestial Sandbox",
+      "stageBanner": "HIGH SANCTUARY OF ETERNAL RECESS",
+      "propType": "cake",
+      "article": {
+        "deck": "A fifth-grader ascends to the spiritual leadership of the Steppes, immediately declaring all bedtime ordinances null and void.",
+        "byline": "By Penelope Plunkett, Bureau of Vexillology & Vows",
+        "dateline": "NORTHERN PRAIRIE SPICEWAY —",
+        "category": "Spiritual Bureaucracy",
+        "paragraphs": [
+          "In a ceremony accompanied by silver horns and an orchestra of kazoos, an eleven-year-old boy was formally enthroned this Tuesday as the Supreme Patriarch of Contemplation. The young pontiff, chosen after correctly identifying his predecessor's favorite novelty pencil sharpener from a tray of sacred relics, wasted no time reshaping millennium-old spiritual doctrine.",
+          "His Holiness's first official encyclical declared that afternoon quiet hours must be preceded by compulsory milk chocolate, and that spinach is henceforth an ontological heresy. Neighboring administrative powers registered immediate protests, warning that installing an elementary schooler at the pinnacle of regional devotion threatens decades of carefully negotiated bedtime compliance pacts.",
+          "The High Council of Elders shrugged off foreign criticism, pointing out that an eleven-year-old exhibits far greater moral clarity than the previous council of septuagenarians. 'He has already resolved three territorial trade squabbles by simply using the ancient doctrine of rock-paper-scissors,' noted one chancellor, brushing crumbs from the holy velvet cushion."
+        ],
+        "pullQuote": "“Enlightenment is knowing you do not have to finish your green beans if you outrank the cook.”",
+        "cartoonCaption": "The Young Patriarch issues an infallible decree banning Monday morning algebra."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Our international observers report the new Patriarch has outlawed bedtimes across six provinces.",
+          "grimMood": "smug",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Preposterous! What is the Bureau of Perpetual Reviews doing about this collapse of curfew?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "WHISTLE!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Nothing. He appointed our chief auditor as Grand Master of Tetherball. Morale has never been higher.",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Send him a diplomatic carton of juice boxes before he declares homework a criminal offense!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CLATTER!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-021-side1-budget-barn-liquidation": {
+      "id": "issue-021-side1-budget-barn-liquidation",
+      "issueId": "issue-021",
+      "title": "Budget Barn Enters Receivership After Offering 120% Off All Tinned Meats",
+      "stageBanner": "AISLE 4, THE DISCOUNT CITADEL",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Retail chain owes customers thirty thousand groats after an aggressive clearance algorithm defies basic arithmetic.",
+        "byline": "By Silas Pennywise, Fiscal Forensics",
+        "dateline": "GREATER SHILLINGFORD —",
+        "category": "High Finance",
+        "paragraphs": [
+          "The storefronts of Budget Barn Supermarket remained locked behind iron grills this morning following a catastrophic promotional event known as 'Mega-Savings Monday.' In an effort to undercut rival Fancy Fresh Marketplace, automated registers were instructed to reduce tin prices by fifteen percent every hour, resulting in customers being handed cash to haul away pickled herring.",
+          "Accountants summoned by the Ministry discovered that the store's vault was entirely depleted, while local basements were filled to structural capacity with discount luncheon meat. Creditors have moved in to seize three pallets of surplus flypaper and an estimated two million expired loyalty vouchers.",
+          "The tiny mouse lawyer, representing disappointed coupon holders, announced a class-action filing demanding that Budget Barn fulfill its promise of unlimited complimentary garden hoses. 'A promise made in neon signage cannot be voided simply because gravity and mathematics disagree,' the attorney squeaked."
+        ],
+        "pullQuote": "“We achieved unprecedented retail velocity, right off the edge of fiscal reality.”",
+        "cartoonCaption": "Shoppers wheelbarrow coins away from the insolvent register."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Budget Barn owes four hundred groats to a customer who bought eight cans of potted tongue.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "How does buying canned tongue generate negative debt?! Who approved that register code?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "TICK-TOCK"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The algorithm was calibrated to be 'unbeatable.' Technically, it succeeded. No competitor can afford to pay people to shop.",
+          "grimMood": "shocked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Seize their leftover tinned puddings for the Central Biscuit Reserve before the liquidators arrive!",
+          "grimMood": "panicked",
+          "beamMood": "relieved",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-021-side2-returns-desk-insurgency": {
+      "id": "issue-021-side2-returns-desk-insurgency",
+      "issueId": "issue-021",
+      "title": "Returns Desk Declares Martial Law Over Mislabelled Tweed Vests",
+      "stageBanner": "CUSTOMER GRIEVANCE MEZZANINE",
+      "propType": "suitcase",
+      "article": {
+        "deck": "Consumers armed with receipts without barcodes demand full recompense for woolens fitted for mythical giants.",
+        "byline": "By Tabitha Snip, Consumer Defence Desk",
+        "dateline": "OATMEAL DOWNS —",
+        "category": "Civil Grievances",
+        "paragraphs": [
+          "Baffled shop clerks barricaded themselves behind stacks of unwanted novelty slippers this morning as the annual Post-Festive Return Tide reached category four intensity. Shoppers brandishing lime-green cardigans and unworn smoking jackets rejected store credit, demanding full monetary restitution and public apologies from textile manufacturers.",
+          "The Department of Common Sense dispatched three neutral adjudicators to inspect a disputed size 10 vest that could comfortably envelope a full-grown Highland bullock. 'The tag clearly says Medium, yet three grown men can play badminton inside the armholes,' shouted one enraged claimant.",
+          "Store policies requiring an original parchment slip signed by the archduke have only inflamed tensions on the customer service floor. The tiny mouse lawyer has arrived with an easel to demonstrate that holiday gift recipients have an inherent constitutional right to items that do not itch."
+        ],
+        "pullQuote": "“I asked for a snug vest and received an offshore circus tent.”",
+        "cartoonCaption": "A shopper attempts to fit a grandfather clock into an oversized Christmas jumper."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why are there barricades outside Fancy Fresh? Is it an ideological uprising?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Worse. Relatives are attempting to exchange reindeer pullovers without the gift receipt.",
+          "grimMood": "shocked",
+          "beamMood": "smug",
+          "sfx": "GASP!"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Lord help us. Inform them store credit is non-transferable and only valid on turnips!",
+          "grimMood": "panicked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "I tried that. They threw an itchy balaclava at my head. We must negotiate.",
+          "grimMood": "deadpan",
+          "beamMood": "deadpan",
+          "sfx": "BOING!",
+          "sfxTone": "pop"
+        }
+      ]
+    },
+    "issue-021-strip1-cave-art-quarry-dilemma": {
+      "id": "issue-021-strip1-cave-art-quarry-dilemma",
+      "issueId": "issue-021",
+      "title": "Ancient Ochre Handprints Threatened by Subcontractor's Need for Gravel",
+      "stageBanner": "CAVERN EXCAVATION PIT 9",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Prehistoric masterpiece declared 'in the direct flight path of the new access ramp' by civic engineers.",
+        "byline": "By Digby Chisel, Antiquities Inspector",
+        "dateline": "BASALT BLUFFS —",
+        "category": "Heritage Defense",
+        "paragraphs": [
+          "A magnificent frieze of prehistoric hunting scenes, untouched since the Mesolithic dawn, is currently facing down a heavy diesel steamroller. Excavators clearing shale for a new municipal roundabout claimed they mistook the eight-thousand-year-old charcoal mastodons for crude graffiti left by last week's paving crew.",
+          "Archaeologists from the Grand Academy rushed to the scene armed with trowels, red tape, and defensive velvet ropes. 'These paintings depict the sacred hunt of the celestial woolly mammoth,' gasped the Chief Curator. 'Your cement mixer is parked directly upon an ancient hunter's ankle.'",
+          "The Bureau of Perpetual Reviews has proposed a sensible compromise: the historical cavern will be preserved in its entirety, provided all ancient mammoths be repainted wearing reflective high-visibility work vests to conform with modern worksite safety codes."
+        ],
+        "pullQuote": "“We respect the antiquity, but gravel is gravel and roundabouts wait for no hunter-gatherer.”",
+        "cartoonCaption": "A surveyor holds a plumb line against a sacred prehistoric bison."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Stop the bulldozers! That cave wall contains mankind's earliest known tax invoice!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "sfx": "HALT!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The foreman says it looks like a stick figure chasing a pig, and the parking lot requires fifty tons of crushed rock.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "That stick figure is an ancient chieftain! Show some respect and move the tarmac five yards left!",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Five yards left puts the ramp through the gift shop. The tiny mouse lawyer is drafting an injunction on parchment.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-021-strip2-war-powers-pastry-debate": {
+      "id": "issue-021-strip2-war-powers-pastry-debate",
+      "issueId": "issue-021",
+      "title": "Parliamentary Faction Pushes 'War Scone Resolution' to Restrain Ministerial Artillery",
+      "stageBanner": "HOUSE OF STANDING COMMITTEES",
+      "propType": "committee",
+      "article": {
+        "deck": "Legislators argue that launching baked goods abroad requires seventy-two hours of prior parliamentary bickering.",
+        "byline": "By Hesperus Fogg, Parliamentary Murmurs",
+        "dateline": "UPPER PARLIAMENT —",
+        "category": "Constitutional Squabbles",
+        "paragraphs": [
+          "Furious debate shook the parquet flooring of the Upper Chamber today as opposition benchers tabled the Catapult Limitation Accord. The bill would strip executive ministers of the authority to fire heavy breakfast rolls without first presenting three color-coded economic forecasts to an exploratory sub-panel.",
+          "'If the Minister can fling cherry tarts into the Marmalade Strait without so much as a by-your-leave, what stops him from dropping wedding cakes upon the Duchy tomorrow?' thundered an elder peer, waving an empty pie tin in righteous indignation.",
+          "Minister Grim countered that modern diplomacy requires 'rapid carbohydrate deployability,' arguing that the twenty minutes needed to convene parliament would allow rival navies to eat all the marmalade uncontested. The measure was referred to committee for indefinite biscuit tasting."
+        ],
+        "pullQuote": "“No single man should possess the unchecked authority to unleash the raspberry jam cannon.”",
+        "cartoonCaption": "Lawmakers debate the legal distinction between an appetizer and an act of war."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They want me to file an environmental impact statement every time the catapult fires a crumpet!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It is called democratic oversight, Minister. You cannot wage unauthorized confectionary warfare.",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It was not confectionary warfare! It was aggressive catering!",
+          "grimMood": "shocked",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Tell that to the committee. They have subpoenaed the royal baker for testimony under oath.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-021-strip3-historic-badger-landslide": {
+      "id": "issue-021-strip3-historic-badger-landslide",
+      "issueId": "issue-021",
+      "title": "Scholars Hallow Historic Election as Preserved Badger Claims Seat on Canal Trust",
+      "stageBanner": "CANAL DOCKWAY GUILDHALL",
+      "propType": "ballot",
+      "article": {
+        "deck": "Voters reject three seasoned civil servants in favor of taxidermied woodland creature promising absolute silence.",
+        "byline": "By Martha Spindle, Civic Oddities",
+        "dateline": "MARSH-ON-THE-HILL —",
+        "category": "Electoral Analysis",
+        "paragraphs": [
+          "Constitutional historians have hailed Tuesday's by-election in the marshlands as a tectonic realignment in municipal politics. The victor, a Victorian stuffed badger named Barnaby Brock, captured eighty-seven percent of the popular vote after running on an austere platform of never introducing new legislation.",
+          "'It is an historic milestone that dwarfs every precedent in our civic textbooks,' declared the Regius Professor of Civic Stagnation. 'Voters have signaled that an immobile mustelid in glass casing is substantially less damaging to the water table than any living candidate.'",
+          "Defeated councilmen have filed an appeal, alleging that the badger failed to fulfill residency requirements on the grounds that it resides on the mantlepiece of the local public house. The election board has dismissed the petition, confirming the badger's taxidermist was fully licensed."
+        ],
+        "pullQuote": "“He doesn't promise, he doesn't spend, and he hasn't raised sewer fees once in forty years.”",
+        "cartoonCaption": "A returning officer pins the victor's rosette to a glass taxidermy vitrine."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The new canal commissioner has arrived. He is twelve inches tall and stuffed with sawdust.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "A stuffed badger won the seat?! What were the poll workers thinking?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "GASPS!"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The public preferred him. His campaign expenses were zero and he refuses to attend meetings.",
+          "grimMood": "relieved",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Fabulous heavens... put him on the Board of Perpetual Reviews immediately. He'll fit right in.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "CLUNK!",
+          "sfxTone": "clunk"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-021-laugh-1",
+      "rubric": "Skyway Chuckles",
+      "category": "aviation",
+      "title": "Airborne Lost and Found",
+      "setting": "Terminal 4 Baggage Inquest Counter.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "My suitcase had my luggage tags, my return receipts, and my winter coat. Where did it fly to?"
+        },
+        {
+          "speaker": "DISPATCHER",
+          "line": "According to our radar, your luggage enjoyed a lovely three-day layover in the Azores and has now attained citizenship."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Will it send postcards, or can I at least get my spare socks back?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Windward, Port Oust"
+    },
+    {
+      "id": "issue-021-laugh-2",
+      "rubric": "Runway Wit",
+      "category": "aviation",
+      "title": "Turbulence Protocol",
+      "setting": "Aboard Flight 204 descending through foggy cloudbanks.",
+      "dialogue": [
+        {
+          "speaker": "CAPTAIN",
+          "line": "Ladies and gentlemen, we are encountering mild choppy air. Please ensure your seatbelts are fastened securely."
+        },
+        {
+          "speaker": "STEWARD",
+          "line": "Captain, what should we do with the tray containing the Duchess's seven-tier trifle?"
+        },
+        {
+          "speaker": "CAPTAIN",
+          "line": "Distribute spoons immediately. Every altitude dip is now a communal dessert.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Flaps, Upper Bilge"
+    },
+    {
+      "id": "issue-021-laugh-3",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "Budget Surplus",
+      "setting": "Auditing Dept, Ministry of Common Sense.",
+      "dialogue": [
+        {
+          "speaker": "CHIEF AUDITOR",
+          "line": "We have an unaccounted surplus of three groats and twelve copper buttons."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Should we return it to the treasury or book it under miscellaneous snacks?"
+        },
+        {
+          "speaker": "CHIEF AUDITOR",
+          "line": "Spend it on twelve copper buttonholes immediately before the fiscal year ends and someone investigates.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by G. Ledger, Lower Ditch"
+    },
+    {
+      "id": "issue-021-laugh-4",
+      "rubric": "Desk Duty",
+      "category": "work",
+      "title": "The Infinite Memo",
+      "setting": "Conference Room B, 4:58 PM.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "We cannot adjourn until we reach consensus on whether paperclips should be organized by gauge or color."
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "Sir, the building janitor locked the outer doors thirty minutes ago."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Splendid! Now we can form an overnight task force to study the locks.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Quill, St. Swithin"
+    },
+    {
+      "id": "issue-021-laugh-5",
+      "rubric": "Everyday Absurdity",
+      "category": "everyday",
+      "title": "The Exchange Desk",
+      "setting": "Customer Service counter, Boxing Week.",
+      "dialogue": [
+        {
+          "speaker": "CUSTOMER",
+          "line": "I would like to exchange this scarf. It is entirely the wrong shade of festive despair."
+        },
+        {
+          "speaker": "CLERK",
+          "line": "Do you have the proof of purchase, the original twine, and a notarized affidavit from Aunt Beatrice?"
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "I have Aunt Beatrice herself in the carriage. She brought a crowbar.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Mrs. E. Crumble, High Wold"
+    },
+    {
+      "id": "issue-021-laugh-6",
+      "rubric": "Street Smarts",
+      "category": "everyday",
+      "title": "Ancient Finds",
+      "setting": "A backyard excavation in Suburbia.",
+      "dialogue": [
+        {
+          "speaker": "GARDENER",
+          "line": "I think I found an ancient Neolithic burial implement buried beneath the petunias!"
+        },
+        {
+          "speaker": "NEIGHBOR",
+          "line": "That is my garden trowel. You borrowed it in 2014 and forgot to return it."
+        },
+        {
+          "speaker": "GARDENER",
+          "line": "History is in the eye of the beholder, Arthur. Don't ruin my archaeological prestige.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by V. Sprout, Middleham"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Stray Projectiles",
+      "headline": "Watch the skies for baked goods.",
+      "forecast": "A sudden delivery of unexpected carbohydrates will disrupt your strategic breakfast planning. Duck when you hear the whir of mechanical catapult pulleys.",
+      "luckyItem": "Tin pastry shield",
+      "threatLevel": "Moderate (Confectionary Shrapnel)",
+      "avoid": "Standing under open skylights with open jars of jam"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & The Returns Queue",
+      "headline": "The tag says size 10, but the universe knows better.",
+      "forecast": "You will find yourself trapped in an existential dispute over woolen seam allowances. Do not accept store credit for merchandise that predates the Bronze Age.",
+      "luckyItem": "Tape measure stamped by the Crown",
+      "threatLevel": "Mild (Static Electricity)",
+      "avoid": "Reindeer sweaters with itchy collars"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Dual Subpoenas",
+      "headline": "A tiny mouse lawyer has thoughts on your paperwork.",
+      "forecast": "Two distinct factions will ask you to arbitrate an international biscuit treaty before lunch. Your signature will accidentally annex an ornamental fish pond.",
+      "luckyItem": "Three-piece thimble suit",
+      "threatLevel": "High (Conflicting Directives)",
+      "avoid": "Signing documents with blueberry juice"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Historical Cave Walls",
+      "headline": "Old graffiti offers today's best fiscal advice.",
+      "forecast": "You will discover a long-lost chore list scribbled behind the pantry cabinet. Do not let municipal pavers tarmac over your childhood stick figures.",
+      "luckyItem": "Charcoal stick",
+      "threatLevel": "Low (Dust & Memories)",
+      "avoid": "Bulldozers operating without historical permits"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Sacred Velvet Cushions",
+      "headline": "An eleven-year-old outranks you on spiritual matters.",
+      "forecast": "Your grand ambitions will be superseded by a decree demanding chocolate milk at mandatory recesses. Bow graciously and surrender your homework folder.",
+      "luckyItem": "Gold-leafed kazoo",
+      "threatLevel": "Moderate (Naptime Enforcement)",
+      "avoid": "Challenging fifth-graders to rock-paper-scissors"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Unbalanced Ledgers",
+      "headline": "Negative discounts will confound your arithmetic.",
+      "forecast": "A shopping transaction will result in the merchant paying you six groats to take their surplus canned tripe. Accept the windfall, but hire a cellar guard.",
+      "luckyItem": "Cast-iron wheelbarrow",
+      "threatLevel": "Severe (Surplus Luncheon Meat)",
+      "avoid": "Automated clearance kiosks with flickering screens"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Stuffed Mustelids",
+      "headline": "Silence proves your strongest campaign strategy.",
+      "forecast": "A taxidermy creature will challenge your civic authority simply by refusing to speak during meetings. Emulate its quiet dignity and keep your glass clean.",
+      "luckyItem": "Velvet display case",
+      "threatLevel": "Mild (Pungent Mothballs)",
+      "avoid": "Over-promising canal drainage improvements"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & The War Scone Accord",
+      "headline": "Artillery permits are required for dessert.",
+      "forecast": "Bureaucrats will demand prior authorization before you serve afternoon pie to out-of-town guests. Keep a spare lemon drizzle concealed beneath your trench coat.",
+      "luckyItem": "Hidden pastry holster",
+      "threatLevel": "Elevated (Pastry Inspection Patrols)",
+      "avoid": "Firing scones across municipal ditches"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & The Endless Access Ramp",
+      "headline": "Your bypass plan runs straight into ancient history.",
+      "forecast": "A project scheduled for quick completion will hit an eight-thousand-year-old obstruction of great artistic merit. Call it an outdoor museum and charge admission.",
+      "luckyItem": "High-visibility toga",
+      "threatLevel": "Moderate (Archaeological Delays)",
+      "avoid": "Ignoring red caution tape in basements"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Perpetual Audits",
+      "headline": "The button drawer requires strict reclassification.",
+      "forecast": "Your urge to categorize mismatched winter gloves will save the household from fiscal insolvency. Be vigilant: someone has slipped a poker chip into the jar.",
+      "luckyItem": "Brass sorting tray",
+      "threatLevel": "Negligible (Paper cuts)",
+      "avoid": "Uncertified haberdashery discounts"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Citrus Sovereignty",
+      "headline": "Sour fruit will cross your border uninvited.",
+      "forecast": "Diplomatic tensions with a stubborn colleague will manifest as an unsolicited lime crate on your desk. Brew marmalade immediately and declare a truce.",
+      "luckyItem": "Sugar cubes of neutrality",
+      "threatLevel": "Moderate (Citric Acidity)",
+      "avoid": "Escalating maritime fruit disputes"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & The Lost Scarf",
+      "headline": "The garment does not fit, but the legend endures.",
+      "forecast": "You will wander the aisles seeking an elusive size chart that matches human anatomy. Resign yourself to wearing blankets pinned with safety clasps.",
+      "luckyItem": "Over-large bone button",
+      "threatLevel": "Low (Drafty Wrists)",
+      "avoid": "Cashiers who demand original 19th-century parchment receipts"
+    }
+  ]
+}
