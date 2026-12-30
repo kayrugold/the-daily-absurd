@@ -110,5 +110,12 @@
     "emailId": "em_45hkanrvv885p8n8y2h9ty7gtc",
     "subject": "🗞️ The Daily Absurd: Catapult Strike on Marmalade Strait Deemed 'Proportional Pastry Defense'",
     "idempotencyKey": "daily-absurd-newsletter-issue-021"
+  },
+  "issue-022": {
+    "status": "sent",
+    "sentAt": "2026-12-30T23:33:32.950Z",
+    "emailId": "em_29x6rt49ng8a0rwrg3rej9dakn",
+    "subject": "🗞️ The Daily Absurd: THE GREAT PIXEL PURLOINING: WHO STOLE THE ALGORITHMIC SAUCE?",
+    "idempotencyKey": "daily-absurd-newsletter-issue-022"
   }
 }
