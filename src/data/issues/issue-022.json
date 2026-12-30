@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-022",
+    "editionDate": "2026-12-30",
+    "shortLabel": "Issue 022 · HOLIDAY HEADACHES",
+    "issueBadge": "Issue No. 022 · December 30, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CYBERNETIC HEISTS",
+    "coverTag": "Technology · Daily Ink Edition",
+    "coverCaption": "Minister Grim discovers that his prized algorithmic toaster has been purloined by an anonymous digital bandit.",
+    "coverSketchId": "issue-022-cover-digital-heist-mystery",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE ISSUES EMERGENCY CRUMB WARNING",
+      "SKYWAY AUTHORITY BATCHES RAINCLOUDS FOR NEW YEAR'S EVE",
+      "MYSTERIOUS DIGITAL SCAMP SWIPES CROWN JEWEL SAUCE RECIPE"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-022-side1-retail-milking-apology",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "RETAIL CONFESSIONS",
+        "title": "LUXURY CHIEF SORRY FOR 'MILKING' WEALTHY CLIENTS LIKE COWS",
+        "summary": "Luxury retail chiefs apologize for viewing affluent customers as dairy livestock.",
+        "ctaLabel": "Read the transcript"
+      },
+      {
+        "id": "issue-022-side2-marsh-water-return",
+        "theme": "gold",
+        "eyebrow": "MARSHLAND RENAISSANCE",
+        "title": "DESERTED CENTRAL MARSHES WELCOME BACK ERRANT PUDDLES",
+        "summary": "Central marshes celebrate the triumphant return of moisture after a lengthy bureaucratic dry spell.",
+        "ctaLabel": "Explore the reeds"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-022-strip1-coffee-ceasefire",
+        "episode": "Episode 01",
+        "category": "Workplace",
+        "title": "THE GREAT BREAKROOM TRUCE",
+        "summary": "Minister Grim attempts to negotiate peace between competing coffee machines.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-022-strip2-safety-settlement",
+        "episode": "Episode 02",
+        "category": "Security",
+        "title": "THE HALF-BILLION BUBBLE WRAP ACCORD",
+        "summary": "Safety settlements reach record highs as children demand bubble wrap safety nets.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-022-strip3-island-defiance",
+        "episode": "Episode 03",
+        "category": "Diplomacy",
+        "title": "THE SOVEREIGN BOOT STANDOFF",
+        "summary": "Island republic declares steadfast resistance against oversized footwear.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-022-cover-digital-heist-mystery": {
+      "id": "issue-022-cover-digital-heist-mystery",
+      "issueId": "issue-022",
+      "title": "THE GREAT PIXEL PURLOINING: WHO STOLE THE ALGORITHMIC SAUCE?",
+      "stageBanner": "MAIN COMPUTER VAULT — MIDNIGHT",
+      "propType": "phone",
+      "article": {
+        "deck": "Federal investigators are scrambling after a rogue cyberspace pilferer absconded with the Central Biscuit Reserve's most guarded recipe.",
+        "byline": "By Barnaby P. Quirk, Chief Technology Inquisitor",
+        "dateline": "SILICON MUDDLE —",
+        "category": "Technology",
+        "paragraphs": [
+          "In what local clerks are calling the greatest administrative caper since the Great Paperclip Shortage of aught-six, an unknown digital marauder bypassed twelve layers of password protection using nothing more than a very fast typewriter. The missing asset is the proprietary formula that dictates how precisely a biscuit should dunk into morning tea.",
+          "Director Beam immediately convened an emergency session of the Bureau of Perpetual Reviews, citing national security concerns over dry breakfast goods. 'If unauthorized scamps can walk away with our crown jewel baking syntax, what is next? The blueprint for the office water cooler?' Beam demanded, adjusting his spectacles with maximum bureaucratic gravity.",
+          "Meanwhile, market analysts are parsing leaked audio transcripts where an artificial intelligence supervisor allegedly referred to humanity as 'adequately hydrated cabbages.' Citizens have taken to the streets in mild confusion, unsure whether to update their operating systems or stock up on emergency marmalade."
+        ],
+        "pullQuote": "“We do not know who took the sauce, but we are fairly certain they forgot to bring toast.”",
+        "cartoonCaption": "Minister Grim inspecting the smoking remains of terminal zero."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The mainframe is completely gone, Beam! Only crumbs remain!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SLAM!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Calm yourself, Minister. Did you check behind the filing cabinet?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "It is an enterprise-grade neural network, not a missing staple remover!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Same difference. File form 88-B and let us go to lunch.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-022-spread-new-year-deluge": {
+      "id": "issue-022-spread-new-year-deluge",
+      "issueId": "issue-022",
+      "title": "DEPARTMENT OF SKIES PROMISES MUDDY RESOLUTIONS FOR 2027",
+      "stageBanner": "METEOROLOGICAL WAREHOUSE B",
+      "propType": "switch",
+      "article": {
+        "deck": "As the calendar turns, regional authorities prepare for an onslaught of celebratory precipitation and twenty-seven lifestyle adjustments.",
+        "byline": "By Barnaby P. Quirk, Senior Atmosphere Correspondent",
+        "dateline": "CLOUDVILLE —",
+        "category": "Civic Life",
+        "paragraphs": [
+          "Residents across the valley are dusting off their highest rubber boots as the Skyway Authority officially unlocks the winter floodgates. Chief weather inspectors confirmed that incoming storm systems are heavily laden with both irony and moisture, guaranteeing that every New Year's Eve kiss will be accompanied by an audible squelch.",
+          "In tandem with the damp forecast, wellness consultants have published a definitive list of twenty-seven minor personal transformations for the upcoming year. Highlights include switching from staring at rectangular screens to staring at trapezoidal windows, and learning how to properly fold a fitted bedsheet without crying.",
+          "Critics, however, remain skeptical. 'I tried lifestyle change number fourteen last year, which involved wearing hats indoors,' noted one disgruntled taxpayer. 'It simply made my ears warm and my colleagues suspicious.'"
+        ],
+        "pullQuote": "“When life gives you heavy rain, charge an admission fee for the puddles.”",
+        "cartoonCaption": "Citizens attempting to umbrella their way through bureaucratic red tape."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The storm fronts are arriving ahead of schedule! Sound the siren!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "WHOOSH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Which siren, Minister? The one for rain or the one for existential dread?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Whichever one is louder and uses less electricity.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "HONK!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-022-side1-retail-milking-apology": {
+      "id": "issue-022-side1-retail-milking-apology",
+      "issueId": "issue-022",
+      "title": "LUXURY CHIEF SORRY FOR 'MILKING' WEALTHY CLIENTS LIKE COWS",
+      "stageBanner": "FANCY FRESH BAZAAR",
+      "propType": "clipboard",
+      "article": {
+        "deck": "High-end marketplace executives issue formal apologies after comparing flagship shoppers to prize-winning heifers.",
+        "byline": "By Penelope Plum, Retail Ethics Inspector",
+        "dateline": "BOVINE PLAZA —",
+        "category": "Commerce",
+        "paragraphs": [
+          "Following leaked commentary suggesting that luxury retail flagships exist primarily to 'milk high-spenders like contented cows,' the Fancy Fresh Marketplace Board of Directors issued a soft-toned retraction. Representatives clarified that customers are valued far more than ordinary livestock, noting they require significantly fewer oats.",
+          "Shoppers strolling down the designer aisles expressed mixed emotions. Some appreciated the honesty of agricultural metaphors, while others complained that the complimentary sparkling water lacked sufficient hay flavoring.",
+          "The Department of Common Sense has launched an inquiry to determine if cashmere sweaters produce better wool when listened to classical accordion music."
+        ],
+        "pullQuote": "“We regret the comparison. Cows have much better pasture views.”",
+        "cartoonCaption": "A very confused department store clerk offering clover to a VIP."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Did you remember to graze the clientele this morning?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Only metaphorically, Director. The legal department forbids actual udders.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "MOO!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-022-side2-marsh-water-return": {
+      "id": "issue-022-side2-marsh-water-return",
+      "issueId": "issue-022",
+      "title": "DESERTED CENTRAL MARSHES WELCOME BACK ERRANT PUDDLES",
+      "stageBanner": "THE GREAT REEDLANDS",
+      "propType": "radar",
+      "article": {
+        "deck": "Local frogs rejoice as irrigation permits finally clear through the bureaucratic swamp.",
+        "byline": "By Barnaby P. Quirk, Wetland Ombudsman",
+        "dateline": "MUDDY HOLLOW —",
+        "category": "Environment",
+        "paragraphs": [
+          "After years of severe dryness that left local bullfrogs croaking in absolute silence, the central marshes are once again flowing with genuine, certified H2O. Environmental planners attribute the unexpected revival to a clerical error that accidentally routed three municipal swimming pools into the local watershed.",
+          "Local wildlife has responded with cautious optimism, holding tiny welcoming ceremonies involving lily pads and damp handshakes. Meanwhile, real estate agents are hastily renaming the district from 'Dusty Basin' to 'Waterfront Estates.'",
+          "The tiny mouse lawyer in the three-piece suit has filed a class-action motion on behalf of local mosquitoes, demanding equal access to the newly formed lagoons."
+        ],
+        "pullQuote": "“Nothing heals a dry ecosystem quite like an accidental municipal plumbing leak.”",
+        "cartoonCaption": "A tiny frog holding an umbrella under a leaky pipe."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The frogs are back, Beam, and they brought legal representation!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Just offer them swamp bonds and some soggy crackers. That always settles litigation.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "QUACK!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-022-strip1-coffee-ceasefire": {
+      "id": "issue-022-strip1-coffee-ceasefire",
+      "issueId": "issue-022",
+      "title": "THE GREAT BREAKROOM TRUCE",
+      "stageBanner": "BREAKROOM 4-B",
+      "propType": "button",
+      "article": {
+        "deck": "A temporary forty-eight-hour pause in hostilities between the espresso unit and the instant decaf dispenser takes effect.",
+        "byline": "By F. Quibble",
+        "dateline": "OFFICE TOWER —",
+        "category": "Workplace",
+        "paragraphs": [
+          "After weeks of aggressive gurgling and lukewarm output, both beverage factions agreed to lay down their filters. Mediators hope this brings lasting peace to the morning shift."
+        ],
+        "pullQuote": "“May the foam ever be in your favor.”",
+        "cartoonCaption": "Two coffee pots sharing a neutral paper cup."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Is the espresso machine respecting the demilitarized mug zone?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Hard to tell, sir. It is currently hissing under a flag of white creamer.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    },
+    "issue-022-strip2-safety-settlement": {
+      "id": "issue-022-strip2-safety-settlement",
+      "issueId": "issue-022",
+      "title": "THE HALF-BILLION BUBBLE WRAP ACCORD",
+      "stageBanner": "LEGAL WING",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Social platform executives agree to wrap all digital corners in protective foam following a massive safety accord.",
+        "byline": "By B. Quirk",
+        "dateline": "SAFETY BUREAU —",
+        "category": "Law",
+        "paragraphs": [
+          "To prevent further stubbed toes in the metaverse, all virtual rooms will henceforth be padded with simulated velvet."
+        ],
+        "pullQuote": "“Safety first, pixels second.”",
+        "cartoonCaption": "A smartphone wrapped entirely in packing peanuts."
+      },
+      "lines": [
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Did we pay out the five-hundred million in bubble wrap yet?",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Yes, but the kids popped it all within ten minutes.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved",
+          "sfx": "POP!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-022-strip3-island-defiance": {
+      "id": "issue-022-strip3-island-defiance",
+      "issueId": "issue-022",
+      "title": "THE SOVEREIGN BOOT STANDOFF",
+      "stageBanner": "CARIBBEAN BALCONY",
+      "propType": "airplane",
+      "article": {
+        "deck": "Local leaders announce that their archipelago refuses to kneel before incoming imperial loafers.",
+        "byline": "By P. Plum",
+        "dateline": "SUNNY ISLE —",
+        "category": "Politics",
+        "paragraphs": [
+          "Refusing to bow to continental footwear trends, officials stood firm on comfortable sandals and unyielding posture."
+        ],
+        "pullQuote": "“We stand upright in our flip-flops.”",
+        "cartoonCaption": "A defiant palm tree wearing a tailored suit jacket."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "They refuse to bend the knee, Director!",
+          "grimMood": "panicked",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Understandable. Sandals make kneeling quite uncomfortable.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-022-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Does anyone have anything else to add before we conclude this meeting?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "I move that we schedule another meeting to discuss when we should hold the follow-up meeting."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Motion carried unanimously. Let us bring donuts.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-022-laugh-2",
+      "rubric": "Office Logic",
+      "category": "work",
+      "title": "The Lost Staple",
+      "setting": "The Bureau of Supplies.",
+      "dialogue": [
+        {
+          "speaker": "INTERN",
+          "line": "Sir, we have completely run out of red staplers."
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "Unacceptable! Paint some blue ones red immediately."
+        },
+        {
+          "speaker": "INTERN",
+          "line": "We ran out of red paint, sir.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Trench, London"
+    },
+    {
+      "id": "issue-022-laugh-3",
+      "rubric": "High Altitude Humor",
+      "category": "aviation",
+      "title": "Delayed Departure",
+      "setting": "Skyway Authority Terminal 3.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Folks, we are experiencing a slight air traffic delay due to migrating ducks."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Can't we just fly around them?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "We could, but they are enforcing strict airspeed limits in formation.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by C. Cloud, Seattle"
+    },
+    {
+      "id": "issue-022-laugh-4",
+      "rubric": "Cockpit Chatter",
+      "category": "aviation",
+      "title": "Inflight Service",
+      "setting": "Flight 404 over the Central Marshes.",
+      "dialogue": [
+        {
+          "speaker": "CO-PILOT",
+          "line": "Did you check the weather radar?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Yes, it says partly cloudy with a 90% chance of administrative paperwork."
+        },
+        {
+          "speaker": "CO-PILOT",
+          "line": "Engage the emergency autopilot and hand out pretzels.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by R. Wing, Chicago"
+    },
+    {
+      "id": "issue-022-laugh-5",
+      "rubric": "Sidewalk Philosophy",
+      "category": "everyday",
+      "title": "The Umbrella Paradox",
+      "setting": "Fancy Fresh Marketplace entrance.",
+      "dialogue": [
+        {
+          "speaker": "SHOPPER",
+          "line": "I bought this umbrella because the forecast promised heavy downpours."
+        },
+        {
+          "speaker": "FRIEND",
+          "line": "And did it rain?"
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "Not a single drop, which proves my umbrella works brilliantly as a rain repellent.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Rain, Portland"
+    },
+    {
+      "id": "issue-022-laugh-6",
+      "rubric": "Marketplace Murmurs",
+      "category": "everyday",
+      "title": "Bovine Economy",
+      "setting": "Budget Barn Supermarket checkout.",
+      "dialogue": [
+        {
+          "speaker": "CASHIER",
+          "line": "Will that be cash, card, or pasture credit?"
+        },
+        {
+          "speaker": "CUSTOMER",
+          "line": "Just put it on my milk tab."
+        },
+        {
+          "speaker": "CASHIER",
+          "line": "Very well, expect an audit from the dairy board by Tuesday.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by T. Hoof, Vermont"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A surge of misplaced paperwork.",
+      "forecast": "Your enthusiasm for tackling chores will be matched only by your ability to lose your keys inside your own pocket. Keep a spare stapler handy.",
+      "luckyItem": "A shiny paperclip",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Sudden urges to reorganize the filing cabinet."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Extra Butter",
+      "headline": "Pasture-grade relaxation ahead.",
+      "forecast": "You will find profound spiritual fulfillment in a warm pastry and an extended afternoon nap. Do not let ambitious spreadsheets disturb your grazing time.",
+      "luckyItem": "A golden croissant",
+      "threatLevel": "Low (Slightly Stale)",
+      "avoid": "Fast-moving queues of any kind."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Confused Modems",
+      "headline": "Two opinions on every single biscuit.",
+      "forecast": "Your twin impulses will argue endlessly over whether to dunk or spread jam. Consult the tiny mouse lawyer before making definitive breakfast choices.",
+      "luckyItem": "A two-sided coin",
+      "threatLevel": "Moderate (Dial-up Noises)",
+      "avoid": "Answering phones that ring with suspicious enthusiasm."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Puddles",
+      "headline": "High tide in your teacup.",
+      "forecast": "Emotional waters run deep today, mostly because someone spilled soup in the breakroom. Embrace your inner amphibian and splash forward.",
+      "luckyItem": "A rubber duck",
+      "threatLevel": "Damp",
+      "avoid": "Dry toast without adequate lubrication."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Fancy Hats",
+      "headline": "Spotlight on your footwear.",
+      "forecast": "Your natural charisma will convince onlookers that wearing mismatched socks is the latest avant-garde fashion trend. Own it with maximum flair.",
+      "luckyItem": "A feathered top hat",
+      "threatLevel": "Fabulous",
+      "avoid": "Modesty of any variety."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Ceres & Spreadsheet Margins",
+      "headline": "Everything in its proper folder.",
+      "forecast": "Your desire for absolute perfection will reach new heights when you alphabetize your spice rack by molecular weight. Director Beam will approve.",
+      "luckyItem": "A freshly sharpened pencil",
+      "threatLevel": "Extreme (Color-Coding)",
+      "avoid": "Messy desks belonging to coworkers."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Scales",
+      "headline": "Weighing marshmallows against rainclouds.",
+      "forecast": "You will spend hours trying to achieve perfect equilibrium between productivity and procrastination. Lean toward the latter for optimal peace of mind.",
+      "luckyItem": "A miniature postal scale",
+      "threatLevel": "Balanced",
+      "avoid": "Making definitive life choices before noon."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Recipes",
+      "headline": "Mysterious digital shadows.",
+      "forecast": "Your investigative instincts are sharp today, making you uniquely qualified to solve the mystery of the missing office mug. Trust no one, especially the toaster.",
+      "luckyItem": "A magnifying glass",
+      "threatLevel": "Intriguing",
+      "avoid": "Revealing your secret biscuit stash."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Lost Luggage",
+      "headline": "Wandering into administrative loops.",
+      "forecast": "Your urge to explore uncharted territory will take you all the way to the distant corners of the office supply closet. Watch out for rogue staplers.",
+      "luckyItem": "A compass pointing vaguely sideways",
+      "threatLevel": "Adventurous",
+      "avoid": "Following maps drawn by Minister Grim."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Punch Clocks",
+      "headline": "Punctuality pays in stale cookies.",
+      "forecast": "Your steadfast dedication to the clock will earn you the admiration of middle management and a slightly dusty certificate of endurance.",
+      "luckyItem": "An antique pocket watch",
+      "threatLevel": "Rigid",
+      "avoid": "Spontaneous fun of any description."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Glitched Terminals",
+      "headline": "Rebooting your worldview.",
+      "forecast": "Unconventional ideas will flood your consciousness, most of them involving automated teapots. Minister Grim may steal your code if you are not careful.",
+      "luckyItem": "A USB stick shaped like a fish",
+      "threatLevel": "Futuristic",
+      "avoid": "Letting artificial intelligence name your pets."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Marsh Frogs",
+      "headline": "Swimming in deep bureaucratic waters.",
+      "forecast": "Your imagination will construct elaborate palaces out of floating paperwork. Enjoy the daydream before the filing clerk wakes you up for tea.",
+      "luckyItem": "A miniature lily pad",
+      "threatLevel": "Soggy",
+      "avoid": "Dry land without galoshes."
+    }
+  ]
+}
