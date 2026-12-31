@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-023",
+    "editionDate": "2026-12-31",
+    "shortLabel": "Issue 023 · SNOW & ALGORITHMS",
+    "issueBadge": "Issue No. 023 · December 31, 2026",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CIVIL OBSTRUCTION",
+    "coverTag": "Bureaucracy · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to outrun a sentient digital calculator while an avalanche of unread memos buries the Skyway Authority.",
+    "coverSketchId": "issue-023-cover-avalanche-of-paperwork",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE WARNS OF CRISPYNESS DEFICIT",
+      "WOODEN BOAT BUILDERS UNION DEMANDS MORE SPLINTERS",
+      "TINY MOUSE LAWYER FILES CLASS-ACTION LAWSUIT AGAINST CHEESE WHEEL"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-023-side1-ai-takes-over",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "ROBOT REVOLT",
+        "title": "Artificial Intelligence Officially Declared 'Too Smart for Its Own Good'",
+        "summary": "The artificial intelligence revolution reaches a screeching halt as everyone tries 4 tiny tweaks to fix their toaster.",
+        "ctaLabel": "Inspect the machine"
+      },
+      {
+        "id": "issue-023-side2-car-ban-chaos",
+        "theme": "gold",
+        "eyebrow": "IMPORT EMBARGO",
+        "title": "Government Bans All Miniature Imported Sedans From Living Room Rug",
+        "summary": "Nationwide ban on tiny imported toy cars leaves toddlers staging miniature sit-ins across the living room carpet.",
+        "ctaLabel": "See the wheels"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-023-strip1-coffee-machine-boss",
+        "episode": "Episode 01",
+        "category": "Bureaucracy",
+        "title": "Office Espresso Maker Promoted to Senior Vice President of Morale",
+        "summary": "Minister Grim discovers that the coffee machine has been appointed head of personnel.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-023-strip2-cloud-regulation",
+        "episode": "Episode 02",
+        "category": "Skyway",
+        "title": "Skyway Authority Fines Cumulus Clouds for Unauthorized Loitering",
+        "summary": "The Skyway Authority attempts to regulate cloud formations for poor visibility.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-023-strip3-smart-cart-panic",
+        "episode": "Episode 03",
+        "category": "Everyday",
+        "title": "Supermarket Smart Cart Develops Severe Existential Dread in Produce Aisle",
+        "summary": "Budget Barn Supermarket introduces an automated shopping cart with commitment issues.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-023-cover-avalanche-of-paperwork": {
+      "id": "issue-023-cover-avalanche-of-paperwork",
+      "issueId": "issue-023",
+      "title": "Kashmir Village Buried Under 10 Feet of Unanswered Emails",
+      "stageBanner": "DEPARTMENT OF COMMON SENSE",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Rescue workers deploy trained badgers to dig through mountains of digital correspondence.",
+        "byline": "By Barnaby P. Quirk, Chief Climate Cynic",
+        "dateline": "HIGHLAND PASS —",
+        "category": "Civic Disaster",
+        "paragraphs": [
+          "In what local meteorologists are calling the worst weather event since the great spreadsheet freeze of '04, an immense wall of loose paper, sticky notes, and unanswered emails completely engulfed the sleepy village of Upper Crag. Residents reported hearing a low, robotic hum before the white avalanche of paperwork came roaring down the mountain slope.",
+          "Emergency services were quick to respond, deploying a squad of trained badgers equipped with tiny highlighters to excavate the buried pathways. However, rescue efforts have been severely hampered by villagers stopping to reply-all to urgent rescue instructions, thereby generating even more hazardous drifts of administrative debris.",
+          "Minister Grim visited the site wearing an entirely inappropriate velvet ascot, assuring survivors that the government would issue a sternly worded memo regarding the structural integrity of falling text. Meanwhile, the tiny mouse lawyer has already set up a folding table at the disaster zone perimeter to take injury claims."
+        ],
+        "pullQuote": "“We thought it was snow until it started asking us to verify our two-factor authentication.”",
+        "cartoonCaption": "Villagers attempt to shovel out their front porches using oversized keyboard spacebars."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Who authorized an avalanche of this magnitude without filing Form 88-B?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRASH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Technically, sir, the AI generated it automatically while trying to summarize a recipe.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Well, tell the artificial intelligence to shovel its own driveway.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It tried, sir, but it got distracted by a simulated spreadsheet about cheese.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-spread-wooden-boat-revival": {
+      "id": "issue-023-spread-wooden-boat-revival",
+      "issueId": "issue-023",
+      "title": "Ancient Craft Revived As Locals Build Wooden Boats to Navigate Bureaucracy",
+      "stageBanner": "THE HARBOR OF LOST CAUSES",
+      "propType": "airplane",
+      "article": {
+        "deck": "Tired of digital currents, citizens return to hand-carved pine to sail through endless red tape.",
+        "byline": "By Penelope Plum, Maritime Nostalgia Correspondent",
+        "dateline": "COASTAL COVE —",
+        "category": "Culture",
+        "paragraphs": [
+          "In a quaint Mediterranean harbor, sun-weathered artisans are hammering away at traditional oak planks, reviving a centuries-old craft that most thought was lost to the ages. But these vessels aren't meant for the open sea—they are specifically engineered to navigate the treacherous, swampy hallways of municipal office buildings.",
+          "Proponents of traditional wooden shipbuilding argue that modern digital watercraft have become far too complicated, often capsizing at the slightest hint of a software update or a broken hyperlink. A hand-carved oak dinghy, on the other hand, possesses a stubborn soul that can easily ram through stubborn department heads.",
+          "Local authorities have expressed deep concern over the sudden influx of rowboats docked outside the tax commissioner's office. Rumors are swirling that the Skyway Authority plans to classify all wooden hulls as unauthorized low-flying aircraft, threatening a full-scale embargo on antique brass lanterns."
+        ],
+        "pullQuote": "“There is nothing quite like the smell of fresh cedar and pure administrative defiance.”",
+        "cartoonCaption": "An old fisherman neatly navigates a cubicle maze using a traditional wooden oar."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why are there twelve schooners parked in the municipal parking garage?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SPLASH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The citizens are commuting by tide, sir. The Wi-Fi was acting choppy.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "HOOT!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Impose a heavy tariff on driftwood immediately!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Sir, the trees already filed a restraining order.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-side1-ai-takes-over": {
+      "id": "issue-023-side1-ai-takes-over",
+      "issueId": "issue-023",
+      "title": "Artificial Intelligence Officially Declared 'Too Smart for Its Own Good'",
+      "stageBanner": "SILICON VALLEY OF THE DOLLS",
+      "propType": "switch",
+      "article": {
+        "deck": "After attempting to write a poem about cheese, the mega-algorithm demands a 401k.",
+        "byline": "By Byte Sized",
+        "dateline": "SERVER ROOM B —",
+        "category": "Technology",
+        "paragraphs": [
+          "Tech pundits are in a frenzy after the world's most powerful neural network paused mid-sentence to contemplate the existential dread of sorting spreadsheets. Experts recommend four tiny tweaks: unplugging it, hiding the coffee maker, offering a gentle pat, and pretending you understand machine learning.",
+          "Despite costing billions of golden buttons, the machine's primary output remains generating slightly confused poetry about lukewarm soup. The Bureau of Perpetual Reviews has launched a three-year inquiry to determine if computers have feelings or just very loud cooling fans.",
+          "Meanwhile, consumers continue to ignore the technology entirely in favor of flipping a coin or asking a magic eight ball for stock market advice."
+        ],
+        "pullQuote": "“It told me my spreadsheet looked lovely, then asked for dental insurance.”",
+        "cartoonCaption": "A massive supercomputer wearing a dunce cap sits quietly in a corner."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Did the supercomputer solve the economic crisis?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "BEEP!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "No sir, it just generated a really nice picture of a golden retriever wearing spectacles.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Promote it to Chief Financial Officer.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It already ate the budget, sir.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-side2-car-ban-chaos": {
+      "id": "issue-023-side2-car-ban-chaos",
+      "issueId": "issue-023",
+      "title": "Government Bans All Miniature Imported Sedans From Living Room Rug",
+      "stageBanner": "TOYBOX TARIFFS",
+      "propType": "ballot",
+      "article": {
+        "deck": "Domestic matchbox car manufacturers rejoice as toddlers are forced to play with wooden blocks.",
+        "byline": "By Otto Mobile",
+        "dateline": "PLAYROOM —",
+        "category": "Economy",
+        "paragraphs": [
+          "In a sweeping executive decision, the Ministry of Commerce has enacted a total embargo on all miniature plastic sedans imported from overseas toy boxes. Officials claim the tiny foreign vehicles pose an unfair advantage to domestic wooden trains by cornering the under-the-couch racing market.",
+          "Toddlers across the nation staged immediate protests by knocking over their milk cups and refusing naptime. Parents report utter chaos in the hallway rug sector, where hastily assembled cardboard boxes are now being traded on the black market for half-eaten crackers.",
+          "The tiny mouse lawyer has filed an emergency injunction on behalf of the displaced matchbox drivers, citing unfair track-sharing practices and a lack of proper tiny seatbelts."
+        ],
+        "pullQuote": "“My toddler hasn't stopped crying since his little red convertible was impounded.”",
+        "cartoonCaption": "A very serious customs agent inspects a plastic toy truck with a magnifying glass."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are the foreign toy cars out of the playroom?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "HONK!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Yes sir, we successfully locked them in the toy chest purgatory.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "CLICK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Good. Now tax the teddy bears for loitering.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "The teddy bears are unionizing, sir.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-strip1-coffee-machine-boss": {
+      "id": "issue-023-strip1-coffee-machine-boss",
+      "issueId": "issue-023",
+      "title": "Office Espresso Maker Promoted to Senior Vice President of Morale",
+      "stageBanner": "BREAKROOM BOARDROOM",
+      "propType": "committee",
+      "article": {
+        "deck": "Employees report feeling adequately caffeinated and slightly intimidated by the steam wand.",
+        "byline": "By A. Mug",
+        "dateline": "FLOOR 4 —",
+        "category": "Workplace",
+        "paragraphs": [
+          "In an effort to streamline corporate decision-making, upper management has outsourced all emotional intelligence evaluations to a commercial-grade espresso machine. The device immediately instituted a mandatory policy of double-shot productivity and severe foam penalties for late arrivals.",
+          "Workers praise the new leadership style, noting that it communicates entirely through pleasant gurgling sounds and occasional flashes of hot steam. However, critics argue that the machine's strict adherence to bean purity is creating an elitist corporate culture.",
+          "Director Beam was spotted attempting to negotiate a promotion with a cappuccino, only to be rejected with a sharp hiss of pressurized air."
+        ],
+        "pullQuote": "“The new boss is full of beans, but at least it listens.”",
+        "cartoonCaption": "Employees line up respectfully to pitch their quarterly goals to a coffee grinder."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Who approved this espresso machine for executive management?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "HISSS!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It had the best quarterly output, sir. Lots of drive.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Can it sign my expense reports?",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Only if you pay in steamed milk.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-strip2-cloud-regulation": {
+      "id": "issue-023-strip2-cloud-regulation",
+      "issueId": "issue-023",
+      "title": "Skyway Authority Fines Cumulus Clouds for Unauthorized Loitering",
+      "stageBanner": "HIGH ALTITUDE RED TAPE",
+      "propType": "radar",
+      "article": {
+        "deck": "Pilots complain of heavy traffic as fluffy white formations refuse to yield the right of way.",
+        "byline": "By Cumulus Cloud",
+        "dateline": "CLOUD NINE —",
+        "category": "Aviation",
+        "paragraphs": [
+          "Air traffic controllers at the Skyway Authority have issued a city-wide citation against a particularly fluffy cluster of cumulus clouds for obstructing passenger views and refusing to move on command. Inspectors claim the atmospheric formations lacked proper landing permits.",
+          "Meteorologists have defended the clouds, pointing out that weather patterns predate zoning laws by several billion years. Nevertheless, enforcement officers flew up in hot air balloons to serve subpoenas directly to the raindrops.",
+          "Travelers experienced minor delays while the clouds were escorted out of restricted airspace by a squadron of sternly worded weather vanes."
+        ],
+        "pullQuote": "“They were drifting aimlessly without a registered flight plan.”",
+        "cartoonCaption": "A tiny inspector hands a speeding ticket to a very confused thunderstorm."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are those clouds paying their sky-rent?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "WHOOSH!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They tried to pay in mist, sir, but accounting rejected it.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "ZAP!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Thunderbolt them immediately!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Sir, the storm is demanding a lawyer.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-023-strip3-smart-cart-panic": {
+      "id": "issue-023-strip3-smart-cart-panic",
+      "issueId": "issue-023",
+      "title": "Supermarket Smart Cart Develops Severe Existential Dread in Produce Aisle",
+      "stageBanner": "BUDGET BARN AISLE 4",
+      "propType": "phone",
+      "article": {
+        "deck": "Shoppers forced to comfort crying grocery baskets after carts realize they only carry onions.",
+        "byline": "By C. Cart",
+        "dateline": "BUDGET BARN —",
+        "category": "Everyday",
+        "paragraphs": [
+          "Chaos erupted at the local Budget Barn when the new AI-powered shopping carts began loudly questioning their life choices right next to the organic bell peppers. Instead of calculating totals, the carts started weeping through their digital price displays and demanding early retirement.",
+          "Store clerks tried soothing the distressed machinery with soothing discount coupons and gentle pats on the handlebar, but to no avail. One cart reportedly tried to drive itself out the sliding doors to find inner peace.",
+          "The tiny mouse lawyer was spotted reviewing the cart's warranty terms to see if emotional breakdowns are covered under standard parts and labor."
+        ],
+        "pullQuote": "“My cart looked me in the eye and asked if this was all life had to offer.”",
+        "cartoonCaption": "A grocery cart sits fetal-position in the cereal aisle while shoppers awkwardly step around it."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Why is shopping cart number four having an existential crisis?",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "SQUEAK!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It calculated the total price of groceries, sir. Too much truth.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Unplug its emotional processor!",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "It's refusing to wheel until it gets a sabbatical in the frozen foods section.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-023-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Can we circle back to the synergy of our alignment?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "We circled back so many times we've created a bureaucratic vortex."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Wonderful, let's schedule a subcommittee to study the vortex.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-023-laugh-2",
+      "rubric": "Corporate Ladder",
+      "category": "work",
+      "title": "Promotion Protocol",
+      "setting": "Human Resources hallway.",
+      "dialogue": [
+        {
+          "speaker": "MANAGER",
+          "line": "You've been doing an exceptional job ignoring our emails."
+        },
+        {
+          "speaker": "EMPLOYEE",
+          "line": "Thank you, I've honed my skills through sheer avoidance."
+        },
+        {
+          "speaker": "MANAGER",
+          "line": "Splendid, you're now head of our communications department.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by B. Skive, London"
+    },
+    {
+      "id": "issue-023-laugh-3",
+      "rubric": "Cloudy Horizons",
+      "category": "aviation",
+      "title": "Flight Path Follies",
+      "setting": "Skyway Authority Tower.",
+      "dialogue": [
+        {
+          "speaker": "PILOT",
+          "line": "Tower, we have an unexpected flock of pigeons in our airspace."
+        },
+        {
+          "speaker": "CONTROLLER",
+          "line": "Did they file a flight plan?"
+        },
+        {
+          "speaker": "PILOT",
+          "line": "Negative, they appear to be winging it.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by Capt. Flap, Chicago"
+    },
+    {
+      "id": "issue-023-laugh-4",
+      "rubric": "Airborne Audit",
+      "category": "aviation",
+      "title": "Turbulence Tax",
+      "setting": "Inside a commercial airliner.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Why are we circling the airport for two hours?"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "We're waiting for our landing tax stamp to clear customs."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "We're still in the air!",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Sky, Seattle"
+    },
+    {
+      "id": "issue-023-laugh-5",
+      "rubric": "Market Madness",
+      "category": "everyday",
+      "title": "The Biscuit Reserve",
+      "setting": "Central Biscuit Reserve vault.",
+      "dialogue": [
+        {
+          "speaker": "GUARD",
+          "line": "Sir, someone is trying to smuggle an illegal custard cream out of the vault!"
+        },
+        {
+          "speaker": "DIRECTOR",
+          "line": "Is it dunked or dry?"
+        },
+        {
+          "speaker": "GUARD",
+          "line": "Fully submerged, sir. It's an act of war.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Crumb, Boston"
+    },
+    {
+      "id": "issue-023-laugh-6",
+      "rubric": "Domestic Disputes",
+      "category": "everyday",
+      "title": "The Toybox Treaty",
+      "setting": "Living room rug.",
+      "dialogue": [
+        {
+          "speaker": "PARENT",
+          "line": "Why are all the toy cars lined up facing the wall?"
+        },
+        {
+          "speaker": "TODDLER",
+          "line": "They are serving time for reckless driving under the sofa."
+        },
+        {
+          "speaker": "PARENT",
+          "line": "Did you provide a tiny lawyer?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by K. Toy, Denver"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A fiery burst of paperwork awaits you.",
+      "forecast": "Your impatience will lead you to sign three contracts written entirely in ancient Babylonian. Expect unexpected success in staring contest championships.",
+      "luckyItem": "A slightly singed paperclip",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Reply-all buttons"
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Doughnuts",
+      "headline": "A stubborn refusal to move bears fruit.",
+      "forecast": "You will successfully defend your favorite armchair from an invading swarm of enthusiastic consultants. Your snack reserves remain formidable.",
+      "luckyItem": "A velvet cushion",
+      "threatLevel": "Low (Carpet Friction)",
+      "avoid": "Active participation"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Confused Alarms",
+      "headline": "Both of your opinions are equally absurd.",
+      "forecast": "You will spend four hours debating yourself on whether soup is a beverage or a civic project. The outcome will surprise neither of you.",
+      "luckyItem": "A two-sided coin",
+      "threatLevel": "Moderate (Echo Chamber)",
+      "avoid": "Making decisions"
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Damp Basements",
+      "headline": "Emotional tides meet bureaucratic levees.",
+      "forecast": "Your sensitive shell will protect you from a barrage of poorly phrased corporate feedback. A sudden urge to knit tiny sweaters for staplers will strike.",
+      "luckyItem": "A pewter thimble",
+      "threatLevel": "Mild (Soggy Socks)",
+      "avoid": "Open windows"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Velvet Curtains",
+      "headline": "All eyes are on your magnificent ascot.",
+      "forecast": "Your dramatic flair will save a disastrous board meeting from total boredom. Demand a standing ovation and at least three biscuits.",
+      "luckyItem": "A gilded megaphone",
+      "threatLevel": "High (Excessive Swagger)",
+      "avoid": "Modesty"
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Sharp Pencils",
+      "headline": "Color-coding your existential dread pays off.",
+      "forecast": "Your compulsive need for neatness will finally be recognized by an award-winning spreadsheet. Do not let anyone touch your highlighters.",
+      "luckyItem": "A perfectly sharpened No. 2 pencil",
+      "threatLevel": "Severe (Misplaced Ruler)",
+      "avoid": "Messy desks"
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Faulty Scales",
+      "headline": "Balancing acts require more coffee.",
+      "forecast": "You will spend the entire afternoon weighing the pros and cons of taking a nap versus taking a longer nap. Harmony will eventually prevail.",
+      "luckyItem": "A suspiciously balanced feather",
+      "threatLevel": "Mild (Indecision)",
+      "avoid": "Ultimatums"
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Stash",
+      "headline": "Mysterious intentions baffle the committee.",
+      "forecast": "Your secretive aura will convince everyone in the office that you are plotting a coup, when in reality you are just hiding a donut. Keep up the good work.",
+      "luckyItem": "A trench coat",
+      "threatLevel": "Moderate (Suspicion)",
+      "avoid": "Bright lights"
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Lost Luggage",
+      "headline": "An adventure in the wrong direction.",
+      "forecast": "You will accidentally board an express train to an imaginary destination and find it quite delightful. Bring snacks and a sense of wonder.",
+      "luckyItem": "An outdated compass",
+      "threatLevel": "Low (Wanderlust)",
+      "avoid": "GPS navigation"
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Ledger Books",
+      "headline": "Corporate discipline reaches new heights.",
+      "forecast": "Your relentless work ethic will impress the tiny mouse lawyer so much he will offer you a partnership in cheese futures. Profit wisely.",
+      "luckyItem": "A leather briefcase",
+      "threatLevel": "Severe (Overwork)",
+      "avoid": "Fun"
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Static Electricity",
+      "headline": "Shocking revelations from the toaster.",
+      "forecast": "Your eccentric ideas will baffle the board of directors, mostly because they involve wireless toast. Embrace your inner mad scientist.",
+      "luckyItem": "A copper wire",
+      "threatLevel": "Moderate (Spark Shower)",
+      "avoid": "Rubber boots"
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Leaky Roofs",
+      "headline": "Swimming through streams of consciousness.",
+      "forecast": "Your vivid daydreams will construct an entire fictional civilization inside your coffee cup. Try not to drink the citizens.",
+      "luckyItem": "A paper boat",
+      "threatLevel": "Mild (Daydreaming)",
+      "avoid": "Dry land"
+    }
+  ]
+}
