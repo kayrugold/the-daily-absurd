@@ -117,5 +117,12 @@
     "emailId": "em_29x6rt49ng8a0rwrg3rej9dakn",
     "subject": "🗞️ The Daily Absurd: THE GREAT PIXEL PURLOINING: WHO STOLE THE ALGORITHMIC SAUCE?",
     "idempotencyKey": "daily-absurd-newsletter-issue-022"
+  },
+  "issue-023": {
+    "status": "sent",
+    "sentAt": "2026-12-31T20:29:53.800Z",
+    "emailId": "em_31whcfddxr8teby8jc9gnyx171",
+    "subject": "🗞️ The Daily Absurd: Kashmir Village Buried Under 10 Feet of Unanswered Emails",
+    "idempotencyKey": "daily-absurd-newsletter-issue-023"
   }
 }
