@@ -124,5 +124,12 @@
     "emailId": "em_31whcfddxr8teby8jc9gnyx171",
     "subject": "🗞️ The Daily Absurd: Kashmir Village Buried Under 10 Feet of Unanswered Emails",
     "idempotencyKey": "daily-absurd-newsletter-issue-023"
+  },
+  "issue-024": {
+    "status": "sent",
+    "sentAt": "2027-01-01T20:40:16.573Z",
+    "emailId": "em_4kg5an0fky898s8vvf3jcx0589",
+    "subject": "🗞️ The Daily Absurd: The Great Crumb Embargo Begins",
+    "idempotencyKey": "daily-absurd-newsletter-issue-024"
   }
 }
