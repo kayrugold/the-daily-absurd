@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "issue": {
+    "id": "issue-024",
+    "editionDate": "2027-01-01",
+    "shortLabel": "Issue 024 · TARIFFS & COOKIES",
+    "issueBadge": "Issue No. 024 · January 1, 2027",
+    "coverEyebrow": "FEATURED ANIMATED CARTOON / CENTRAL BISCUIT RESERVE",
+    "coverTag": "Finance · Daily Ink Edition",
+    "coverCaption": "Minister Grim attempts to tax foreign frosting while Director Beam builds a snow fort out of stale crackers.",
+    "coverSketchId": "issue-024-cover-frosting-tariff-crisis",
+    "tickerHeadlines": [
+      "CENTRAL BISCUIT RESERVE RAISES CRUMB TAX BY TWENTY SIX PERCENT",
+      "TINY MOUSE LAWYER FILES CLASS ACTION LAWSUIT OVER FROSTING DEFICIT",
+      "AVALANCHE OF PAPERWORK BURIES DEPARTMENT OF COMMON SENSE"
+    ],
+    "sidebarStories": [
+      {
+        "id": "issue-024-side1-havana-shipyard-rumors",
+        "theme": "blue",
+        "stamp": "EXCLUSIVE!",
+        "eyebrow": "PORT INSPECTION",
+        "title": "Secret Drones Discovered in Dry Dock",
+        "summary": "Inspectors uncover secret stockpiles of defensive submarine dockyard miniatures.",
+        "ctaLabel": "Watch the bit"
+      },
+      {
+        "id": "issue-024-side2-utility-cap-panic",
+        "theme": "gold",
+        "eyebrow": "ENERGY CRUNCH",
+        "title": "Thermostat Taxes Reach Boiling Point",
+        "summary": "Homeowners baffled as utility meters begin charging fees for room temperature enthusiasm.",
+        "ctaLabel": "See the bit"
+      }
+    ],
+    "livingStrips": [
+      {
+        "id": "issue-024-strip1-cloud-delay-fiasco",
+        "episode": "Episode 01",
+        "category": "Aviation",
+        "title": "Cumulus Clouds Grounded Due to Fog",
+        "summary": "Skyway Authority struggles with delayed cloud formations.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#b8d4e3"
+      },
+      {
+        "id": "issue-024-strip2-budget-barn-checkout",
+        "episode": "Episode 02",
+        "category": "Workplace",
+        "title": "Unexpected Item in Bagging Area",
+        "summary": "Budget Barn Supermarket implements automated checkout confusion.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#f2c185"
+      },
+      {
+        "id": "issue-024-strip3-lost-rubber-stamp",
+        "episode": "Episode 03",
+        "category": "Bureaucracy",
+        "title": "The Search for the Golden Rubber Stamp",
+        "summary": "Bureau of Perpetual Reviews loses the master stamp of approval.",
+        "ctaLabel": "Play strip",
+        "bgTint": "#d6b6d1"
+      }
+    ]
+  },
+  "sketches": {
+    "issue-024-cover-frosting-tariff-crisis": {
+      "id": "issue-024-cover-frosting-tariff-crisis",
+      "issueId": "issue-024",
+      "title": "The Great Crumb Embargo Begins",
+      "stageBanner": "CENTRAL BISCUIT RESERVE VAULT",
+      "propType": "button",
+      "article": {
+        "deck": "Citizens face soaring bakery bills as the Bureau of Perpetual Reviews slaps steep new import duties on sugary goodness.",
+        "byline": "By Barnaby P. Quirk, Chief Confectionery Correspondent",
+        "dateline": "NEW BISCUIT CITY —",
+        "category": "Economic Absurdity",
+        "paragraphs": [
+          "As freezing blizzards swept down from the upper filing cabinets, the Bureau of Perpetual Reviews announced a staggering twenty-six percent markup on all imported pastry goods. Minister Grim defended the hike as a necessary defensive measure to protect domestic gingerbread architectures.",
+          "Meanwhile, thousands of commuters found themselves digging through deep drifts of shredded memo paper after an unseasonal paperwork avalanche blocked the main corridors of the Fancy Fresh Marketplace. Rescue crews deployed tiny trained ferrets to locate missing staplers.",
+          "Critics at the Department of Common Sense warned that these endless financial skirmishes only serve to sweeten the profits of elite sugar barons while leaving ordinary tea-drinkers out in the cold. A peaceful assembly of local bakers urged leaders to worship peace rather than power."
+        ],
+        "pullQuote": "“Every crumb we salvage from this bureaucratic blizzard is a triumph of human resilience.”",
+        "cartoonCaption": "Minister Grim attempting to negotiate with a towering stack of unpaid pastry invoices."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "The price of cocoa has reached unprecedented emergency elevations!",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "CRACKLE!",
+          "sfxTone": "clunk",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Relax, Grim. We simply declare the snow drifts to be defensive frosted toppings.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "DING!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Defensive? My tea biscuit just suffered a hostile economic takeover by a marshmallow.",
+          "grimMood": "deadpan",
+          "beamMood": "relieved"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Then file the paperwork in triplicate before the sprinkles melt.",
+          "grimMood": "panicked",
+          "beamMood": "smug",
+          "sfx": "STAMP!",
+          "sfxTone": "gavel"
+        }
+      ]
+    },
+    "issue-024-spread-mouse-lawyer-verdict": {
+      "id": "issue-024-spread-mouse-lawyer-verdict",
+      "issueId": "issue-024",
+      "title": "Justice Wears a Three-Piece Tailored Vest",
+      "stageBanner": "SUPREME COURT OF CRUMBS",
+      "propType": "clipboard",
+      "article": {
+        "deck": "A landmark courtroom showdown tests whether architectural blueprints can be legally classified as delicious snacks.",
+        "byline": "By Barnaby P. Quirk, Legal Affairs",
+        "dateline": "THE GRAND BENCH —",
+        "category": "Judicial Satire",
+        "paragraphs": [
+          "In a marathon session that stretched late into the New Year's Eve midnight hour, the judicial committee weighed several ambitious blueprints put forward by real estate developers looking to construct gingerbread skyscrapers in earthquake-prone valleys.",
+          "Representing the subterranean rodent union, the tiny mouse lawyer in a three-piece suit argued brilliantly that any structure containing more than fifty percent cinnamon must legally provide accessible nibbling pathways for all participating constituents.",
+          "Observers noted that despite outside pressures and shifting geopolitical alliances across the kitchen table, the court maintained an atmosphere of steadfast neutrality, occasionally pausing to nibble on evidentiary exhibits."
+        ],
+        "pullQuote": "“The law is a hard biscuit, but justice must be dipped in tea.”",
+        "cartoonCaption": "The tiny mouse lawyer addressing a bewildered panel of sleepy appellate judges."
+      },
+      "lines": [
+        {
+          "speaker": "TINY MOUSE LAWYER",
+          "text": "Your honors, my client clearly owns the air rights to that crumbly cornice!",
+          "grimMood": "deadpan",
+          "beamMood": "smug",
+          "sfx": "SQUEAK!",
+          "sfxTone": "ding"
+        },
+        {
+          "speaker": "JUDGE PUMPKIN",
+          "text": "Objection sustained on the grounds that the cornice looks suspiciously delicious.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan",
+          "sfx": "GAVEL!",
+          "sfxTone": "gavel"
+        },
+        {
+          "speaker": "TINY MOUSE LAWYER",
+          "text": "That is an unwarranted judicial snack attack!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "JUDGE PUMPKIN",
+          "text": "Court adjourned for mandatory afternoon tea and biscuit consolidation.",
+          "grimMood": "relieved",
+          "beamMood": "relieved",
+          "sfx": "CLINK!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-024-side1-havana-shipyard-rumors": {
+      "id": "issue-024-side1-havana-shipyard-rumors",
+      "issueId": "issue-024",
+      "title": "Secret Drones Discovered in Dry Dock",
+      "stageBanner": "PIER FORTY-TWO",
+      "propType": "radar",
+      "article": {
+        "deck": "Naval officials insist that underwater paper-folding vessels are strictly for recreational hydrodynamics.",
+        "byline": "By F. Quibble",
+        "dateline": "PORT ABSURD —",
+        "category": "Maritime Satire",
+        "paragraphs": [
+          "Port authorities scrambled radar equipment after local fishermen reported strange buzzing noises emanating from the municipal dry docks. Officials quickly clarified that the submerged vessels were merely experimental floating bath toys.",
+          "International observers urged calm, pointing out that paper boats rarely pose a genuine strategic threat to regional toaster fleets."
+        ],
+        "pullQuote": "“These submersible origami craft are entirely peaceful in nature.”",
+        "cartoonCaption": "Inspectors peering suspiciously into a damp cardboard box."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Are those submarines made of soggy cardboard?",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "They are highly sophisticated defensive floating artifacts, Grim.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "One of them is currently sinking in a puddle.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Exactly as planned. Tactical strategic sogginess.",
+          "grimMood": "relieved",
+          "beamMood": "smug",
+          "sfx": "SPLOOSH!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-024-side2-utility-cap-panic": {
+      "id": "issue-024-side2-utility-cap-panic",
+      "issueId": "issue-024",
+      "title": "Thermostat Taxes Reach Boiling Point",
+      "stageBanner": "BASEMENT UTILITY ROOM",
+      "propType": "switch",
+      "article": {
+        "deck": "Citizens turn down their heaters as regulatory price caps jump by record-breaking margins.",
+        "byline": "By B. Quirk",
+        "dateline": "METERVILLE —",
+        "category": "Civic Woes",
+        "paragraphs": [
+          "Millions of households awoke to find their heating bills had ballooned overnight following an unexpected adjustment by the Skyway Authority. Experts recommended wearing three wool sweaters indoors.",
+          "Protesters gathered outside the central radiator office, demanding a return to simpler times when warmth was measured in cozy sighs rather than currency."
+        ],
+        "pullQuote": "“A chilly living room builds character and lowers utility expenditure.”",
+        "cartoonCaption": "A freezing homeowner arguing with a stubborn radiator valve."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "My fingers have turned completely blue from inflation!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Think of it as aesthetic interior design inspired by the winter solstice.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "I can't even hold my teacup!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Use both hands. That counts as exercise.",
+          "grimMood": "relieved",
+          "beamMood": "relieved",
+          "sfx": "BRRR!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-024-strip1-cloud-delay-fiasco": {
+      "id": "issue-024-strip1-cloud-delay-fiasco",
+      "issueId": "issue-024",
+      "title": "Cumulus Clouds Grounded Due to Fog",
+      "stageBanner": "GATE SEVEN",
+      "propType": "airplane",
+      "article": {
+        "deck": "Commuters stranded as air traffic controllers try to untangle overlapping flight paths of migrating pigeons.",
+        "byline": "By A. Scribe",
+        "dateline": "AIRPORT BUBBLE —",
+        "category": "Transit",
+        "paragraphs": [
+          "Travelers faced cascading delays across the regional tarmac after an unexpected flock of carrier pigeons staged a sit-in protest on the main runway.",
+          "Authorities advised passengers to stay calm and enjoy complimentary stale pretzels while paperwork cleared."
+        ],
+        "pullQuote": "“Patience is the ultimate boarding pass.”",
+        "cartoonCaption": "A confused pilot trying to read a map upside down."
+      },
+      "lines": [
+        {
+          "speaker": "PILOT PERRY",
+          "text": "Tower, we have a pigeon blockage on engine two.",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "CONTROLLER",
+          "text": "Did you offer them breadcrumbs to clear the airspace?",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "PILOT PERRY",
+          "text": "They demanded croutons instead!",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "CONTROLLER",
+          "text": "Unacceptable. Ground the entire fleet.",
+          "grimMood": "relieved",
+          "beamMood": "relieved",
+          "sfx": "HONK!",
+          "sfxTone": "clunk"
+        }
+      ]
+    },
+    "issue-024-strip2-budget-barn-checkout": {
+      "id": "issue-024-strip2-budget-barn-checkout",
+      "issueId": "issue-024",
+      "title": "Unexpected Item in Bagging Area",
+      "stageBanner": "AISLE FOUR",
+      "propType": "clipboard",
+      "article": {
+        "deck": "Shoppers engage in epic staring contests with self-checkout terminals that refuse to acknowledge canned soup.",
+        "byline": "By C. Clerk",
+        "dateline": "BARN CENTRAL —",
+        "category": "Retail",
+        "paragraphs": [
+          "Tensions peaked in aisle four as shoppers attempted to scan vintage soup cans through overly sensitive optical scanners.",
+          "Store managers insisted the robotic assistants were simply learning human emotional nuances."
+        ],
+        "pullQuote": "“Please place the soup in the designated existential void.”",
+        "cartoonCaption": "A shopper glaring at an unhelpful blinking red light."
+      },
+      "lines": [
+        {
+          "speaker": "SHOPPER",
+          "text": "It keeps asking me to remove my soup from the bagging area!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "CLERK",
+          "text": "Have you tried asking the soup politely to identify itself?",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "SHOPPER",
+          "text": "The soup is refusing to speak to machines.",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "CLERK",
+          "text": "Understandable. Reset the registry.",
+          "grimMood": "relieved",
+          "beamMood": "relieved",
+          "sfx": "BEEP!",
+          "sfxTone": "ding"
+        }
+      ]
+    },
+    "issue-024-strip3-lost-rubber-stamp": {
+      "id": "issue-024-strip3-lost-rubber-stamp",
+      "issueId": "issue-024",
+      "title": "The Search for the Golden Rubber Stamp",
+      "stageBanner": "ROOM 404",
+      "propType": "button",
+      "article": {
+        "deck": "Government operations grind to a complete halt because nobody is legally allowed to agree on anything.",
+        "byline": "By M. Muddle",
+        "dateline": "THE ARCHIVES —",
+        "category": "Governance",
+        "paragraphs": [
+          "Panic ensued across all administrative floors when the iconic multi-purpose approval stamp went missing from its velvet pedestal.",
+          "Investigators suspect an inside job involving rogue stationery enthusiasts."
+        ],
+        "pullQuote": "“Without the stamp, we are merely whispering into the administrative wind.”",
+        "cartoonCaption": "Clerks frantically searching beneath mountainous stacks of paperwork."
+      },
+      "lines": [
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "Where is the master stamp?! We cannot approve the new tea break schedules!",
+          "grimMood": "panicked",
+          "beamMood": "deadpan",
+          "shake": true
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "Last seen in the paws of the tiny mouse lawyer.",
+          "grimMood": "deadpan",
+          "beamMood": "smug"
+        },
+        {
+          "speaker": "MINISTER GRIM",
+          "text": "What is his legal justification this time?",
+          "grimMood": "shocked",
+          "beamMood": "deadpan"
+        },
+        {
+          "speaker": "DIRECTOR BEAM",
+          "text": "He claims it makes a wonderful decorative paperweight for his burrow.",
+          "grimMood": "relieved",
+          "beamMood": "relieved",
+          "sfx": "THUD!",
+          "sfxTone": "gavel"
+        }
+      ]
+    }
+  },
+  "dailyLaughter": [
+    {
+      "id": "issue-024-laugh-1",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Infinite Meeting",
+      "setting": "Overheard in Conference Room B.",
+      "dialogue": [
+        {
+          "speaker": "CHAIR",
+          "line": "Can we circle back to the synergy of our fiscal biscuit strategy?"
+        },
+        {
+          "speaker": "ANALYST",
+          "line": "We already circled back so many times we are currently dizzy."
+        },
+        {
+          "speaker": "CHAIR",
+          "line": "Excellent. Let's schedule another circle for tomorrow morning.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by F. Quibble, Toledo"
+    },
+    {
+      "id": "issue-024-laugh-2",
+      "rubric": "All in a Day's Work",
+      "category": "work",
+      "title": "The Filing Cabinet Labyrinth",
+      "setting": "Outside the Department of Common Sense.",
+      "dialogue": [
+        {
+          "speaker": "INTERN",
+          "line": "I can't find folder forty-two anywhere in these drawers!"
+        },
+        {
+          "speaker": "VETERAN",
+          "line": "That's because folder forty-two has achieved sentience and migrated to accounting."
+        },
+        {
+          "speaker": "INTERN",
+          "line": "Should I bring snacks or a butterfly net?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by B. Briggs, Boston"
+    },
+    {
+      "id": "issue-024-laugh-3",
+      "rubric": "Terminal Humor",
+      "category": "aviation",
+      "title": "Cloud Navigation",
+      "setting": "Skyway Authority Departure Lounge.",
+      "dialogue": [
+        {
+          "speaker": "PASSENGER",
+          "line": "Why are we circling the runway for forty minutes?"
+        },
+        {
+          "speaker": "ATTENDANT",
+          "line": "We are waiting for the air traffic controllers to finish their tea biscuits."
+        },
+        {
+          "speaker": "PASSENGER",
+          "line": "Are they dunking or just contemplating?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by P. Pilot, Seattle"
+    },
+    {
+      "id": "issue-024-laugh-4",
+      "rubric": "Terminal Humor",
+      "category": "aviation",
+      "title": "Baggage Mysteries",
+      "setting": "Carousel Three.",
+      "dialogue": [
+        {
+          "speaker": "TRAVELLER",
+          "line": "My suitcase seems to have traveled to three different dimensions without me."
+        },
+        {
+          "speaker": "AGENT",
+          "line": "Count yourself lucky; most bags only reach the lost property bin."
+        },
+        {
+          "speaker": "TRAVELLER",
+          "line": "Did it at least earn frequent flyer miles?",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by S. Sky, Denver"
+    },
+    {
+      "id": "issue-024-laugh-5",
+      "rubric": "Street Corner Philosophy",
+      "category": "everyday",
+      "title": "The Price of Frosting",
+      "setting": "Fancy Fresh Marketplace.",
+      "dialogue": [
+        {
+          "speaker": "SHOPER",
+          "line": "These pastry prices are getting entirely out of hand."
+        },
+        {
+          "speaker": "VENDOR",
+          "line": "Inflation is simply the bakery's way of testing our emotional endurance."
+        },
+        {
+          "speaker": "SHOPPER",
+          "line": "My endurance was depleted at breakfast.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by M. Baker, Chicago"
+    },
+    {
+      "id": "issue-024-laugh-6",
+      "rubric": "Street Corner Philosophy",
+      "category": "everyday",
+      "title": "The Mouse Resolution",
+      "setting": "Library Steps.",
+      "dialogue": [
+        {
+          "speaker": "CITIZEN",
+          "line": "Why is that tiny mouse carrying a briefcase into the courthouse?"
+        },
+        {
+          "speaker": "BYSTANDER",
+          "line": "He is filing a class-action suit over unauthorized cheese rationing."
+        },
+        {
+          "speaker": "CITIZEN",
+          "line": "I hope his hourly rate is negotiable in cheddar.",
+          "isPunchline": true
+        }
+      ],
+      "contributor": "— Submitted by L. Rodent, Austin"
+    }
+  ],
+  "horoscopes": [
+    {
+      "id": "aries",
+      "name": "Aries",
+      "dates": "Mar 21 – Apr 19",
+      "rulingBody": "Mars & Unread Memos",
+      "headline": "A surge of sudden paperwork awaits.",
+      "forecast": "Your enthusiasm will outpace the filing cabinet's capacity to process your ambitions. Take time to butter your toast properly.",
+      "luckyItem": "A shiny red stapler",
+      "threatLevel": "Mild (Paperclip Shortage)",
+      "avoid": "Sudden encounters with aggressive copy machines."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "dates": "Apr 20 – May 20",
+      "rulingBody": "Venus & Stale Scones",
+      "headline": "Comfort food is your true North.",
+      "forecast": "Financial decisions regarding pastry tariffs require a steady hand and a warm beverage. Do not let the biscuit crumbs fall where they may.",
+      "luckyItem": "Vintage porcelain teacup",
+      "threatLevel": "Moderate (Butter Depletion)",
+      "avoid": "Rushing through breakfast."
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "dates": "May 21 – Jun 20",
+      "rulingBody": "Mercury & Confusing Signage",
+      "headline": "Two opinions on every muffin.",
+      "forecast": "Your dual nature will help you argue both sides of the frosting debate. Expect unexpected visits from literary rodents.",
+      "luckyItem": "Double-sided bookmark",
+      "threatLevel": "Low (Bilingual Confusion)",
+      "avoid": "Answering phones during afternoon tea."
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "dates": "Jun 21 – Jul 22",
+      "rulingBody": "The Moon & Cozy Blankets",
+      "headline": "Embrace your inner armchair philosopher.",
+      "forecast": "Stormy weather outside makes for excellent document sorting indoors. Your cozy slippers will serve as wise advisors today.",
+      "luckyItem": "Hand-knitted wool sock",
+      "threatLevel": "Mild (Drafty Hallways)",
+      "avoid": "Opening chilly windows."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "dates": "Jul 23 – Aug 22",
+      "rulingBody": "The Sun & Golden Crowns",
+      "headline": "All eyes turn toward your magnificent tea cozy.",
+      "forecast": "Your leadership skills shine brightly in conference room committee meetings. Remember to roar softly when asking for extra biscuits.",
+      "luckyItem": "Top hat with velvet band",
+      "threatLevel": "Low (Excessive Applause)",
+      "avoid": "Modesty of any kind."
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "dates": "Aug 23 – Sep 22",
+      "rulingBody": "Mercury & Organized Folders",
+      "headline": "Every memo finds its correct pigeonhole.",
+      "forecast": "Your meticulous attention to detail will prevent a catastrophic spreadsheet avalanche. The tiny mouse lawyer appreciates your filing system.",
+      "luckyItem": "Color-coded sticky notes",
+      "threatLevel": "None (Pristine Desks)",
+      "avoid": "Messy handwriting on official decrees."
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "dates": "Sep 23 – Oct 22",
+      "rulingBody": "Venus & Balanced Scales",
+      "headline": "Harmony returns to the pastry counter.",
+      "forecast": "You will successfully mediate a tense dispute between rival bakers over cinnamon distribution. Fairness tastes remarkably sweet.",
+      "luckyItem": "Miniature brass scale",
+      "threatLevel": "Mild (Indecisive Ordering)",
+      "avoid": "Choosing between chocolate and vanilla."
+    },
+    {
+      "id": "scorpio",
+      "name": "Scorpio",
+      "dates": "Oct 23 – Nov 21",
+      "rulingBody": "Pluto & Secret Archives",
+      "headline": "Deep mysteries lie within the dry dock.",
+      "forecast": "You uncover a long-forgotten stash of holiday cookies behind the radiator. Keep your discoveries confidential from Minister Grim.",
+      "luckyItem": "Magnifying glass",
+      "threatLevel": "Moderate (Secret Cravings)",
+      "avoid": "Leaving crumbs on incriminating documents."
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "dates": "Nov 22 – Dec 21",
+      "rulingBody": "Jupiter & Wanderlust Mappings",
+      "headline": "Horizons expand beyond the filing cabinets.",
+      "forecast": "An urge to explore unexplored corridors of the Fancy Fresh Marketplace takes hold. Pack light and bring extra napkins.",
+      "luckyItem": "Compass pointing toward bakery",
+      "threatLevel": "Low (Getting Lost in Aisles)",
+      "avoid": "Following unverified navigational arrows."
+    },
+    {
+      "id": "capricorn",
+      "name": "Capricorn",
+      "dates": "Dec 22 – Jan 19",
+      "rulingBody": "Saturn & Clockwork Cogs",
+      "headline": "Punctuality pays high dividend crumbs.",
+      "forecast": "Your steadfast dedication to committee schedules impresses Director Beam. Expect a promotion involving rubber stamps.",
+      "luckyItem": "Pocket grandfather clock",
+      "threatLevel": "Mild (Ticking Sounds)",
+      "avoid": "Losing track of time during lunch."
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "dates": "Jan 20 – Feb 18",
+      "rulingBody": "Uranus & Eccentric Blueprints",
+      "headline": "Inventive architectural pastry concepts emerge.",
+      "forecast": "Your unconventional ideas for gingerbread skyscrapers baffle the zoning board. The mouse lawyer endorses your structural vision.",
+      "luckyItem": "Drafting pencil with eraser",
+      "threatLevel": "Moderate (Structural Crumbles)",
+      "avoid": "Gravity-defying frosting techniques."
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "dates": "Feb 19 – Mar 20",
+      "rulingBody": "Neptune & Teacup Storms",
+      "headline": "Dreamy tides wash over the Central Reserve.",
+      "forecast": "Your intuition guides you safely through administrative tempests. Listen closely to the gentle humming of the office water cooler.",
+      "luckyItem": "Paper boat in saucer",
+      "threatLevel": "Mild (Daydreaming Fog)",
+      "avoid": "Forgetting where you left your teacup."
+    }
+  ]
+}
